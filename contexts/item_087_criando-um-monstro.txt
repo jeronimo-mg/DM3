@@ -1,0 +1,1699 @@
+Title: Criando um Monstro
+Pages: 274-283
+
+274 
+ 
+DANO MACIÇO 
+Essa regra opcional torna mais fácil para uma criatura 
+ser abatida por dano maciço. 
+Quando uma criatura sofre dano de uma única fonte 
+igual ou maior que metade do seu máximo de pontos de 
+vida, ela deve ser bem sucedida num teste de resistência 
+de Constituição CD 15 ou sofrerá um efeito aleatório 
+determinado pela rolagem na tabela Choque do Sistema. 
+Por exemplo, uma criatura que tenha um máximo de 30 
+pontos de vida deve realizar uma resistência de 
+Constituição se sofrer 15 de dano ou mais de uma única 
+fonte. 
+ 
+CHOQUE DO SISTEMA  
+d10 Efeito 
+1 
+A criatura cai para 0 pontos de vida. 
+2–3 A criatura cai para 0 pontos de vida, mas está estável. 
+4–5 A criatura fica atordoada até o final do seu próximo turno. 
+6–7 A criatura não pode realizar reações e tem desvantagem 
+nas jogadas de ataque e testes de habilidade até o final do 
+seu próximo turno. 
+8–10 A criatura não pode realizar reações até o final do seu 
+próximo turno. 
+ 
+MORAL 
+Alguns combatentes podem fugir quando estiverem em 
+desvantagem durante uma luta. Você pode usar essa 
+regra opcional para ajudar a determinar quando os 
+monstros e PdMs fogem. 
+Uma criatura fugiria em quaisquer das seguintes 
+circunstâncias: 
+ A criatura é surpreendida. 
+ A criatura é reduzida à metade dos seus pontos de 
+vida ou mais pela primeira vez na batalha. 
+ A criatura não tem como ferir o lado oposto em seu 
+turno. 
+Um grupo de criaturas poderia fugir em quaisquer das 
+seguintes circunstâncias: 
+ Todas as criaturas no grupo são surpreendidas. 
+ O líder do grupo é reduzido a 0 pontos de vida, 
+incapacitado, feito prisioneiro ou removido da batalha. 
+ O grupo é reduzido à metade do seu tamanho original 
+sem perdas do lado oposto. 
+Para determinar se uma criatura ou grupo de 
+criaturas foge, faça um teste de resistência de Sabedoria 
+CD 10 para a criatura ou para o líder do grupo. Se a 
+oposição for esmagadora, o teste de resistência é feito com 
+desvantagem, ou você pode decidir que o teste fracassa 
+automaticamente. Se o líder do grupo não puder realizar 
+o teste de resistência por qualquer razão, deixe a criatura 
+no grupo com o valor de Carisma mais alto, em seguida, 
+fazer o teste de resistência, no lugar. 
+Com um fracasso na resistência, a criatura afetada ou 
+grupo foge pela rota mais rápida. Se for impossível 
+escapar, a criatura ou grupo se renderá. Se uma criatura 
+ou grupo que se renda for atacado por seus 
+conquistadores, a batalha deve continuar e é improvável 
+que tentativas seguintes de fugir ou se render ocorram. 
+Um teste de resistência fracassado nem sempre 
+beneficia os aventureiros. Por exemplo, um ogro que fuja 
+do combate poderia alertar o resto da masmorra ou fugir 
+com o tesouro que os personagens esperavam saquear. 
+CRIANDO UM MONSTRO 
+O Manual dos Monstros contém centenas de monstros 
+prontos para jogar, mas ele não inclui cada monstro que 
+você possa imaginar. Parte da experiência de D&D é a 
+simples diversão de criar novos monstros e personalizar 
+os existentes, por qualquer razão além de surpreender e 
+agradar os seus jogadores com algo que eles nunca 
+enfrentaram antes. 
+O primeiro passo no processo é trazer o conceito do seu 
+monstro. O que torna ele único? Onde ele vive? Qual 
+papel você quer que ele desempenhe em sua aventura, 
+campanha ou mundo? Como o que ele se parece? Ele tem 
+alguma habilidade estranha? Quando você tiver 
+respondido essas perguntas, você pode começar a 
+imaginar como representar seu monstro no jogo. 
+ 
+MODIFICANDO UM MONSTRO 
+Quando você tiver uma ideia para um monstro, você 
+precisará de estatísticas para representa-lo. A primeira 
+pergunta que você deveria se fazer é: Posso usar 
+estatísticas que já existem? 
+Um bloco de estatísticas no Manual dos Monstros pode 
+ser um bom ponto de partida para seu monstro. Imagine, 
+por exemplo, que você quer criar um predador arbóreo 
+inteligente que caça elfos. Não existe tal monstro no 
+Manual dos Monstros, mas o quaggoth é um predador 
+humanoide selvagem com um deslocamento de escalada. 
+Você poderia usar o bloco de estatísticas do quaggoth para 
+seu novo monstro, não alterando nada além do nome da 
+criatura. Você também pode fazer pequenas alterações, 
+como substituir o idioma do quaggoth, Subterrâneo, por 
+um mais apropriado, como Élfico ou Silvestre. 
+Precisa de uma fênix flamejante? Pegue a águia 
+gigante ou roca, dê a ela imunidade a fogo e permita que 
+ela cause dano de fogo com seus ataques. Precisa de um 
+macaco voador? Considere um babuíno com asas e 
+deslocamento de voo. Praticamente qualquer monstro que 
+você possa imaginar pode ser criado usando um dos já 
+existentes. 
+Adaptar um bloco de estatísticas é muito mais rápido 
+que criar um do zero, e existem mudanças que você pode 
+fazer a um monstro existente que não afetam o nível de 
+desafio dele, como substituir idiomas, mudar sua 
+tendência ou adicionar sentidos especiais. Porém, quando 
+você muda as habilidades ofensiva ou defensiva do 
+monstro, como seus pontos de vida ou dano, seu nível de 
+desafio deveria mudar, como mostrado posteriormente. 
+ 
+TROCANDO DE ARMAS 
+Se um monstro empunha uma arma manufaturada, você 
+pode substituir essa arma por uma diferente. Por 
+exemplo, você poderia substituir a espada longa de um 
+hobgoblin por uma alabarda. Não esqueça de mudar o 
+dano e alcance de ataque quando apropriado. Também 
+esteja ciente das consequências de mudar de uma arma 
+de uma mão para uma de duas mãos, ou vice versa. Por 
+exemplo, um hobgoblin empunhando uma alabarda (uma 
+arma de duas mãos) perde o benefício do seu escudo, 
+assim reduzindo sua CA em 2. 
+ 
+ADICIONANDO UM TRAÇO ESPECIAL 
+Outra forma simples de personalizar um monstro é 
+adicionar um traço especial. Você pode adicionar um traço 
+especial de sua própria autoria ou pode escolher um traço 
+especial de uma das muitas criaturas do Manual dos 
+Monstros. Por exemplo, você pode criar um híbrido goblin-
+
+275 
+ 
+aranha ao dar ao goblin normal o traço especial Escalada 
+Aracnídea, transformar um troll ordinário em um troll de 
+duas cabeças dando a ele o traço especial Duas Cabeças, 
+ou transformar um urso-coruja num urso-coruja voador 
+dando a ele asas e o deslocamento de voo de uma coruja 
+gigante. 
+ 
+CRIANDO ESTATÍSTICAS DE  
+MONSTRO RAPIDAMENTE 
+Se tudo que você precisa são estatísticas simples para um 
+monstro de um nível de desafio em particular, siga os 
+passos daqui. Se você quer criar algo mais parecido com o 
+bloco de estatísticas de um monstro do Manual dos 
+Monstros, pule para a seção “Criando o Bloco de 
+Estatísticas de um Monstro”. 
+  
+ESTATÍSTICAS DE MONSTRO POR NÍVEL DE DESAFIO  
+ 
+ 
+–––Defensiva––– –––––––––Ofensiva––––––––– 
+ND 
+Bônus 
+de Prof. 
+CA 
+PV 
+Bônus de 
+Ataque 
+Dano/ 
+Rodada 
+CD de 
+Resist. 
+0 
++2 
+13 
+1–6 
++3 
+0–1 
+13 
+1/8 
++2 
+13 
+7–35 
++3 
+2–3 
+13 
+1/4 
++2 
+13 
+36–49 
++3 
+4–5 
+13 
+1/2 
++2 
+13 
+50–70 
++3 
+6–8 
+13 
+1 
++2 
+13 
+71–85 
++3 
+9–14 
+13 
+2 
++2 
+13 
+86–100 
++3 
+15–20 
+13 
+3 
++2 
+13 
+101–115 
++4 
+21–26 
+13 
+4 
++2 
+14 
+116–130 
++5 
+27–32 
+14 
+5 
++3 
+15 
+131–145 
++6 
+33–38 
+15 
+6 
++3 
+15 
+146–160 
++6 
+39–44 
+15 
+7 
++3 
+15 
+161–175 
++6 
+45–50 
+15 
+8 
++3 
+16 
+176–190 
++7 
+51–56 
+16 
+9 
++4 
+16 
+191-205 
++7 
+57–62 
+16 
+10 
++4 
+17 
+206–220 
++7 
+63–68 
+16 
+11 
++4 
+17 
+221–235 
++8 
+69–74 
+17 
+12 
++4 
+17 
+236–250 
++8 
+75–80 
+17 
+13 
++5 
+18 
+251–265 
++8 
+81–86 
+18 
+14 
++5 
+18 
+266–280 
++8 
+87–92 
+18 
+15 
++5 
+18 
+281–295 
++8 
+93–98 
+18 
+16 
++5 
+18 
+296–310 
++9 
+99–104 
+18 
+17 
++6 
+19 
+311–325 
++10 
+105–110 
+19 
+18 
++6 
+19 
+326–340 
++10 
+111–116 
+19 
+19 
++6 
+19 
+341–355 
++10 
+117–122 
+19 
+20 
++6 
+19 
+356–400 
++10 
+123–140 
+19 
+21 
++7 
+19 
+301–445 
++11 
+141–158 
+20 
+22 
++7 
+19 
+446–490 
++11 
+159–176 
+20 
+23 
++7 
+19 
+491–535 
++11 
+177–194 
+20 
+24 
++7 
+19 
+536–580 
++12 
+195–212 
+21 
+25 
++8 
+19 
+581–625 
++12 
+213–230 
+21 
+26 
++8 
+19 
+526–670 
++12 
+231–248 
+21 
+27 
++8 
+19 
+671–715 
++13 
+249–266 
+22 
+28 
++8 
+19 
+716–760 
++13 
+267–284 
+22 
+29 
++9 
+19 
+761–805 
++13 
+285–302 
+22 
+30 
++9 
+19 
+806–850 
++14 
+303–320 
+23 
+ 
+PASSO 1. NÍVEL DE DESAFIO PRETENDIDO 
+Escolha o nível de desafio (ND) pretendido para o seu 
+monstro. Saiba que o nível de desafio pretendido do 
+monstro irá ajudar você a definir o bônus de proficiência e 
+outras estatísticas de combate importantes. Não se 
+preocupe em definir o nível de desafio exato: você pode 
+fazer ajustes nos passos seguintes. 
+Um único monstro com um nível de desafio igual ao 
+nível dos aventureiros é, sozinho, um desafio razoável 
+para um grupo de quatro personagens. Se o monstro é 
+destinado a ser enfrentado em pares ou bandos, seu nível 
+de desafio pretendido deveria ser menor que o nível do 
+grupo. 
+Não caia na armadilha de pensar que seu monstro 
+deve ter um nível de desafio igual ao nível dos 
+personagens para ser um desafio digno. Tenha em mente 
+que os monstros com um nível de desafio menor podem 
+ser uma ameaça para personagens de alto nível quando 
+enfrentados em grupos. 
+ 
+PASSO 2. ESTATÍSTICAS BÁSICAS 
+Use a tabela Estatísticas de monstro por Nível de Desafio 
+para determinar a Classe de Armadura, pontos de vida, 
+bônus de ataque e dano causado por rodada do monstro 
+baseado no nível de desafio que você escolher no passo 1. 
+ 
+PASSO 3. AJUSTANDO ESTATÍSTICAS 
+Aumente ou diminua a Classe de armadura, pontos de 
+vida, bônus de ataque, dano causado por rodada e CD de 
+resistência como achar adequado, baseado em qualquer 
+que seja o conceito que você tem em mente para o 
+monstro. Por exemplo, se você precisa de um monstro bem 
+armadurado, aumente sua Classe de Armadura. 
+Quando você tiver feito os ajustes desejados, anote as 
+estatísticas do monstro. Se existirem quaisquer outras 
+estatísticas que você acha que o monstro precisa (como 
+valores de habilidade), siga os passos apropriados em 
+“Criando o Bloco de Estatísticas de um Monstro”. 
+ 
+PASSO 4. NÍVEL DE DESAFIO FINAL 
+Calcule o nível de desafio final do monstro, contando com 
+os ajustes que você fez no passo 3. 
+Nível de Desafio Defensivo. Leia a coluna de Pontos 
+de Vida da tabela Estatísticas de Monstro por Nível de 
+Desafio até você encontrar os pontos de vida do monstro. 
+Então, procure e anote o nível de desafio sugerido para 
+um monstro com esses pontos de vida. 
+Agora procure a Classe de Armadura sugerida para 
+um monstro desse nível de desafio. Se o CA do seu 
+monstro for, pelo menos, dois pontos maior ou menor que 
+o número indicado, ajuste o nível de desafio sugerido 
+pelos seus pontos de vida para cima ou para baixo em 1 
+para cada 2 pontos de diferença. 
+Nível de Desafio Ofensivo. Leia a coluna Dano/ 
+Rodada da tabela Estatísticas de Monstro por Nível de 
+Desafio até encontrar o dano causado por rodada pelo seu 
+monstro. Então, procure e anote o nível de desafio 
+sugerido para um monstro que cause essa quantidade de 
+dano. 
+Agora procure pelo bônus de ataque sugerido para um 
+monstro desse nível de desafio. Se o bônus de ataque do 
+seu monstro for, pelo menos, dois pontos maior ou menor 
+que o número indicado, ajuste o nível de desafio sugerido 
+pelo dano causado para cima ou para baixo em 1 para 
+cada 2 pontos de diferença. 
+Se o monstro conta mais com efeitos com testes de 
+resistência que com ataques, use a CD de Resist. do 
+monstro, ao invés do seu bônus de ataque. 
+Se o seu monstro usa bônus de ataques ou CDs de 
+resistência diferentes, use o que será usado com mais 
+frequência. 
+Nível de Desafio Médio. O nível de desafio final do 
+monstro é a média dos seus níveis de desafio defensivo e 
+ofensivo. Arredonde a média para cima ou para baixo 
+
+276 
+ 
+para o nível de desafio mais próximo para determinar o 
+nível de desafio final do seu monstro. Por exemplo, se o 
+nível de desafio defensivo do monstro for 2 e seu nível de 
+desafio ofensivo for 3, seu nível final será 3. 
+Com o nível de desafio final, você pode determinar o 
+bônus de proficiência do monstro usando a tabela 
+Estatísticas de Monstro por Nível de Desafio. Use a 
+tabela Pontos de Experiência por Nível de Desafio para 
+determinar quanto XP o monstro vale. Um monstro de 
+nível de desafio 0 vale 0 XP se não representar uma 
+ameaça. Do contrário, ele vale 10 XP. 
+Criar um monstro não é apenas um exercício de 
+mastigação de números. As orientações nesse capítulo 
+podem ajudar você a criar monstros, mas a única forma 
+de saber se um monstro será divertido é testando-o em 
+jogo. Após ver seu monstro em ação, você pode querer 
+ajustar o nível de desafio dele para cima ou para baixo, 
+baseado nas suas experiências. 
+ 
+PONTOS DE EXPERIÊNCIA POR NÍVEL DE DESAFIO  
+ND 
+XP 
+ 
+ND 
+XP 
+0 
+0 ou 10 
+ 
+14 
+11.500 
+1/8 
+25 
+ 
+15 
+13.000 
+1/4 
+50 
+ 
+16 
+15.000 
+1/2 
+100 
+ 
+17 
+18.000 
+1 
+200 
+ 
+18 
+20.000 
+2 
+450 
+ 
+19 
+22.000 
+3 
+700 
+ 
+20 
+25.000 
+4 
+1.100 
+ 
+21 
+33.000 
+5 
+1.800 
+ 
+22 
+41.000 
+6 
+2.300 
+ 
+23 
+50.000 
+7 
+2.900 
+ 
+24 
+62.000 
+8 
+3.900 
+ 
+25 
+75.000 
+9 
+5.000 
+ 
+26 
+90.000 
+10 
+5.900 
+ 
+27 
+105.000 
+11 
+7.200 
+ 
+28 
+120.000 
+12 
+8.400 
+ 
+29 
+135.000 
+13 
+10.000 
+ 
+30 
+155.000 
+ 
+CRIANDO O BLOCO DE  
+ESTATÍSTICAS DE UM MONSTRO 
+Se você quiser um bloco de estatísticas de monstro 
+completo, use o método a seguir para criar seu novo 
+monstro. 
+A introdução do Manual dos Monstros esclarece todos 
+os componentes do bloco de estatísticas de um monstro. 
+Familiarize-se com esse material antes de começar. Ao 
+longo da criação do seu monstro, se você se encontrar 
+num impasse, deixe os exemplos do Manual dos Monstros 
+guia-lo.  
+Quando você tiver um conceito de monstro em mente, 
+siga os passos a seguir. 
+ 
+PASSO 1. NOME 
+O nome de um monstro deveria ser levado em 
+consideração, tanto quanto outros aspectos do monstro, se 
+não mais. 
+Seu monstro poderia ser baseado em uma criatura do 
+mundo real ou num monstro da mitologia, em tais casos, 
+seu nome deveria ser óbvio. Se você precisar inventar um 
+nome, tenha em mente que os melhores nomes refletem a 
+aparência ou natureza do monstro (como o mímico e o 
+urso-coruja) ou tem uma boa ligação com eles (como o 
+chuul e o thri-kreen). 
+PASSO 2. TAMANHO 
+Faça seu monstro com o tamanho que quiser: Miúdo, 
+Pequeno, Médio, Grande, Enorme ou Imenso. 
+O tamanho do monstro determina os dados usados 
+para calcular seus pontos de vida, no passo 8. O tamanho 
+também determina quanto espaço o monstro ocupa, como 
+discutido no Livro do Jogador. 
+ 
+PASSO 3. TIPO 
+O tipo do monstro fornece compreensão sobre sua origem 
+e natureza. O Manual dos Monstros descreve cada tipo de 
+monstro. Escolha o tipo que melhor se encaixe no seu 
+conceito para o monstro. 
+ 
+PASSO 4. TENDÊNCIA 
+Caso seu monstro não tenha conceito de moral, ele é 
+imparcial. Caso contrário, ele tem uma tendência 
+apropriada a sua natureza e perspectiva moral, como 
+discutido no Livro do Jogador. 
+ 
+PASSO 5. VALORES E MODIFICADORES DE 
+HABILIDADE 
+Monstros, assim como personagens de jogadores, tem seis 
+valores de habilidade. Um monstro não pode ter um valor 
+inferior a 1 ou superior a 30 em qualquer habilidade. 
+O valor de qualquer habilidade de um monstro 
+determina seu modificador, como mostrado na tabela 
+Valores e Modificadores de Habilidade do Livro do 
+Jogador. 
+Se você não conseguir decidir quais os valores de 
+habilidade um monstro deveria ter, procure por monstros 
+similares no Manual dos Monstros e copie os valores de 
+habilidade deles. Por exemplo, se seu monstro é tão 
+esperto quanto um camponês humano, dê a ele 
+Inteligência 10 (+0 de modificador). Se ele for tão forte 
+quanto um ogro, dê a ele Força 19 (+4 de modificador). 
+ 
+PASSO 6. NÍVEL DE DESAFIO PRETENDIDO 
+Escolha um nível de desafio para seu monstro. Veja o 
+passo 1 em “Criando Estatísticas de Monstro 
+Rapidamente” para mais informações. Você irá usar o 
+bônus de proficiência em passos posteriores, então, anote-
+o agora ou lembre-se dele. 
+ 
+PASSO 7. CLASSE DE ARMADURA 
+A Classe de Armadura de um monstro tem uma 
+influência direta no seu nível de desafio e vice versa. Você 
+pode determinar a Classe de Armadura do seu monstro de 
+duas formas. 
+Use a Tabela. Você pode escolher uma CA apropriada 
+baseado na nível de desafio desejado para o monstro, 
+como mostrado na tabela Estatísticas de Monstro por 
+Nível de Desafio. A tabela fornece a base de CA para um 
+monstro de um nível de desafio específico. Sinta-se à 
+vontade para ajustar a CA como achar melhor. Por 
+exemplo, a CA base para nível de desafio 1 é 13, mas, caso 
+seu monstro esteja bem armadurado, aumenta a CA de 
+acordo. Não se preocupe se a CA do monstro não 
+combinar com o nível de desafio pretendido para o 
+monstro. Outros fatores podem afetar o nível de desafio 
+dele, como mostrado nos passos posteriores. 
+Determine uma CA Apropriada. Alternativamente, 
+você pode determinar uma CA apropriada baseado no tipo 
+de armadura que o monstro veste, sua armadura natural 
+ou algum outro incremento na Classe de Armadura (como 
+pela magia armadura arcana). Novamente, não se  
+ 
+
+277 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+preocupe se a CA do monstro não combinar com o nível de 
+desafio pretendido para ele. 
+Se seu monstro vestir uma armadura manufaturada, a 
+Classe de Armadura dele será baseada no tipo de 
+armadura vestida (veja o Livro do Jogador para os tipos 
+de armadura). Se o monstro carrega um escudo, aplique o 
+bônus do escudo a CA dele, como normal. 
+Um monstro que não vista uma armadura deveria ter 
+uma armadura natural, nesse caso, sua CA é igual a 10 + 
+seu modificador de Destreza + seu bônus de armadura 
+natural. Um monstro com uma pele grossa geralmente 
+tem um bônus de armadura natural entre +1 e +3. O 
+bônus pode ser maior caso a criatura seja 
+excepcionalmente bem armadurada. Um gorgon, por 
+exemplo, é coberto por placas de aço e tem um bônus de 
+armadura natural de +9. 
+ 
+PASSO 8. PONTOS DE VIDA 
+Os pontos de vida de um monstro tem uma influência 
+direta no seu nível de desafio e vice versa. Você pode 
+determinar os pontos de vida do seu monstros de duas 
+formas. 
+Use a Tabela. Você pode começar com o nível de 
+desafio pretendido para o monstro e usar a tabela 
+Estatísticas de Monstro por Nível de Desafio para 
+determinar um número apropriado de pontos de vida. A 
+tabela apresenta uma variação de pontos de vida para 
+cada nível de desafio. 
+Atribua Dados de Vida. Alternativamente, você 
+pode atribuir um número de Dados de Vida para um 
+monstro, então calcular seus pontos de vida médios. Não 
+se preocupe se os pontos de vida não combinarem com o 
+nível de desafio pretendido para o monstro. Outros 
+fatores podem afetar o nível de desafio de um monstro, 
+como mostrado nos passos seguintes, e você sempre pode 
+ajustar os Dados de Vida e pontos de vida depois. 
+Um monstro pode ter quantos Dados de Vida você 
+quiser, mas o tamanho do dado usado para calcular seus 
+pontos de vida depende do tamanho do monstro, como 
+mostrado na tabela Dado de Vida por Tamanho. Por 
+exemplo, um monstro Médio usa d8s para pontos de vida, 
+então, um monstro Médio com 5 Dados de Vida e 
+Constituição 13 (+1 de modificador) teria 5d8 + 5 pontos 
+de vida. 
+Um monstro geralmente tem uma média de pontos de 
+vida baseada no seu Dado de Vida. Por exemplo, uma 
+criatura com 5d8 + 5 pontos de vida teria uma média de 
+27 pontos de vida (5 x 4,5 + 5). 
+ 
+DADO DE VIDA POR TAMANHO 
+Tamanho do Monstro 
+Dado de Vida 
+PV Médio por Dado 
+Miúdo 
+d4 
+2½  
+Pequeno 
+d6 
+3½ 
+Médio 
+d8 
+4½ 
+Grande 
+d10 
+5½ 
+Enorme 
+d12 
+6½ 
+Imenso 
+d20 
+10½ 
+ 
+PASSO 9. VULNERABILIDADE, RESISTÊNCIA E 
+IMUNIDADE A DANO 
+Decida se seu monstro terá vulnerabilidade, resistência 
+ou imunidade a um ou mais tipos de dano (veja o Livro do 
+Jogador para descrições dos diversos tipos de dano). 
+Atribua uma vulnerabilidade, resistência ou imunidade a 
+um monstro apenas quando for intuitivo. Por exemplo, faz 
+
+278 
+ 
+sentido para um monstro de lava derretida ser imune a 
+dano de fogo. 
+Dar a um monstro resistências ou imunidades a três 
+ou mais tipos de dano (especialmente dano de concussão, 
+perfurante e cortante) é como dar pontos de vida extras a 
+ele. Porém, os aventureiros tem mais recursos em níveis 
+altos para contrapor tais defesas, tornando resistências e 
+imunidades menos relevantes em níveis elevados. 
+Pontos de Vida Efetivos. Se um monstro tiver 
+resistência ou imunidade a diversos tipos de dano – 
+especialmente dano de concussão, cortante e perfurante 
+de ataques não-mágicos – e nem todos os personagens no 
+grupo possuírem formas de contrapor essa resistência ou 
+imunidade, você precisa levar essas defesas em conta 
+quando comparar os pontos de vida do seu monstro com o 
+nível de desafio pretendido. Usando a tabela Pontos de 
+Vida Efetivos Baseados em Resistências e Imunidades, 
+aplique o multiplicador apropriado aos pontos de vida do 
+monstro para determinar seus pontos de vida efetivos 
+com o propósito de galgar seu nível de desafio final. (Os 
+pontos de vida reais do monstro não devem mudar.) 
+Por exemplo, um monstro com um nível de desafio 
+pretendido 6, 150 pontos de vida e resistência a dano de 
+concussão, cortante e perfurante de ataques não-mágicos 
+efetivamente tem 225 pontos de vida (usando o 
+multiplicador de 1,5 para resistências) com o propósito de 
+galgar seu nível de desafio final. 
+Monstros normalmente não tem vulnerabilidade a 
+mais de um ou dois tipos de dano. As vulnerabilidades 
+não afetam significativamente o nível de desafio de um 
+monstro, a não ser que um monstro tenha vulnerabilidade 
+a diversos tipos de dano que são prevalecentes, 
+especialmente dano de concussão, cortante e perfurante. 
+Para tais criaturas, reduza seus pontos de vida efetivos à 
+metade. Ou ainda melhor, elimine as vulnerabilidades e 
+dê ao monstro frágil menos pontos de vida. 
+ 
+PONTOS DE VIDA EFETIVOS BASEADOS EM  
+RESISTÊNCIAS E IMUNIDADES 
+Nível de Desafio 
+Pretendido 
+Multiplicador de PV 
+por Resistências 
+Multiplicador de PV 
+por Imunidades 
+1–4 
+X 2 
+X 2 
+5–10 
+X 1,5 
+X 2 
+11–16 
+X 1,25 
+X 1,5 
+17 ou maior 
+X 1 
+X 1,25 
+ 
+PASSO 10. BÔNUS DE ATAQUE 
+O bônus de ataque de um monstro tem uma influência 
+direta no seu nível de desafio e vice versa. Você pode 
+determinar o bônus de ataque do seu monstros de duas 
+formas. 
+Use a Tabela. Você pode começar com o nível de 
+desafio pretendido para o monstro e usar a tabela 
+Estatísticas de Monstro por Nível de Desafio para 
+determinar um bônus de ataque apropriado para todos os 
+ataques do monstro, independentemente dos seus valores 
+de habilidade. 
+A tabela apresenta o bônus de ataque base para cada 
+nível de desafio. Sinta-se à vontade para ajudar o bônus 
+de ataque como achar apropriado para combinar com 
+qualquer que seja o conceito que você tem em mente. Por 
+exemplo, o bônus de ataque base para um monstro de 
+nível de desafio 1 é +3, mas se você precisa de mais 
+precisão, aumenta o bônus de acordo. Não se preocupe se 
+o bônus de ataque do monstro não combinar com o nível 
+de desafio pretendido para ele. Outros fatores podem 
+afetar o nível de desafio dele, como mostrado nos passos 
+posteriores. 
+Calcular Bônus de Ataque. Alternativamente, você 
+pode calcular os bônus de ataque de um monstro da 
+mesma forma que um jogador calcula os bônus de ataque 
+do seu personagem. 
+Quando um monstro fizer uma ação que requeira uma 
+jogada de ataque, seu bônus de ataque será igual ao seu 
+bônus de proficiência + seu modificador de Força ou 
+Destreza. Um monstro geralmente aplica seu modificador 
+de Força a ataques corpo-a-corpo e modificador de 
+Destreza em ataques à distância, apesar de criaturas 
+menores, às vezes, usarem Destreza para ambos. 
+Novamente, não se preocupe se os bônus de ataque não 
+combinarem com o nível de desafio pretendido para o 
+monstro. Você sempre pode ajustar o bônus de ataque do 
+monstro posteriormente. 
+ 
+PASSO 11. DANO 
+O dano causado por um monstro – a quantidade de dano 
+que ele causa a cada rodada – tem uma influência direta 
+no seu nível de desafio e vice versa. Você pode determinar 
+o bônus de ataque do seu monstros de duas formas. 
+Use a Tabela. Você pode começar com o nível de 
+desafio pretendido para o monstro e usar a tabela 
+Estatísticas de Monstro por Nível de Desafio para 
+determinar quanto dano o monstro deveria dar a cada 
+rodada. A tabela apresenta uma margem para cada nível 
+de desafio. Não importa como esse dano é dividido ou 
+distribuído; por exemplo, um monstro poderia causar o 
+dano por rodada com um ataque, ou o dano poderia ser 
+dividido entre múltiplos ataques contra um ou mais 
+oponentes. 
+Escolha o tipo de dano baseado em como você 
+imaginou que o dano seria causado. Por exemplo, se o 
+monstro estiver atacando com garras afiadas, o dano que 
+ele causa provavelmente é cortante. Se suas garras são 
+venenosas, uma parte do dano deveria ser de veneno, ao 
+invés de cortante. 
+Se você quer que o dano causado varie levemente de 
+rodada para rodada, você pode traduzir a margem de 
+dano em uma expressão com um único dado (para um 
+monstro com um ataque) ou expressões com vários dados 
+(para um monstro com múltiplos ataques). Por exemplo, 
+um monstro de nível de desafio 2 causa 15–20 de dano por 
+rodada. Se você imaginou a criatura tendo Força 18 (+4 
+de modificador), você poderia dar a ela um ataque corpo-
+a-corpo que cause 3d8 + 4 (média de 17,5) de dano, dividir 
+o dano causado em dois ataques separados que causem 
+1d10 + 4 (média de 9) de dano cada, ou usar qualquer 
+outra combinação onde o dano médio causado caia dentro 
+da margem desejada. 
+Basear o Dano na Arma. Alternativamente, você 
+pode usar uma expressão de dado para representar o 
+dano que um monstro causa em cada um dos seus ataques 
+baseado em qualquer arma que ele esteja usando. 
+Não se preocupe se o dano causado não combine com o 
+nível de desafio pretendido para o monstro. Outros 
+fatores podem afetar o nível de desafio dele, como 
+mostrado nos passos posteriores e você sempre pode 
+ajustar o dano causado pelo monstro posteriormente. 
+Alguns monstros usam armas naturais, como garras 
+ou esporões. Outros empunham armas manufaturadas. 
+Se um monstro tiver armas naturais, você decide 
+quanto dano ele causa com essas armas, assim como o 
+tipo de dano. Veja o Manual dos Monstros para exemplos. 
+
+279 
+ 
+Se um monstro empunha uma arma manufaturada, 
+ele causa dano apropriado a arma. Por exemplo, um 
+machado grande nas mãos de um monstro Médio causa 
+1d12 de dano cortante mais o modificador de Força do 
+monstro, como normal para essa arma. 
+Monstros maiores geralmente empunham armas 
+maiores que causam dados de dano extra ao atingir. 
+Dobre os dados de dano caso a criatura seja Grande, 
+triplique os dados de dano da arma se ela for Enorme e 
+quadruplique os dados de dano da arma se ela for Imensa. 
+Por exemplo, um gigante Enorme empunha um machado 
+grande apropriadamente maior que causa 3d12 de dano 
+cortante (mais seu bônus de Força), ao invés do 1d12 
+normal. 
+Uma criatura tem desvantagem nas jogadas de ataque 
+com uma ama que seja feita sob medida para um atacante 
+maior. Você pode dizer que uma arma feita sob medida 
+para um atacante duas ou mais categorias de tamanho 
+maior é muito grande para a criatura usar. 
+Dano Geral Causado. Para determinar o dano geral 
+causado por um monstro, pegue o dano médio que ele 
+causa em cada um dos seus ataques em uma rodada e 
+junte todos. Se um monstro tiver opções de ataque 
+diferentes, use os ataques mais efetivos do monstro para 
+determinar o dano causado. Por exemplo, um gigante do 
+fogo pode fazer dois ataques com espada grande ou um 
+ataque com pedra em uma rodada. Os ataques com a 
+espada grande causam mais danos, então, o hábito desse 
+ataque determina o dano causado pelo gigante do fogo. 
+Se o dano causado pelo monstro variar de uma rodada 
+para a outra, calcule o dano causado por ele a cada 
+rodada para as três primeiras rodadas de combate e 
+pegue a média. Por exemplo, um dragão branco jovem 
+tem um hábito de ataques múltiplos (um ataque de 
+mordida e dois ataques de garra) que causam uma média 
+de 37 de dano por rodada, assim como sua arma de sopro 
+que causa 45 de dano, ou 90, se atingir dois alvos (e 
+provavelmente vai). Nas três primeiras rodadas de 
+combate, o dragão provavelmente irá usar sua arma de 
+sopro uma vez e seu hábito de ataques múltiplos duas, 
+então, a média de dano causada por ele nas três primeiras 
+rodadas seria (90 + 37 + 37) ÷ 3, ou 54 de dano 
+(arredondado para baixo). 
+Quando estiver calculando o dano causado por um 
+monstro, conte também com características especiais fora 
+de rodada que causem dano, como auras, reações, ações 
+lendária ou ações de covil. Por exemplo, a Aura 
+Flamejante do balor causa 10 de dano de fogo a qualquer 
+criatura que o atinja com um ataque corpo-a-corpo. A 
+aura também causa 10 de dano de fogo a todas as 
+criaturas a até 1,5 metro do balor no início de cada turno 
+dele. Se você considerar que uma criatura do grupo 
+estiver a 1,5 metro do balor todo o tempo, atingindo ele 
+com uma arma corpo-a-corpo a cada rodada, dano causado 
+pelo balor por rodada aumenta em 20. 
+ 
+ATAQUE DE BATEDORES 
+Muitos monstros tem ataques que fazem mais do que causar 
+dano. Alguns efeitos que podem ser adicionados a ataques para 
+dar um pouco mais de tempero incluem: 
+ 
+ Adicionar dano de um tipo diferente ao ataque 
+ Permitir que o monstro agarre o alvo ao atingir 
+ Permitir que o monstro derrube o alvo no chão ao atingir 
+ Impor uma condição no alvo se o ataque atingir e o alvo 
+fracassar num teste de resistência 
+ 
+PASSO 12. CDS DE RESISTÊNCIA 
+Um monstro pode ter um ataque ou algum outro traço 
+que obrigue um alvo a fazer um teste de resistência. As 
+CDs de resistência para resistir a tais efeitos tem uma 
+influência direta no seu nível de desafio e vice versa. Você 
+pode determinar as CDs de resistência de duas formas. 
+Use a Tabela. Você pode começar com o nível de 
+desafio pretendido para o monstro e usar a tabela 
+Estatísticas de Monstro por Nível de Desafio para 
+determinar a CD de resistência apropriada de qualquer 
+efeito que obrigue um alvo a fazer um teste de resistência. 
+Calcule as CDs. Alternativamente, você pode 
+calcular as CDs de resistência do monstro como a seguir: 
+8 + bônus de proficiência do monstro + modificador de 
+habilidade relevante do monstro. Você escolhe a 
+habilidade que melhor se aplica. 
+Por exemplo, se o efeito é um veneno, a habilidade 
+relevante provavelmente seja a Constituição do monstro. 
+Se o efeito for similar ao de uma magia, a habilidade 
+relevante deveria ser a Inteligência, Sabedoria ou 
+Carisma do monstro. 
+Não se preocupe se as CDs de resistência não 
+combinarem com o nível de desafio pretendido para o 
+monstro. Outros fatores podem afetar o nível de desafio 
+do monstro, como mostrado em passos posteriores e você 
+sempre pode ajustar as CDs de resistência 
+posteriormente. 
+ 
+PASSO 13. TRAÇOS ESPECIAIS, AÇÕES E REAÇÕES 
+Alguns traços especiais (como Resistência à Magia), ações 
+especiais (como Invisibilidade Superior) e reações 
+especiais (como Aparar) podem aprimorar a efetividade de 
+combate de um monstro e, potencialmente, aumentar o 
+nível de desafio dele. 
+A tabela Características de Monstro lista diversas 
+características que você pode copiar do Manual dos 
+Monstros. A tabela descreve como as características 
+aumentam a Classe de Armadura, pontos de vida, bônus 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+280 
+ 
+de ataque ou dano causado efetivos com os propósitos de 
+determinar o nível de desafio dele. (As características não 
+mudam realmente as estatísticas do monstro.) 
+Características que não tenham qualquer efeito no nível 
+de desafio do monstro são descritas com um traço (–). 
+Quando atribuir traços especiais, ações ou reações 
+para um monstro, tenha em mente que nem todos os 
+monstros precisam disso. Quanto mais você adiciona, 
+mais complexo (e difícil de conduzir) o monstro se torna. 
+Conjuração Inata e Conjuração. O impacto que os 
+traços especiais Conjuração Inata e Conjuração tem no 
+nível de desafio de um monstro depende das magias que o 
+monstro pode conjurar. Magias que causem mais dano 
+que o hábito de ataque normal do monstro e magias que 
+aumentem a CA ou pontos de vida do monstro precisam 
+ser levadas em consideração para determinar o nível de 
+desafio final do monstro. Veja a seção “Traços Especiais” 
+na introdução do Livro dos Monstros para mais 
+informações sobre esses dois traços especiais. 
+ 
+PASSO 14. DESLOCAMENTO 
+Cada monstro tem um deslocamento de caminhada. 
+(Monstros imóveis tem deslocamento de caminhada de 0 
+metros.) Além do seu deslocamento de caminhada, um 
+monstro pode ter um ou mais outros deslocamentos, 
+incluindo deslocamento de escavação, escalada, voo ou 
+natação. 
+Monstro Voador. Aumente a Classe de Armadura 
+efetiva do monstro em 2 (não sua CA real) se ele puder 
+voar e causar dano à distância e, se o nível de desafio 
+pretendido por 10 ou menor (personagens de nível maior 
+tem uma grande capacidade de causar dano a criaturas 
+voadoras). 
+ 
+PASSO 15. BÔNUS DE TESTES DE RESISTÊNCIA 
+Se você quer que um monstro seja extraordinariamente 
+resistente a certos tipos de efeitos, você pode dar a ele um 
+bônus em um teste de resistência ligado a uma habilidade 
+em particular.  
+Um bônus em teste de resistência é melhor usado para 
+contrapor um valor de habilidade baixo. Por exemplo, um 
+monstro morto-vivo com um valor de Sabedoria baixo 
+poderia ter um bônus no teste de resistência de Sabedoria 
+para explicar o fato de ser mais difícil enfeitiçar, 
+amedrontar ou expulsa-lo que sua Sabedoria indicaria. 
+Um bônus em teste de resistência é igual ao bônus de 
+proficiência do monstro + o modificador de habilidade 
+relevante do monstro. 
+Um monstro com três ou mais bônus em testes de 
+resistência tem uma vantagem defensiva significativa, 
+então, sua CA efetiva (não sua CA real) deveria ser 
+aumentada quando for determinar seu nível de desafio. 
+Se ele tiver três ou quatro bônus, aumenta a CA efetiva 
+em 2. Se ele tiver cinco ou todos os bônus, aumente a CA 
+efetiva em 4. 
+ 
+PASSO 16. NÍVEL DE DESAFIO FINAL 
+A partir desse momento, você tem todas as informações 
+estatísticas que você precisa para calcular o nível de 
+desafio final do monstro. Esse passo é idêntico ao passo 4 
+em “Criando Estatísticas de Monstro Rapidamente”. 
+Calcule o nível de desafio defensivo do monstro e seu 
+nível de desafio ofensivo, então pegue a média para 
+chegar ao nível de desafio final. 
+ 
+ 
+PASSO 17. BÔNUS DE PERÍCIA 
+Se você quer que um monstro seja proficiente em uma 
+perícia, você pode dar a ele um bônus igual ao seu bônus 
+de proficiência em testes relacionados a essa perícia. Por 
+exemplo, um monstro com sentidos apurados poderia ter 
+um bônus em testes de Sabedoria (Percepção), enquanto 
+que um monstro duas caras teria um bônus em testes de 
+Carisma (Enganação). 
+Você pode dobrar o bônus de proficiência para explicar 
+uma elevada maestria. Por exemplo, um duplo é tão bom 
+em enganar os outros que seu bônus em testes de 
+Carisma (Enganação) é igual ao dobro do seu bônus de 
+proficiência + seu modificador de Carisma. 
+Bônus em perícia não influenciam no nível de desafio 
+de um monstro. 
+ 
+PASSO 18. IMUNIDADE A CONDIÇÃO 
+Um monstro pode ser imune a uma ou mais condições 
+debilitantes, e essas imunidades não influenciam no seu 
+nível de desafio. Para descrições das diversas condições, 
+veja o apêndice A do Livro do Jogador. 
+Assim como imunidades a dano, imunidades a 
+condições deveriam ser intuitivas e lógicas. Por exemplo, 
+faz sentido um golem de pedra não poder ser envenenado, 
+já que ele é um constructo sem um sistema nervoso ou 
+órgãos internos. 
+ 
+PASSO 19. SENTIDOS 
+Um monstro pode ter um ou mais dos seguintes sentidos 
+especiais, que são descritos no Manual dos Monstros: 
+percepção às cegas, visão no escuro, sentido sísmico e 
+visão verdadeira. Se o monstro tem sentidos especiais ou 
+não, isso não influencia no seu nível de desafio. 
+Valor de Percepção Passivo. Todos os monstros tem 
+um valor de Sabedoria (Percepção) passivo, que é mais 
+frequentemente usado para determinar se o monstro 
+detecta a aproximação ou inimigos escondidos. O valor de 
+Sabedoria (Percepção) passivo de um monstro é igual a 10 
++ seu modificador de Sabedoria. Se o monstro tiver 
+proficiência na perícia Percepção, seu valor será 10 + seu 
+bônus de Sabedoria (Percepção). 
+ 
+PASSO 20. IDIOMAS 
+Se um monstro consegue falar um idioma não influencia 
+no seu nível de desafio. 
+Um monstro pode dominar quantos idiomas falados 
+você quiser, porém, poucos monstros conhecem mais de 
+um ou dois, e muitos monstros (bestas em particular) não 
+possuem qualquer idioma falado, no entanto. Um monstro 
+que não possua a capacidade de falar ainda pode 
+compreender um idioma. 
+Telepatia. Se um monstro tem telepatia ou não, isso 
+não influencia no seu nível de desafio. Para mais 
+informações sobre telepatia, veja o Manual dos Monstros. 
+ 
+BLOCOS DE ESTATÍSTICAS DE PDM 
+O apêndice B do Manual dos Monstros contém blocos de 
+estatísticas para arquétipos comuns de PdM como 
+bandidos e guardas, assim como dicas para personaliza-
+los. Essas dicas incluem adicionar traços raciais do Livro 
+do Jogador, equipar os PdMs com itens mágicos e troca de 
+armadura, armas e magias. 
+ 
+ 
+ 
+
+281 
+ 
+CARASCTERÍSTICAS DE MONSTRO 
+Nome 
+Exemplo de Monstro 
+Efeito no Nível de Desafio 
+Absorção de Dano 
+Golem de carne 
+– 
+Agarrador 
+Mímico 
+– 
+Agressivo 
+Orc 
+Aumenta o dano por rodada efetivo produzido pelo monstro em 2.  
+Amorfo 
+Pudim negro 
+– 
+Ancestralidade Feérica 
+Drow 
+– 
+Andar na Teia 
+Aranha gigante 
+– 
+Anfíbio 
+Kuo-toa 
+– 
+Anulação 
+Demilich 
+Aumenta a CA efetiva do monstro em 1. 
+Aparar 
+Hobgoblin senhor da 
+guerra 
+Aumenta a CA efetiva do monstro em 1. 
+Aparência Falsa 
+Gárgula 
+– 
+Aparência Ilusória 
+Bruxa verde 
+– 
+Armas Angelicais 
+Deva 
+Aumenta o dano por rodada efetivo produzido pelo monstro na quantidade 
+descrita no traço. 
+Arma de Sopro 
+Dragão negro ancião 
+Para determinar o dano efetivo produzido, considere que a arma de sopro atinge 
+dois alvos e que cada alvo falha no teste de resistência. 
+Armas Mágicas 
+Balor 
+– 
+Aspecto Horripilante 
+Banshee 
+Veja Presença Aterradora. 
+Ataque Surpresa 
+Bugbear 
+Aumenta o dano efetivo do monstro por 1 rodada na quantidade descrita no traço. 
+Aumentar 
+Duergar 
+Aumenta o dano por rodada efetivo produzido pelo monstro na quantidade 
+descrita no traço. 
+Bênção Infernal 
+Cambion 
+Aplica o modificador de Carisma do monstro a sua CA. 
+Bote 
+Tigre 
+Aumenta o dano efetivo do monstro por 1 rodada na quantidade que ele causa 
+com a ação bônus recebida por esse traço. 
+Brutamontes 
+Bugbear 
+Aumenta o dano por rodada efetivo produzido pelo monstro na quantidade 
+descrita no traço. 
+Camuflagem de Terreno 
+Bullywug 
+– 
+Conjuração 
+Lich 
+Veja o passo 13 abaixo de “Criando o Bloco de Estatísticas de um Monstro.” 
+Conjuração Inata 
+Djinni 
+Veja o passo 13 abaixo de “Criando o Bloco de Estatísticas de um Monstro.” 
+Constrição 
+Cobra constritora 
+Aumenta a CA efetiva do monstro em 1. 
+Corpo Elemental 
+Azer 
+Aumenta o dano por rodada efetivo produzido pelo monstro na quantidade 
+descrita no traço. 
+Defesa Psíquica 
+Monge githzerai  
+Aplica o modificador de Sabedoria do monstro a sua CA se o monstro não estiver 
+vestindo armadura ou empunhando um escudo. 
+Descuidado 
+Minotauro 
+– 
+Drenar Vida 
+Inumano 
+– 
+Duas Cabeças 
+Ettin 
+– 
+Eco Localização 
+Horror de gancho 
+– 
+Emboscador 
+Duplo 
+Aumenta o bônus de ataque efetivo do monstros em 1. 
+Enfeitiçar 
+Vampiro 
+– 
+Engolir 
+Behir 
+Considere que o monstro engole uma criatura e causa 2 rodadas de dano de 
+ácido a ela. 
+Escalada Aracnídea 
+Ettercap 
+– 
+Escapada Ágil 
+Goblin 
+Aumenta a CA efetiva e o ataque efetivo do monstro em 4 (considerando que o 
+monstro se esconda a cada rodada).  
+Escavador 
+Tríbulo brutal 
+– 
+Escorregadio 
+Kuo-toa 
+– 
+Estabilidade 
+Dao 
+– 
+Explosão da Morte 
+Magmin 
+Aumenta o dano por rodada efetivo produzido pelo monstro, por 1 rodada, na 
+quantidade descrita no traço e considere que ele afeta duas criaturas. 
+Fedor 
+Troglodita 
+Aumenta a CA efetiva do monstro em 1. 
+Ferimento Enfurecedor 
+Quaggoth 
+Aumenta o dano do monstro, por 1 rodada, na quantidade descrita no traço. 
+Forma Etérea 
+Bruxa da noite 
+– 
+Forma Imutável 
+Golem de ferro 
+– 
+Fortitude de Morto-Vivo 
+Zumbi 
+Aumenta os pontos de vida efetivos do monstro baseado no nível de desafio 
+pretendido: 1–4, 7 pv; 5–10, 14 pv; 11–16, 21 pv; 17 ou mais, 28 pv 
+Frenesi 
+Gnoll 
+Aumenta o dano efetivo por rodada do monstro em 2. 
+Frenesi de Sangue 
+Sahuagin 
+Aumenta o bônus de ataque efetivo do monstro em 4. 
+ 
+
+282 
+ 
+ 
+ 
+Nome 
+Exemplo de Monstro 
+Efeito no Nível de Desafio 
+Furtividade Sombria 
+Demônio das sombras 
+Aumenta a CA efetiva do monstro em 4. 
+Iluminação 
+Caveira flamejante 
+– 
+Imitar 
+Kenku 
+– 
+Implacável 
+Homem-javali 
+Aumenta os pontos de vida efetivos do monstro baseado no nível de desafio 
+pretendido: 1–4, 7 pv; 5–10, 14 pv; 11–16, 21 pv; 17 ou mais, 28 pv 
+Imunidade à Expulsão 
+Ressurgido 
+– 
+Inescrutável 
+Androesfinge 
+– 
+Investida 
+Centauro 
+Aumenta o dano do monstro no ataque na quantidade descrita no traço. 
+Investida 
+Centauro 
+Aumenta o dano do monstro no ataque na quantidade descrita no traço. 
+Invisibilidade 
+Diabrete 
+– 
+Invisibilidade Superior 
+Dragão-fada 
+Aumenta a CA efetiva do monstro em 2. 
+Lembrança Labiríntica 
+Minotauro 
+– 
+Ler Pensamentos 
+Duplo 
+– 
+Liderança 
+Hobgoblin 
+– 
+Mergulho 
+Aarakocra 
+Aumenta o dano efetivo produzido pelo monstro em um ataque na quantidade 
+descrita no traço. 
+Metamorfo 
+Homem-rato 
+– 
+Molinete 
+Estrangulador 
+– 
+Monstro de Cerco 
+Elemental da terra 
+– 
+Movimento Incorpóreo 
+Fantasma 
+– 
+Mudar Forma 
+Dragão de latão ancião 
+– 
+Pele de Camaleão 
+Troglodita 
+– 
+Percepção Transcendental 
+Kuo-toa 
+– 
+Possessão 
+Fantasma 
+Dobra os pontos de vida efetivos do monstro. 
+Prender a Respiração 
+Povo lagarto 
+– 
+Presença Aterradora 
+Dragão negro ancião 
+Aumenta os pontos de vida efetivos do monstro em 25%, se o monstro foi feito 
+para enfrentar personagens de 10° nível ou inferior.  
+Reativa 
+Marilith 
+– 
+Redirecionar Ataque 
+Chefe goblin  
+– 
+Regeneração 
+Troll 
+Aumenta os pontos de vida efetivos do monstro em 3 x o número de pontos de 
+vida regenerado a cada rodada. 
+Rejuvenescimento 
+Lich 
+– 
+Resistência à Expulsão 
+Lich 
+– 
+Resistência à Magia 
+Balor 
+Aumenta a CA efetiva do monstro em 2. 
+Resistência Lendária 
+Dragão negro ancião 
+Cada uso diário desse traço aumenta os pontos de vida efetivos do monstro 
+baseado no nível de desafio pretendido: 1–4, 10 pv; 5–10, 20 pv; 11 ou mais, 30 pv. 
+Resolução 
+Diabo barbado 
+– 
+Salto Parado 
+Bullywug 
+– 
+Sensibilidade à Luz 
+Demônio das sombras 
+– 
+Sensibilidade à Luz Solar 
+Kobold 
+– 
+Sentido na Teia 
+Aranha gigante 
+– 
+Sentido Cego 
+Grimlock 
+– 
+Sentidos Aguçados 
+Cão infernal 
+– 
+Sobrevoo 
+Peryton 
+– 
+Susceptibilidade à Antimagia Espada voadora 
+– 
+Táticas de Matilha 
+Kobold 
+Aumenta o bônus de ataque efetivo do monstro em 1. 
+Teia 
+Aranha gigante 
+Aumenta a CA efetiva do monstro em 1. 
+Teletransporte 
+Balor 
+– 
+Transferência de Dano 
+Mantor 
+Dobra os pontos de vida efetivos do monstro. Aumente o dano efetivo por 
+rodada do monstro em um terço dos pontos de vida dele. 
+Vantagem Marcial 
+Hobgoblin 
+Aumenta o dano efetivo de um ataque por rodada na quantidade recebida pelo 
+traço. 
+Visão Diabólica 
+Diabo farpado 
+– 
+ 
+ 
+ 
+ 
+ 
+
+283 
+ 
+Se você deseja pegar um bloco de estatísticas de um 
+PdM e adapta-lo para uma raça de monstro específica, 
+aplique os modificadores de habilidade e adicione as 
+características listadas na tabela Características de PdM. 
+Se o CA, pontos de vida, bônus de ataque ou dano do PdM 
+mudarem, recalcule seu nível de desafio. 
+ 
+CRIANDO PDMS DO ZERO 
+Se você precisa de estatísticas completamente novas para 
+um PdM, você tem duas opções: 
+ Você pode criar um bloco de estatísticas de PdM 
+(similar aos do Manual dos Monstros) como você faria 
+com um bloco de estatísticas de um monstro, como 
+discutido na seção anterior. 
+ Você pode construir um PdM como faria com um 
+personagem de jogador, como discutido no Livro do 
+Jogador. 
+Se você decidir construir um PdM da mesma forma 
+que construiria um personagem de jogador, você pode 
+ignorar a escolha de um antecedente e, ao invés, escolher 
+duas proficiências em perícia para o PdM. 
+A tabela Características de PdM resume os 
+modificadores de habilidade e características de várias 
+raças não-humanas, assim como várias criaturas do 
+ 
+CARASCTERÍSTICAS DE PDM 
+Raça 
+Modificadores de Habilidade Características 
+Aarakocra 
++2 Des, +2 Sab 
+Ataque de Mergulho; ação de ataque com garras; deslocamento 6 m, voo 15 m, 
+fala Auran 
+Anão* 
++2 For ou +1 Sab, +2 Con 
+Resiliência Anã, Especialização em Rochas; deslocamento 7,5 m; visão no escuro   
+18 m; fala Comum e Anão 
+Bullywug 
+–2 Int, –2 Car 
+Anfíbio, Falar com Sapos e Rãs, Camuflagem Pantanosa, Salto Parado; 
+deslocamento 6 m, natação 12 m; fala Bullywug 
+Draconato* 
++2 For, +1 Car 
+Arma de Sopro (use o nível de desafio ao invés do nível para determinar o dano), 
+Resistência a Dano, Ancestralidade Dracônica; fala Comum e Dracônico 
+Drow* 
++2 Des, +1 Car 
+Ancestralidade Feérica, característica de Conjuração Inata do drow, Sensibilidade à 
+Luz Solar; visão no escuro 36 m; fala Élfico e Subcomum 
+Elfo* 
++2 Des, +1 Int ou Sab 
+Ancestralidade Feérica, Transe; visão no escuro 18 m; proficiência na perícia 
+Percepção; fala Comum e Élfico 
+Esqueleto 
++2 Des, –4 Int, –4 Car 
+Vulnerável a dano de concussão; imune a dano de veneno e exaustão; não pode 
+ser envenenado; visão no escuro 18 m; não consegue falar, mas compreende os 
+idiomas que conhecia em vida 
+Gnoll 
++2 For, –2 Int 
+Frenesi; visão no escuro 18 m; fala Gnoll 
+Gnomo* 
++2 Int, +1 Des ou Con 
+Esperteza Gnômica; tamanho Pequeno; deslocamento 7,5 m; visão no escuro 18 m; 
+fala Comum e Gnômico 
+Gnomo, profundezas +1 For, +2 Des 
+Esperteza Gnômica, Conjuração Inata, Especialização em Rochas; tamanho Pequeno; 
+deslocamento 6 m; visão no escuro 36 m; fala Gnômico, Terran e Subcomum 
+Goblin 
+–2 For, +2 Des 
+Escapada Ágil; tamanho Pequeno; visão no escuro 18 m; fala Comum e Goblin 
+Grimlock 
++2 For, –2 Car 
+Sentido Cego, Audição e Olfato Aguçados, Camuflagem Rochosa; não pode ser 
+cegado; percepção às cegas 9 m ou 3 m enquanto estiver surdo (cego além desse 
+raio); fala Subcomum 
+Halfling* 
++2 Des, +1 Con ou Car 
+Bravura, Agilidade Halfling, Sortudo; tamanho Pequeno; deslocamento 7,5 m; fala 
+Comum e Halfling 
+Hobgoblin 
+Nenhum 
+Vantagem Marcial; visão no escuro 18 m; fala Comum e Goblin 
+Kenku 
++2 Des 
+Emboscador, Imitar; compreende Auran e Comum, mas fala apenas através do 
+traço Imitar 
+Kobold 
+–4 For, +2 Des 
+Táticas de Matilha, Sensibilidade à Luz Solar; tamanho Pequeno; visão no escuro 18 
+m; fala Comum e Dracônico 
+Kuo-toa 
+Nenhum 
+Anfíbio, Percepção Transcendental, Escorregadio, Sensibilidade à Luz Solar; 
+deslocamento 9 m, natação 9 m; visão no escuro 36 m; fala Subcomum 
+Meio-elfo* 
++1 Des, +1 Int, +2 Car 
+Ancestralidade Feérica; visão no escuro 18 m; proficiência em duas perícias; fala 
+Comum e Élfico 
+Meio-orc* 
++2 For, +1 Con 
+Resistência Implacável; visão no escuro 18 m; proficiência na perícia Intimidação; 
+fala Comum e Orc 
+Orc 
++2 For, –2 Int 
+Agressivo; visão no escuro 18 m; fala Comum e Orc 
+Povo do mar 
+Nenhum 
+Anfíbio; deslocamento 3 m, natação 12 m; fala Aquan e Comum 
+Povo lagarto 
++2 For, –2 Int 
+Prender a Respiração (15 min.), +3 de bônus de armadura natural na CA; 
+deslocamento 9 m, natação 9 m; fala Dracônico 
+Tiefling* 
++1 Int, +2 Car 
+Legado Infernal (use o nível de desafio ao invés do nível para determinar as 
+magias), resistência a dano de fogo; visão no escuro 18 m, fala Comum e Infernal 
+Troglodita 
++2 For, +2 Con, –4 Int, –4 Car 
+Pele de Camaleão, Fedor, Sensibilidade à Luz Solar; +1 de bônus de armadura 
+natural na CA; visão no escuro 18 m; fala Troglodita 
+Zumbi 
++1 For, +2 Con, –6 Int, –4 Sab, 
+–4 Car 
+Fortitude de Morto-Vivo; imune a dano de veneno; não pode ser envenenado; 
+visão no escuro 18 m; não consegue falar, mas compreende os idiomas que 
+conhecia em vida 
+* Veja o Livro do Jogador para descrições dos traços dessa raça, nenhum deles altera o nível de desafio do PdM. 
+ 
+

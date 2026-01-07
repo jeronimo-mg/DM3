@@ -1,0 +1,754 @@
+Title: Combate.....................................................................
+Pages: 248-252
+
+248 
+ 
+Pontos de Vida. Os pontos de vida de um objeto 
+medem quando dano ele pode suportar antes de perder 
+sua integridade estrutural. Objetos resistentes tem mais 
+pontos de vida que os frágeis. Objetos grandes também 
+tendem a ter mais pontos de vida que os pequenos, a não 
+ser que quebrar uma pequena parte do objeto seja tão 
+eficiente quanto quebrar a coisa toda. A tabela Pontos de 
+Vida de Objeto fornece sugestões de pontos de vida para 
+objetos frágeis e resistentes que sejam Grandes ou 
+menores. 
+ 
+PONTOS DE VIDA DE OBJETO 
+Tamanho 
+Frágil 
+Resistente 
+Miúdo (garrafa, fechadura) 
+2 (1d4) 
+5 (2d4) 
+Pequeno (baú, alaúde) 
+3 (1d6) 
+10 (3d6) 
+Médio (barril, lustre) 
+4 (1d8) 
+18 (4d8) 
+Grande (carroça, janela 3 m por 3 m) 
+5 (1d10) 
+27 (5d10) 
+ 
+Objetos Enormes e Imensos. Armas normais tem 
+pouca utilidade contra objetos Enormes e Imensos, como 
+uma estátua colossal, uma coluna de pedra gigante ou um 
+pedregulho maciço. Digo isso, uma tocha pode queimar 
+uma tapeçaria Enorme e uma magia terremoto pode 
+reduzir um colosso a escombros. Você pode monitorar os 
+pontos de vida de objetos Enormes ou Imensos se quiser, 
+ou você pode simplesmente decidir quanto tempo o objeto 
+consegue suportar qualquer que seja a arma ou força que 
+está agindo contra ele. Se você monitorar os pontos de 
+vida para o objeto, divida-o em seções Grandes ou 
+menores e monitore cada seção de pontos de vida 
+separadamente. Destruir uma dessas seções poderia 
+arruinar todo o objeto. Por exemplo, uma estátua Imensa 
+de um humanoide poderia desmoronar quando uma de 
+suas pernas Grandes fosse reduzida a 0 pontos de vida. 
+Objetos e Tipos de Dano. Objetos são imunes a dano 
+de veneno e psíquico. Você pode decidir que alguns tipos 
+de dano são mais eficientes contra um objeto ou 
+substância em particular que outros. Por exemplo, dano 
+de concussão funciona melhor para esmagar coisas, mas 
+não para cortar uma corda ou couro. Objetos de papel ou 
+tecido poderiam ser vulneráveis a dano de fogo e elétrico. 
+Uma picareta pode desbastar pedra, mas não consegue 
+derrubar uma árvore com eficiência. Como sempre, use 
+seu bom senso. 
+Limite de Dano. Objetos grandes como muralhas de 
+castelo frequentemente possuem resistência extra 
+representada por um limite de dano. Um objeto com um 
+limite de dano tem imunidade a todos os danos, a não ser 
+que sofra uma quantidade de dano maior que seu limite 
+de dano, nesse caso ele sofre dano normalmente. 
+Qualquer dano que fracasse em atingir ou exceder o 
+limite de dano do objeto é considerado superficial e não 
+reduzi os pontos de vida do objeto. 
+ 
+COMBATE 
+Esta seção desenvolve as regras de combate do Livro do 
+Jogador e oferece dicas para manter o jogo correndo 
+suave quando uma luta acontece. 
+ 
+MONITORANDO A INICIATIVA 
+Você pode usar diversos métodos diferentes para 
+monitorar o que acontece quando estiver em combate. 
+ 
+LISTA ESCONDIDA 
+Muitos Mestres monitora a iniciativa em uma lista que os 
+jogadores não podem ver: geralmente um pedaço de papel 
+atrás da barreira do Mestre ou planilha eletrônica em um 
+tablet. Esse método permite que você monitore os 
+combatentes que ainda não tenha se revelado e você pode 
+usar a lista de iniciativa como um lugar para registrar os 
+pontos de vida dos monstros, assim como outras 
+anotações úteis. 
+O lado negativo dessa abordagem é que você precisa 
+lembrar os jogadores rodada após rodada quando seus 
+turnos chegaram. 
+ 
+LISTA VISÍVEL 
+Você pode usar uma lousa para monitorar a iniciativa. 
+Conforme os jogadores falam seu resultado de iniciativa, 
+escreva-os na lousa em ordem do maior para o menor, 
+deixando espaço entre cada nome. Ou escreva as 
+iniciativas dos monstros na mesma lista ao mesmo tempo 
+ou adicione-as a lista no primeiro turno de cada monstro. 
+Como uma melhoria adicional, use imãs que você 
+possa prender a uma lousa de metal com os nomes dos 
+personagens e monstros escritos neles, ou escreva esses 
+nomes em cartões presos pelos imãs. 
+Uma lista visível permite que todos vejam a ordem de 
+jogo. Os jogadores sabem quando seu turno irá chegar e 
+eles podem começar a planejar suas ações com 
+antecedência. Uma lista visível também remove qualquer 
+incerteza sobre quando os monstros irão agir no combate. 
+Uma variação da lista visível é dar a um jogador a 
+responsabilidade de monitorar a iniciativa, ou em uma 
+lousa ou em um pedaço de papel que os outros jogadores 
+possam ver. Esse método reduz o número de coisas que 
+você precisa monitorar sozinho. 
+ 
+CARTÃO DE ÍNDICE 
+Nessa abordagem, cada personagem tem uma cartão de 
+índice, assim como cada grupo de monstros idênticos. 
+Quando os jogadores falam seus resultados de iniciativa 
+para você, escreva o número no cartão de índice dos 
+personagens deles. Faça o mesmo quando jogar a 
+iniciativa dos monstros. Então arrume os cartões em 
+ordem do maior para o menor. Começando pelo topo, você 
+coloca embaixo da pilha. Quando você chamar o nome do 
+personagem cujo turno chegou, também mencione quem é 
+o próximo, fazendo o jogador começar a pensar com 
+antecedência. Após cada personagem ou grupo de 
+monstros agir, o cartão do topo é movido para baixo da 
+pilha. 
+De início, os jogadores não sabem a ordem de jogo 
+quando você usa cartões de combate e eles não sabem 
+onde os monstros caíram na ordem até os monstros 
+agirem. 
+ 
+MONITORANDO OS PONTOS DE  
+VIDA DOS MONSTROS 
+Durante um encontro de combate, você precisa monitorar 
+quanto dano cada monstro sofreu. A maioria dos Mestre 
+monitora o dano secretamente, assim os jogadores não 
+sabem quantos pontos de vida um monstro ainda tem. Se 
+você escolhe ser reservado ou não, cabe a você. O 
+importante é que os pontos de vida de cada monstro 
+sejam monitorados individualmente. 
+Monitorar o dano para um ou dois monstros não é 
+oneroso, mas ajuda ter um sistema para grupos maiores 
+de monstros. Se você não estiver usando miniaturas ou 
+outras ajudas visuais, a forma mais fácil de monitorar 
+seus monstros é atribuir características únicas a eles. 
+Descrições como “o ogro com a cicatriz horrenda” e “o ogro 
+
+249 
+ 
+com o elmo de chifres” ajuda você e seus jogadores a 
+monitorar qual monstro é qual. Por exemplo, imagine que 
+você está conduzindo um encontro com três ogros, cada 
+um deles tem 59 pontos de vida. Quando a iniciativa por 
+jogada, anote os pontos de vida de cada ogro e adicione 
+anotações (e até um nome, se quiser) para diferenciar 
+cada um: 
+Krag (ogro c/ cicatriz): 59 
+Thod (ogro c/ elmo): 59 
+Mur (ogro que fede a cocô): 59 
+Se você usar miniaturas para representar os monstros, 
+uma forma fácil de diferencia-los é dar a cada um uma 
+miniatura única. Se você usar miniaturas idênticas para 
+representar diversos monstros, você pode etiquetar as 
+miniaturas com pequenos adesivos de cores diferentes ou 
+adesivos com letras ou números diferentes neles. 
+Por exemplo, em um encontro de combate com três 
+ogros, você poderia usar três miniaturas idênticas de 
+ogros etiquetadas com adesivos marcados com A, B e C, 
+respectivamente. Para monitorar os pontos de vida os 
+ogros, você pode classifica-los por letra, então subtraia o 
+dano dos pontos de vida deles conforme eles sofrerem. 
+Suas anotações se pareceriam com algo similar a isso, 
+após algumas rodadas de combate:  
+Ogro A: 59 53 45 24 14 9 morto 
+Ogro B: 59 51 30 
+Ogro C: 59 
+Os jogadores frequentemente perguntam como um 
+monstro ferido está. Nunca sinta que você precisa revelar 
+os pontos de vida exatos, mas se um monstro estiver com 
+metade do seu máximo de pontos de vida, é justo dizer 
+que ele tem ferimentos visíveis e parece abatido. Você 
+pode descrever um monstro que tenha perdido metade dos 
+seus pontos de vida como ensanguentado, dando aos 
+jogadores um sentimento de progresso na luta contra um 
+oponente resistente e ajudando-os a julgar quando usar 
+suas magias e habilidades mais poderosas. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+USANDO E MONITORANDO CONDIÇÕES 
+Diversas regras e características no jogo são claras 
+quando elas aplicam uma condição a uma criatura. Você 
+também pode aplicar condições num instante. Elas devem 
+ser intuitivas para você. Por exemplo, se um personagem 
+estiver em um estado, como dormindo, em que falte 
+consciência, você pode dizer que ele está inconsciente. Ou 
+o personagem apenas tropeçou no chão? Ele agora está 
+caído. 
+Monitorar as condições pode se tornar complicado. 
+Para os monstros, geralmente é mais fácil monitorar as 
+condições em cartões de combate ou onde quer que você 
+anote a iniciativa. Os jogadores deveriam se lembrar de 
+quaisquer condições afetando seus personagens. Já que os 
+jogadores tem incentivo para esquecer ou omitir condições 
+prejudiciais, as condições do personagem também podem 
+ser marcadas em cartões de combate ou em uma lousa. 
+Você também poderia tentar monitorar uma provisão 
+de cartões de índice em mãos, descrevendo as condições e 
+seus efeitos. Então, dê os cartões para os jogadores 
+quando as condições aparecerem. Ter um cartão de índice 
+rosa-choque no topo da ficha de personagem pode ajudar 
+até o jogador mais distraído a lembrar os efeitos de estar 
+enfeitiçado ou amedrontando. 
+ 
+MONSTROS E ACERTOS CRÍTICOS 
+Um monstro segue as mesmas regras para acertos críticos 
+que um personagem de jogador. Dito isso, se você usar o 
+dano médio de um monstro, ao invés de rola-lo, você pode 
+se perguntar como lidar com um acerto crítico. Quando o 
+monstro atinge um acerto crítico, role todos os dados de 
+dano associados ao acerto e então adicione o dano médio. 
+Por exemplo, se um goblin normalmente causa 5 (1d6 + 2) 
+de dano cortante em um acerto e atinge um acerto crítico, 
+ele causará 5 + 1d6 de dano cortante. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+250 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+IMPROVISANDO DANO 
+Um monstro ou efeito geralmente especifica a quantidade 
+de dano que causa. Em alguns casos, no entanto, você 
+precisa determinar o dano na hora. A tabela 
+Improvisando Dano dá sugestões de como você fazer isso. 
+ 
+IMPROVISANDO DANO 
+Dados Exemplos 
+1d10 
+Queimado com brasa, atingido pela queda de uma 
+estante, espetado por uma agulha envenenada 
+2d10 
+Ser atingido por um relâmpago, cair em uma fogueira 
+4d10 
+Atingido por destroços em um túnel desmoronando, 
+cair em um tanque de ácido 
+10d10 Esmagado por paredes se fechando, atingido por 
+lâminas de metal giratórias, andar por um rio de lava 
+18d10 Ser imerso em lava, ser atingido por uma fortaleza 
+voadora em queda 
+24d10 Cair em um redemoinho de fogo no Plano Elemental do 
+Fogo, ser esmagado pelas mandíbulas de uma criatura 
+quase divina ou por um monstro do tamanho da lua 
+ 
+A tabela Gravidade do Dano por Nível é uma guia de 
+quão mortal esses valores de dano são para os 
+personagens de níveis variados. Cruze as referências do 
+nível de um personagem com o dano sendo causado para 
+medir a gravidade do dano. 
+ 
+GRAVIDADE DO DANO POR NÍVEL 
+Nível de Personagem Inconveniente 
+Perigosa 
+Mortal 
+1°–4° 
+1d10 
+2d10 
+4d10 
+5°–10° 
+2d10 
+4d10 
+10d10 
+11°–16° 
+4d10 
+10d10 
+18d10 
+17°–20° 
+10d10 
+18d10 
+24d10 
+ 
+Dano suficiente para causar um inconveniente 
+raramente oferece um risco de morte para os personagens 
+do nível mostrado, mas um personagem gravemente 
+enfraquecido poderia ser derrubado por esse dano. 
+Em contraste, uma quantidade de dano perigosa 
+impõe uma ameaça significativa para personagens 
+enfraquecidos e podem potencialmente matar um 
+personagem do nível mostrado caso esse personagem 
+tenha muitos pontos de vida faltando. 
+Como o nome sugere, uma quantidade de dano mortal 
+é suficiente para levar um personagem do nível mostrado 
+a 0 pontos de vida. Esse nível de dano pode matar até 
+personagens poderosos de imediato se eles já estiverem 
+feridos. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ADJUDICANDO AS ÁREAS DE EFEITO 
+Muitas magias e outras características criam áreas de 
+efeito, como um cone ou esfera. Se você não estiver 
+usando miniatura ou outra ajuda visual, às vezes pode ser 
+difícil determinar quem está na área de efeito e quem não 
+está. A forma mais fácil de decidir tal incerteza é seguir 
+seus instintos e dizer o que acontece. 
+Se você gostaria de mais orientação, considere usar a 
+tabela Alvos em Áreas de Efeito. Para usar a tabela, 
+imagine que combatentes estão próximos uns dos outros e 
+deixe a tabela guia-lo para determinar o número desses 
+combatentes que são pegos pela área de efeito. Adicione 
+ou subtraia alvos baseado em quão longe os alvos em 
+potencial estariam. Considere rolar 1d3 para determinar 
+a quantidade a ser adicionada ou subtraída. 
+ 
+ALVOS EM ÁREAS DE EFEITO 
+Área 
+Número de Alvos 
+Cone 
+Tamanho ÷ 3 (arredondado para cima) 
+Cubo ou quadrado 
+Tamanho ÷ 1,5 (arredondado para cima) 
+Cilindro 
+Raio ÷ 1,5 (arredondado para cima) 
+Linha 
+Comprimento ÷ 9 (arredondado para cima) 
+Esfera ou círculo 
+Raio ÷ 1,5 (arredondado para cima) 
+ 
+Por exemplo, se um mago direcionar mãos flamejantes 
+(um cone de 4,5 metros) em um grupo de orcs próximos, 
+você poderia usar a tabela e dizer que dois orcs são 
+afetados (4,5 ÷ 3 = 1,5, arredondado para cima para 2). De 
+forma similar, um feiticeiro poderia lançar um relâmpago 
+(linha de 30 metros) em alguns ogros e hobgoblins, e você 
+poderia usar a tabela para dizer que quatro dos monstros 
+foram afetados (30 ÷ 9 = 3,33, arredondado para cima 
+para 4). 
+Essa abordagem se baseia em simplicidade ao invés de 
+precisão espacial. Se você preferir nuances mais táticas, 
+considere usar miniaturas. 
+ 
+LIDANDO COM TURBAS 
+Manter o combate em movimento num ritmo acelerado 
+pode ser difícil quando existem dezenas de monstros 
+envolvidos na batalha. Quando estiver lidando com uma 
+campo de batalha lotado, você pode acelerar o jogo ao 
+ignorar as jogadas de ataque em troca de uma média 
+
+251 
+ 
+numérica aproximada de acertos que um grupo grande de 
+monstros pode infligir a um alvo. 
+Ao invés de jogar uma jogada de ataque, determine a 
+rolagem mínima no d20 que uma criatura precisa para 
+atingir um alvo ao subtrair seu bônus de ataque da CA do 
+alvo. Você precisará se referir ao resultado ao longo da 
+batalha, por isso, é melhor anota-lo. 
+Procure a rolagem mínima no d20 necessária na tabela 
+Ataques da Turba. A tabela mostra a você quantas 
+criaturas que precisam dessa rolagem de dados ou maior 
+devem atacar um alvo para que uma delas atinja. Se essa 
+quantidade de criaturas atacar o alvo, seus esforços 
+combinados resultam em uma delas atingindo o alvo. 
+Por exemplo, oito orcs cercam um guerreiro. O bônus 
+de ataque dos orcs é +5 e o CA do guerreiro é 19. Os orcs 
+precisam de 14 ou mais para atingir o guerreiro. De 
+acordo com a tabela, para cada três orcs que atacarem o 
+guerreiro, um irá atingir. Existem orcs suficientes para 
+dois grupos de três. Os orcs restantes falham em atingir o 
+guerreiro. 
+Se as criaturas atacantes causarem quantidades 
+diferentes de dano, considere que a criatura que causa 
+mais dano é a que atingiu. Se a criatura que atingiu tiver 
+ataques múltiplos com o mesmo bônus de ataque, 
+considere que ela atingiu uma vez com cada um desses 
+ataques. Se os ataques da criatura tiverem bônus 
+diferentes, realize cada ataque separadamente. 
+Esses sistema de resolução de ataques ignora acertos 
+críticos em troca de reduzir o número de rolagens de 
+dados. Conforme o número de combatentes se reduzir, 
+volte a usar as rolagens de dado individuais para evitar 
+situações onde um lado não tem possibilidade de atingir o 
+outro. 
+ 
+USANDO MINIATURAS 
+Em combate, os jogadores frequentemente podem contar 
+com suas descrições para visualizar onde seus 
+personagens estão em relação aos inimigos nas 
+redondezas. Algumas batalhas complexas, no entanto, são 
+mais fáceis de conduzir com ajudas visuais, as mais 
+comuns são miniaturas e um matriz. Se você gosta de 
+construir um modelo de terreno, criar masmorras 
+tridimensionais ou desejar mapas em longas lousas de 
+vinil, você também deveria considerar o uso de 
+miniaturas. 
+O Livro do Jogador oferece regras simples para 
+descrever combates usando miniaturas em uma matriz. 
+Essa seção expande esse material. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ATAQUES DA TURBA 
+Jogadas de d20 
+Necessárias 
+Atacantes Necessários 
+para que Um Atinja 
+ 
+1–5 
+1 
+ 
+6–12 
+2 
+ 
+13–14 
+3 
+ 
+15–16 
+4 
+ 
+17–18 
+5 
+ 
+19 
+10 
+ 
+20 
+20 
+ 
+ 
+MAPAS TÁTICOS 
+Você pode desejar mapas táticos com marcadores 
+coloridos em uma lousa de vinil com quadrados de 2,5 
+centímetros, ou uma grande folha de papel, ou em uma 
+superfície plana similar. Mapas impressos em tamanhos 
+grandes, mapas montados com folhas de papelão e 
+terrenos esculpidos em gesso ou resina também são 
+divertidos.  
+A unidade mais comum para mapas táticos é o 
+quadrado de 1,5 metro e mapas com matriz de combate 
+estão prontamente disponíveis e fáceis e cria. Porém, você 
+não precisa usar uma matriz o tempo todo. Você pode 
+medir distâncias com uma fita métrica, barbantes, réguas 
+ou tubos cortados num comprimento específico. Outra 
+opção é uma superfície de jogo coberta com hexágonos de 
+2,5 centímetros (frequentemente chamados de hex), que 
+combinam a contagem fácil de uma matriz com a 
+flexibilidade de movimento maior de não usar uma 
+matriz. Corredores de masmorras com paredes retas e 
+ângulos retos não são facilmente mapeados em 
+hexágonos, no entanto. 
+ 
+TAMANHO DE CRIATURA NOS QUADRADOS E 
+HEXÁGONOS 
+O tamanho de uma criatura determina quantos espaços 
+ela ocupa em quadrados e hexágonos, como mostrado na 
+tabela Tamanho de Criatura e Espaço. Se a miniatura 
+que você está usando para um monstro ocupa um espaço 
+diferente do mostrado na tabela, tudo bem, mas considere 
+o tamanho oficial do monstro para todas as regras. Por 
+exemplo, você poderia usar uma miniatura que tem um 
+tamanho base Grande para representar um gigante 
+Enorme. Esse gigante ocupa menos espaço no campo de 
+batalha que seu tamanho sugere, mas ele continua 
+Enorme com os propósitos de regras como agarrar. 
+ 
+TAMANHO DE CRIATURA E ESPAÇO 
+Tamanho 
+Espaço: Quadrados 
+Espaço: Hexágonos 
+Miúdo 
+4 por quadrado 
+4 por hexágono 
+Pequeno 
+1 quadrado 
+1 hexágono 
+Médio 
+1 quadrado 
+1 hexágono 
+Grande 
+4 quadrados (2 por 2) 
+3 hexágonos 
+Enorme 
+9 quadrados (3 por 3) 
+7 hexágonos 
+Imenso 
+16 quadrados (4 por 4) 
+ou mais 
+12 hexágonos ou 
+mais 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+252 
+ 
+ÁREA DE EFEITO 
+A área de efeito de uma magia, habilidade de monstro ou 
+outra característica deve ser traduzida em quadrados ou 
+hexágonos para determinar quais alvos em potencial 
+estão na área e quais não estão. 
+Escolha uma interseção de quadrados ou hexágonos 
+como ponto de origem de uma área de efeito, então siga as 
+regras normalmente. Se uma área de efeito for circular e 
+cobrir, pelo menos metade de um quadrado, ela afeta esse 
+quadrado. 
+ 
+LINHA DE VISÃO 
+Para determinar precisamente se existe linha de visão 
+entre dois espaços, escolha uma quina de um espaço e 
+trace uma linha imaginaria dessa quina até qualquer 
+parte do outro espaço. Se, pelo menos, uma dessas linhas 
+não passar por cima ou tocar um objeto ou efeito que 
+bloqueie a visão – como uma parede de pedra, uma 
+cortina grossa ou nuvem de neblina densa – então existe 
+linha de visão. 
+ 
+COBERTURA 
+Para determinar se um alvo tem cobertura contra um 
+ataque ou outro efeito em uma matriz, escolha uma quina 
+do espaço do atacante ou do ponto de origem de uma área 
+de efeito. Então trace uma linha dessa quina para cada 
+quina de qualquer quadrado ocupado pelo alvo. Se uma 
+ou duas dessas linhas estiverem bloqueadas por um 
+obstáculo (incluindo outra criatura), o alvo tem meia-
+cobertura. Se três ou quatro dessas linhas estiverem 
+bloqueadas, mas o ataque ainda puder alcançar o alvo 
+(como quando o alvo está atrás de uma seteira), o alvo 
+tem três-quartos de cobertura. 
+Em hexágonos, use o mesmo processo da matriz, 
+desenhando linhas entre os cantos dos hexágonos. O alvo 
+tem meia-cobertura se até três linhas forem bloqueadas 
+por um obstáculo e três-quartos de cobertura se quatro ou 
+mais linhas forem bloqueadas, mas o ataque ainda puder 
+alcançar o alvo. 
+ 
+REGRA OPCIONAL: FLANQUEANDO 
+Se você usa miniaturas regularmente, flanquear dá aos 
+combatentes uma forma simples de ganhar vantagem em 
+uma jogada de ataque contra um inimigo em comum. 
+Uma criatura não pode flanquear um inimigo que não 
+possa ver. Uma criatura não pode flanquear enquanto 
+estiver incapacitada. Uma criatura Grande ou maior está 
+flanqueada contanto que, pelo menos, um quadrado ou 
+hexágono do seu espaço se qualifique para o 
+flanqueamento. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Flanqueando em Quadrados. Quando uma criatura 
+e, pelo menos, um de seus aliados estão adjacentes a um 
+inimigo e em lados ou cantos opostos do espaço do 
+inimigo, eles flanqueiam o inimigo e cada um deles tem 
+vantagem nas jogadas de ataque corpo-a-corpo feitas 
+contra ele. 
+Quando estiver em dúvida sobre se duas criaturas 
+estão flanqueando um inimigo na matriz, trace uma linha 
+imaginaria entre os centros dos espaços das criaturas. Se 
+a linha passar por lados ou cantos opostos do espaço do 
+inimigo, ele está sendo flanqueado. 
+Flanqueando em Hexágonos. Quando uma criatura 
+e, pelo menos, um de seus aliados estão adjacentes a um 
+inimigo e em lados opostos do espaço do inimigo, eles 
+flanqueiam o inimigo e cada um deles tem vantagem nas 
+jogadas de ataque contra ele. Em hexágonos, conte ao 
+redor do inimigo de uma criatura até seu aliado. Contra 
+uma criatura Média ou menor, os aliados flanqueiam se 
+existirem 2 hexágonos entre eles. Contra uma criatura 
+Grande, os aliados flanqueiam se existirem 4 hexágonos 
+entre eles. Contra uma criatura Enorme, precisam haver, 
+pelo menos, 6 hexágonos entre eles. 
+ 
+REGRA OPCIONAL: DIAGONAIS 
+O Livro do Jogador apresenta um método simples de 
+contar o movimento e medir o alcance na matriz: conte 
+cada quadrado como 1,5 metro, mesmo que você esteja se 
+movimentando diagonalmente. Apesar disso ser mais 
+rápido em jogo, isso quebra as leias da geometria e é 
+impreciso em distâncias longas. Essa regra opcional 
+fornece mais realismo, mas é necessário mais esforço 
+durante o combate. 
+Quando estiver medindo alcance ou movimento 
+diagonalmente em uma matriz, o primeiro quadrado em 
+diagonal conta como 1,5 metro, mas o segundo quadrado 
+em diagonal conta como 3 metros. Esse padrão de 1,5 
+metro e depois 3 metros continua sempre que você contar 
+diagonalmente, mesmo que você se mova horizontalmente 
+ou verticalmente em pedaços diferentes do movimento 
+diagonal. Por exemplo, um personagem poderia se mover 
+um quadrado diagonalmente (1,5 metro), então três 
+quadrados em linha reta (4,5 metros) e então outro 
+quadrado diagonalmente (3 metros) para um movimento 
+total de 9 metros. 
+ 
+REGRA OPCIONAL: ENCARANDO 
+Se você quer a precisão de saber para onde uma criatura 
+está olhando, considere usar essa regra opcional. 
+Sempre que uma criatura terminar seu movimento, 
+ela pode mudar para onde está sua frente. Cada criatura 
+tem um arco frontal (a direção para onde está encarando),  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+

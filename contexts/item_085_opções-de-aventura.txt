@@ -1,0 +1,620 @@
+Title: Opções de Aventura..................................................
+Pages: 267-270
+
+267 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Um fracasso numa resistência de Sanidade pode 
+resultar em loucura de curta duração, de longa duração 
+ou permanente, como descrito no capítulo 8, “Conduzindo 
+o Jogo”. A qualquer momento que um personagem sofrer 
+de uma loucura de longa duração ou permanente, o valor 
+de Sanidade do personagem é reduzido em 1. Uma magia 
+restauração maior pode recuperar a Sanidade perdida 
+dessa forma e um personagem pode aumentar sua 
+Sanidade através do avanço de nível. 
+ 
+OPÇÕES DE AVENTURA 
+Essa seção fornece opções para mudar como os descansos 
+funcionam, assim como adicionar coisas incomuns à sua 
+campanha, como armas modernas. 
+ 
+MEDO E PAVOR 
+As regras para medo e pavor podem ajudar você a 
+sustentar uma atmosfera de horror numa campanha de 
+fantasia sombria. 
+ 
+MEDO 
+Quando os aventureiros enfrentam ameaças que eles não 
+tem esperança de derrotar, você pode pedir que eles 
+façam um teste de resistência de Sabedoria. Defina a CD 
+de acordo com as circunstâncias. Um personagem que 
+falhe no teste fica amedrontado por 1 minuto. O 
+personagem pode repetir o teste de resistência no final de 
+cada um dos seus turnos, terminando o efeito sobre si com 
+um sucesso na resistência. 
+ 
+PAVOR 
+Pavor envolve mais que um mero medo. Ele implica em 
+repulsa e angústia. Frequentemente ele surge quando os 
+aventureiros veem algo completamente contrário ao senso 
+comum sobre o que pode e deveria ocorrer no mundo, ou 
+ao descobrir uma verdade terrível. 
+Em tal situação, você pode pedir que os personagens 
+façam um teste de resistência de Carisma para resistir ao 
+pavor. Defina a CD baseado na magnitude das 
+circunstâncias horripilantes. Com um fracasso na 
+resistência, um personagem ganha uma forma de loucura 
+de curta ou longa duração que você pode escolher ou 
+determinar aleatoriamente, como detalhado no capítulo 8, 
+“Conduzindo o Jogo.” 
+ 
+CURA 
+Essas regras opcionais tornam mais fácil ou mais difícil 
+para os aventureiros se recuperar de ferimentos, ou 
+aumentando ou reduzindo a quantidade de tempo que 
+seus jogadores podem passar se aventurando antes do 
+descanso ser necessário. 
+ 
+DEPENDÊNCIA DE KIT DE PRIMEIROS-SOCORROS 
+Um personagem não pode gastar nenhum Dado de Vida 
+após terminar um descanso curto, a não ser que alguém 
+gaste um uso de um kit de primeiros-socorros para 
+enfaixar e tratar das feridas do personagem. 
+ 
+SURTOS DE CURA 
+Essa regra opcional permite que os personagens se curem 
+no meio do combate e funciona bem em grupos que se 
+caracterizam por poucos ou nenhum personagem com 
+magia de cura, ou para campanhas onde a cura mágica é 
+rara. 
+Com uma ação, um personagem pode usar um surto de 
+cura e gastar até metade dos seus Dados de Vida. Para 
+cada Dado de Vida gasto dessa forma, o jogador rola o 
+
+268 
+ 
+dado e adiciona seu modificador de Constituição. O 
+personagem recupera pontos de vida igual ao resultado. O 
+jogador pode optar por gastar um Dado de Vida adicional 
+após cada rolagem. 
+Um personagem que use um surto de cura não pode 
+fazê-lo novamente até ter terminado um descanso curto 
+ou longo. 
+Dentro dessa regra opcional, um personagem recupera 
+todos os Dados de Vida ao terminar um descanso longo. 
+Com um descanso curto, um personagem recupera Dados 
+de Vida igual ao seu nível dividido por quatro (mínimo de 
+um dado). 
+Para um sentimento mais super-heroico, você pode 
+deixar um personagem usar um surto de cura com uma 
+ação bônus, ao invés de com uma ação. 
+ 
+CURA NATURAL LENTA 
+Os personagens não recuperam pontos de vida ao final de 
+um descanso longo. Ao invés, um personagem pode gastar 
+Dados de Vida para se curar ao terminar um descanso 
+longo, assim como faria num descanso curto. 
+Essa regra opcional prolonga a quantidade de tempo 
+que um personagem precisa para recuperar suas feridas 
+sem receber os benefícios de cura mágica e funciona bem 
+para campanhas mais realistas. 
+ 
+VARIAÇÕES DE DESCANSO 
+As regras de descanso curto e longo apresentadas no 
+capítulo 8 do Livro do Jogador funcionam bem para 
+campanhas de estilo heroico. Os personagens podem 
+enfrentar oponentes mortais de igual para igual, sofrendo 
+dano ficando com a vida por um fio, ainda assim, estando 
+pronto para lutar novamente no dia seguinte. Se essa 
+abordagem não se encaixa na sua campanha, considere as 
+variações a seguir. 
+ 
+HEROÍSMO ÉPICO 
+Essa variação usa um descanso curto de 5 minutos e um 
+longo de 1 hora. Essa mudança deixa os combates mais 
+rotineiros, já que os personagens podem se recuperar 
+facilmente a cada batalha. Você pode querer deixar os 
+encontros de combate mais difíceis para compensar. 
+Conjuradores usando esse sistema podem se dar ao 
+luxo de queimar seus espaços de magia rapidamente, 
+especialmente em níveis altos. Considere permitir que os 
+conjuradores recuperem espaços de magia gastos igual 
+apenas à metade dos seu máximo de espaços de magia 
+(arredondado para baixo) ao final de um descanso longo, e 
+limitar os espaços de magias restaurados ao 5° nível ou 
+inferior. Apenas um descanso completo de 8 horas 
+permitirá que um conjurador recupere todos os espaços de 
+magia, recuperando os espaços de magia de 6° nível ou 
+superior. 
+ 
+REALISMO CRUEL 
+Essa variação usa um descanso curto de 8 horas e um 
+longo de 7 dias. Isso provoca pausas na campanha, 
+requerendo que os jogadores julguem cuidadosamente os 
+benefícios e desvantagens do combate. Os personagens 
+não podem se dar ao luxo de se engajar em tantas 
+batalhas em sequência e toda a aventura requer 
+planejamento meticuloso. 
+Essa abordagem encoraja os personagens a passar 
+mais tempo fora de masmorras. É uma boa opção para 
+campanhas que enfatizam intrigas, política e interações 
+com outros PdMs, e onde o combate é raro ou, às vezes, 
+deve ser evitado ao invés de caído de cabeça. 
+ARMAS DE FOGO 
+Se você deseja o modelo estilo de capa e espada de Os Três 
+Mosqueteiros e contos similares, você pode introduzir 
+armas de fogo na sua campanha que estejam associadas à 
+Renascença. De forma parecida, em uma campanha onde 
+uma nave espacial tenha caído ou elementos dos dias 
+modernos da Terra estão presentes, armas de fogo 
+futuristas ou modernas podem surgir. A tabela Armas de 
+Fogo fornece exemplos de armas de fogo para esses três 
+períodos. Os itens modernos e futuristas são inestimáveis. 
+ 
+PROFICIÊNCIA 
+Cabe a você decidir se um personagem tem proficiência 
+com uma arma de fogo. Os personagens na maioria dos 
+mundos de D&D não deveriam ter tal proficiência. 
+Durante o tempo livre, os personagens podem usar as 
+regras de treinamento do Livro do Jogador para adquirir 
+proficiência, considerando que eles tenham munição 
+suficiente para manter as armas funcionando enquanto 
+dominam seu uso. 
+ 
+PROPRIEDADES 
+Armas de fogo usam munição especial e, algumas delas, 
+possuem a propriedade rajada ou automática. 
+Automática. Um número limitado de disparos pode 
+ser feito com uma arma que tenha a propriedade 
+automática. Um personagem deve então, recarrega-la 
+usando uma ação ou uma ação bônus (à escolha do 
+personagem). 
+Munição. A munição de uma arma de fogo se destrói 
+após ser usada. Armas de fogo da Renascença e modernas 
+usam balas. Armas de fogo futuristas são movidas por um 
+tipo especial de munição chamada célula de energia. Uma 
+célula de energia contem poder suficiente para que todos 
+os disparos que a arma de fogo pode dar. 
+Rajada. Uma arma que tenha a propriedade rajada 
+pode fazer um ataque normal de único-alvo, ou pode 
+encher um cubo de 3 metros de área dentro da distância 
+normal com tiros. Cada criatura na área deve ser bem 
+sucedida num teste de resistência de Destreza CD 15 ou 
+sofrerá o dano normal da arma. Essa ação usa dez 
+munições. 
+ 
+EXPLOSIVOS 
+Uma campanha pode incluir explosivos da Renascença ou 
+do mundo moderno (o segundo é inestimável), como 
+apresentado na tabela Explosivos. 
+ 
+BOMBA 
+Com uma ação, um personagem pode acender essa bomba 
+e arremessa-la em um ponto a até 18 metros de distância. 
+Cada criatura a até 1,5 metro do ponto deve ser bem 
+sucedida num teste de resistência de Destreza CD 12 ou 
+sofrerá 3d6 de dano de fogo. 
+ 
+PÓLVORA 
+Pólvora é usada principalmente para impulsionar uma 
+bala para fora do cano de uma pistola ou rifle, ou ela é 
+transformada em uma bomba. A pólvora é vendida em 
+pequenos barris de madeira e em chifres de pólvora 
+resistentes à água. 
+Atear fogo a um recipiente cheio de pólvora pode fazê-
+la explodir, causando dano de fogo às criaturas a até 3 
+metros dele (3d6 de dano para um chifre de pólvora, 7d6 
+para um barril). Um sucesso num teste de resistência de 
+Destreza CD 12 reduz o dano à metade. Atear fogo a 30 
+
+269 
+ 
+gramas de pólvora faz com que ela incendeie pro 1 
+rodada, emitindo luz plena num raio de 9 metros e 
+penumbra por 9 metros adicionais. 
+ 
+DINAMITE 
+Com uma ação, uma criatura pode acender uma banana 
+de dinamite e arremessa-la num ponto a até 18 metros de 
+distância. Cada criatura a até 1,5 metro do ponto deve 
+realizar um teste de resistência Destreza CD 12, sofrendo 
+3d6 de dano de concussão se falhar na resistência, ou 
+metade desse dano se obtiver sucesso. 
+Um personagem pode prender bananas de dinamite 
+juntas para que elas explodam ao mesmo tempo. Cada 
+banana adicional aumenta o dano em 1d6 (até o máximo 
+de 10d6) e o raio de explosão em 1,5 metro (até o máximo 
+de 6 metros). 
+A dinamite pode ser equipada com um estopim longo 
+para explodir após uma quantidade de tempo 
+determinado, geralmente 1 a 6 rodadas. Jogue a iniciativa 
+para a dinamite. Após o número determinado de rodadas 
+passar, a dinamite explode na iniciativa. 
+ 
+GRANADAS 
+Com uma ação, um personagem pode arremessar uma 
+granada a até 18 metros de distância. Com um lançador 
+de granada, o personagem pode impulsionar a granada a 
+até 36 metros de distância. 
+Cada criatura a até 6 metros da explosão de uma 
+granada de fragmentação deve realizar um teste de 
+resistência de Destreza CD 15, sofrendo 5d6 de dano 
+ 
+EXPLOSIVOS 
+Item Renascentista 
+Preço 
+Peso 
+Bomba 
+150 po 
+0,5 kg 
+Barril de pólvora 
+250 po 
+10 kg 
+Chifre de pólvora 
+35 po 
+1 kg 
+Item Moderno 
+Preço 
+Peso 
+Dinamite (banana) 
+– 
+0,5 kg 
+Granada de fragmentação 
+– 
+0,5 kg 
+Granada de fumaça 
+– 
+1 kg 
+Lançador de granada 
+– 
+3,5 kg 
+perfurante se falhar na resistência, ou metade desse dano 
+se obtiver sucesso. 
+Uma rodada após uma granada de fumaça tocar o 
+solo, ela emite uma nuvem de fumaça que cria uma área 
+de escuridão densa num raio de 6 metros. Um vento 
+moderado (pelo menos 15 quilômetros por hora) dispersa 
+a fumaça em 4 rodadas; um vento forte (pelo menos 30 
+quilômetros por hora) dispersa-a em 1 rodada. 
+ 
+TECNOLOGIA ALIENÍGENA 
+Quando os aventureiros encontram uma peça de 
+tecnologia que não pertence ao mundo ou período deles, os 
+jogadores podem compreender o que o objeto é, mas os 
+personagens raramente irão. Para simular a ignorância 
+dos personagens sobre a tecnologia, faça com que os 
+personagens realizem uma série de testes de Inteligência 
+para tentar utiliza-la. 
+Para determinar se a tecnologia funciona, um 
+personagem deve ser bem sucedido num número de testes 
+de Inteligência baseado na complexidade do item: dois 
+sucessos para um item simples (como um isqueiro, 
+calculadora ou revolver) e quatro sucessos para um item 
+complexo (como um computador, serra-elétrica ou 
+aerobarco). Então, consulte a tabela Tentando Utilizar 
+Tecnologia Alienígena. Considere fazer o item quebrar 
+caso um personagem fracasse quatro ou mais vezes antes 
+de realizar um descanso longo. 
+Um personagem que tenha visto um item em uso ou 
+tenha operado um item similar tem vantagem nos testes 
+de Inteligência para tentar utiliza-lo. 
+ 
+TENTANDO UTILIZAR TECNOLOGIA ALIENÍGENA  
+Teste de Int. Total Resultado 
+9 ou menor 
+Um fracasso; uma carga ou uso é 
+desperdiçado, se aplicável; o personagem 
+tem desvantagem no próximo teste 
+10–14 
+Um fracasso 
+15–19 
+Um sucesso 
+20 ou maior 
+Um sucesso; o personagem tem vantagem 
+no próximo teste 
+ARMAS DE FOGO 
+Item Renascentista 
+Preço 
+Dano 
+Peso 
+Propriedades 
+Armas Marciais à Distância 
+ 
+Pistola 
+250 po 
+1d10 perfurante 
+1,5 kg 
+Munição (distância 9/27), recarga 
+Mosquete 
+500 po 
+1d12 perfurante 
+5 kg 
+Munição (distância 12/36), recarga, duas mãos 
+Munição 
+ 
+ 
+ 
+ 
+Balas (10) 
+3 po 
+– 
+1 kg 
+– 
+Item Moderno 
+Preço 
+Dano 
+Peso 
+Propriedades 
+Armas Marciais à Distância 
+Pistola automática 
+– 
+2d6 perfurante 
+1,5 kg 
+Munição (distância 15/45), automática (15 tiros) 
+Revolver 
+– 
+2d8 perfurante 
+1,5 kg 
+Munição (distância 12/36), automática (6 tiros) 
+Rifle de caça 
+– 
+2d10 perfurante 
+4 kg 
+Munição (distância 24/72), automática (5 tiros), duas mãos 
+Rifle automático 
+– 
+2d8 perfurante 
+4 kg 
+Munição (distância 24/72), rajada, automática (30 tiros), duas mãos 
+Escopeta 
+– 
+2d8 perfurante 
+3,5 kg 
+Munição (distância 9/27), automática (2 tiros), duas mãos 
+Munição 
+ 
+ 
+ 
+ 
+Balas (10) 
+– 
+– 
+0,5 kg 
+– 
+Item Futurista 
+Preço 
+Dano 
+Peso 
+Propriedades 
+Armas Marciais à Distância 
+Pistola laser 
+– 
+3d6 radiante 
+1 kg 
+Munição (distância 12/36), automática (50 tiros) 
+Rifle antimatéria 
+– 
+6d8 necrótico 
+5 kg 
+Munição (distância 36/108), automática (2 tiros), duas mãos 
+Rifle laser 
+– 
+3d8 radiante 
+3,5 kg 
+Munição (distância 30/90), automática (30 tiros), duas mãos 
+Munição 
+ 
+ 
+ 
+ 
+Célula de energia 
+– 
+– 
+0,25 kg  
+– 
+
+270 
+ 
+PONTOS DE TRAMA 
+Pontos de trama permitem que os jogadores mudem o 
+curso de uma campanha, introduzindo complicações na 
+trama, alterando o mundo e, até mesmo, assumindo o 
+papel de Mestre. Se sua primeira reação ao ler essa regra 
+opcional foi ficar preocupado que seus jogadores possam 
+abusar disso, ela provavelmente não é pra você. 
+ 
+USANDO PONTOS DE TRAMA 
+Cada jogador começa com 1 ponto de trama. Durante uma 
+sessão, um jogador pode gastar esse ponto para criar um 
+efeito. O efeito depende da abordagem do grupo sobre 
+essa regra opcional. Três opções serão apresentadas 
+abaixo. 
+Um jogador não pode gastar mais de 1 ponto de trama 
+por sessão. Você pode aumentar esse limite se desejar, 
+especialmente se você quer que seus jogadores conduzam 
+mais da história. Quando cada jogador na mesa tiver 
+gasto um ponto de trama, cada um deles ganha 1 ponto de 
+trama. 
+ 
+OPÇÃO 1: MAS QUE REVIRAVOLTA! 
+Um jogador que gaste um ponto de trama pode adicionar 
+algum elemento ao cenário ou situação que o grupo 
+(incluindo você) deve aceitar como verdade. Por exemplo, 
+um jogador pode gastar um ponto de trama e decidir que 
+seu personagem encontra uma porta secreta, um PdM 
+aparece ou um monstro mostra-se como um aliado a 
+muito perdido metamorfoseado em uma besta horrenda. 
+Um jogador que deseje gastar um ponto de trama 
+dessa forma deveria levar um minuto para discutir sua 
+ideia com todos os outros à mesa e ter o retorno deles 
+antes de definir o desenvolvimento de uma trama. 
+ 
+OPÇÃO 2: A TRAMA SE COMPLICA 
+Sempre que um jogador gastar um ponto de trama, o 
+jogador a sua direita deve adicionar uma complicação à 
+cena. Por exemplo, se o jogador que gastou o ponto de 
+trama decidir que seu personagem encontra uma porta 
+secreta, o jogador à sua direita poderia decidir que a 
+abertura da porta aciona uma armadilha mágica que 
+teletransporte o grupo para outra parte da masmorra. 
+ 
+OPÇÃO 3: OS DEUSES DEVEM ESTAR LOUCOS 
+Nessa abordagem, não existe Mestre permanente. Todos 
+fazem um personagem e uma pessoa começa a mestrar e 
+conduz o jogo normalmente. O personagem dessa pessoa 
+se torna um PdM que pode andar junto com o grupo ou 
+permanecer nos bastidores, como o grupo desejar. 
+A qualquer momento, um jogador pode gastar um 
+ponto de trama para se tornar o Mestre. O personagem 
+desse jogador se torna um PdM e o jogo continua. 
+Provavelmente não é uma boa ideia trocar de papéis no 
+meio de um combate, mas isso pode acontecer caso seu 
+grupo dê tempo para o novo Mestre se estabeleça em seu 
+novo papel e prossiga de onde o Mestre anterior parou. 
+Usar pontos de trama dessa forma pode criar uma 
+campanha excitante conforme cada novo Mestre conduz o 
+jogo em direções inesperadas. Essa abordagem também é 
+uma ótima forma para que aspirantes a Mestre tentem 
+conduzir um jogo em pequenas doses controladas. 
+Em uma campanha que use pontos de trama dessa 
+forma, cada um deveria vir para a mesa com um pouco de 
+material preparada ou encontros específicos em mente. 
+Um jogador que não esteja preparado ou que não se   
+sinta à vontade mestrando, pode escolher não gastar     
+um ponto de trama nessa sessão. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+

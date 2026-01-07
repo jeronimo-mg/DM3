@@ -1,0 +1,685 @@
+Title: Criando Encontros.......................................................
+Pages: 81-84
+
+ 
+81 
+ 
+MISSÕES SECUNDÁRIAS 
+d8 Missão Secundária 
+1 
+Encontrar um item específico que dizem estar na área. 
+2 
+Recuperar um item roubado em posse do vilão. 
+3 
+Receber uma informação de um PdM na área. 
+4 
+Resgatar um cativo. 
+5 
+Descobrir o destino de um PdM desaparecido. 
+6 
+Matar um monstro específico. 
+7 
+Descobrir a natureza e origem de um estranho fenômeno na 
+área. 
+8 
+Garantir auxílio de um personagem ou criatura na área. 
+ 
+CRIANDO ENCONTROS 
+Encontros são as cenas individuais em uma história mais 
+ampla de sua aventura. 
+Em primeiro lugar, um encontro deveria ser divertido 
+para os jogadores. Segundo, ele não deveria ser um fardo 
+para você conduzir. Além disso, um encontro bem bolado 
+geralmente tem um objetivo claro, assim como uma 
+ligação com a história global de sua campanha, com base 
+nos encontros que o precedem enquanto encobre os 
+encontros que ainda estão por vir.  
+Um encontro tem um de três possíveis resultados: os 
+personagens são bem sucedidos, os personagens obtém 
+sucesso parcial ou os personagens fracassam. Os 
+encontros precisam contar com essas três possibilidades e 
+o resultado precisa ter consequências para que os 
+jogadores sintam que seus sucessos e fracassos importam. 
+ 
+OBJETIVOS DOS PERSONAGENS 
+Quando os jogadores não sabem o que eles devem fazer 
+em um determinado encontro, expectativa e entusiasmo 
+podem rapidamente virar tédio e frustração. Um objetivo 
+claro alivia o risco dos jogadores perderem o interesse. 
+Por exemplo, se a aventura geral da sua aventura 
+envolve uma missão para entregar uma relíquia 
+inestimável a um templo remoto, cada encontro ao longo 
+do caminho será uma oportunidade de introduzir um 
+pequeno objetivo que leva a missão adiante. Os encontros 
+durante a viagem podem levar os aventureiros a serem 
+cercados por inimigos determinados a roubar a relíquia, 
+ou por monstros que estejam ameaçando constantemente 
+o monastério. 
+Alguns jogadores criam seus próprio objetivos, que 
+devem ser esperados e encorajados. Ela é, no fim das 
+contas, uma campanha tanto dos jogadores quanto sua. 
+Por exemplo, um personagem poderia tentar subornar 
+inimigos ao invés de lutar com eles, ou perseguir um 
+inimigo em fuga para ver para onde ele vai. Os jogadores 
+que ignoram objetivos terão de lidar com as 
+consequências, que é outra faceta importante na criação 
+do encontro. 
+ 
+EXEMPLOS DE OBJETIVOS  
+Os objetivos a seguir podem ser usados como bases para 
+encontros. Apesar desses objetivos se focarem em um 
+único encontro durante uma aventura, usar o mesmo 
+objetivo em diversos encontros permite que você combine 
+esses encontros em um obstáculo ou problema maior que 
+os aventureiros devem sobrepujar. 
+ 
+ 
+ 
+Fazer a Paz. Os personagens devem convencer dois 
+grupos (ou seus líderes) opostos a terminar um conflito 
+em que estão envolvidos. Como uma complicação, os 
+personagens poderiam ter inimigos em um ou ambos os 
+lados opostos, ou algum outro grupo ou indivíduo poderia 
+estar instigando o conflito para alcançar seus próprios 
+objetivos.  
+Proteger um PdM ou Objetivo. Os personagens 
+devem agir como guarda-costas ou proteger algum objeto 
+em sua custódia. Como uma complicação, o PdM sob 
+proteção do grupo poderia estar amaldiçoado, doente, 
+sofrendo de ataques de pânico, ser muito novo ou muito 
+velho para lutar, ou apto a arriscar as vidas dos 
+aventureiros através de decisões dúbias. O objeto que os 
+aventureiros juraram proteger pode ser consciente, 
+amaldiçoado ou difícil de transportar. 
+Recuperar um Objeto. Os aventureiros devem 
+adquirir a posse de um objeto específico na área do 
+encontro, de preferência após o combate terminar. Como 
+uma complicação, os inimigos podem desejar o objeto 
+tanto quanto os aventureiros, forçando ambos os grupos a 
+lutar por ele. 
+Passar pelo Perigo. Os aventureiros devem passar 
+através de uma área perigosa. Esse objetivo é similar a 
+recuperar um objeto, considerando que alcançar a saída é 
+uma prioridade maior que matar os oponentes na área. 
+Um limite de tempo adiciona uma complicação, assim 
+como um ponto de decisão que poderia extraviar os 
+personagens. Outras complicações incluem armadilhas, 
+perigos e monstros. 
+Infiltrar-se. Os aventureiros precisam atravessar a 
+área do encontro sem que seus inimigos percebam a 
+presença deles. Complicações podem ocorrer se eles forem 
+detectados. 
+Impedir um Ritual. As tramas de líderes de um culto 
+maligno, bruxos malévolos e corruptores poderosos 
+frequentemente envolvem rituais que dessem ser 
+impedidos. Personagens engajados em impedir um ritual 
+devem, geralmente, abrir caminho através de lacaios 
+malignos antes de tentar interromper a poderosa mágica 
+do ritual. Como uma complicação, o ritual poderia estar 
+próximo de se concluir quando os personagens chegarem, 
+impondo um limite de tempo. Dependendo do ritual, sua 
+realização pode ter consequências imediatas também. 
+Derrubar um Único Alvo. O vilão está cercado por 
+lacaios poderoso o suficiente para matar os aventureiros. 
+Os personagens podem fugir e esperar para confrontar o 
+vilão outro dia ou eles podem tentar abrir caminho 
+através dos lacaios para derrubar seu alvo. Como uma 
+complicação, os lacaios podem ser criaturas inocentes sob 
+controle do vilão. Matar o vilão significa acabar com esse 
+controle, mas os aventureiros devem suportar os ataques 
+dos lacaios antes de conseguirem fazer isso. 
+ 
+CRIANDO UM ENCONTRO DE COMBATE 
+Quando estiver criando um encontro de combate, deixe 
+sua imaginação livre e construa algo que seu jogadores 
+irão gostar. Quando tiver os detalhes definidos, use essa 
+seção para ajustar a dificuldade do encontro. 
+ 
+ 
+ 
+ 
+ 
+
+82 
+ 
+DIFICULDADE DO ENCONTRO DE COMBATE  
+Existem quatro categorias de dificuldade de encontro. 
+Fácil. Um encontro fácil não custa nada dos recursos 
+dos personagens ou coloca-os em risco sério. Eles podem 
+perder alguns pontos de vida, mas a vitória é 
+praticamente garantida. 
+Média. Um encontro médio geralmente tem um ou 
+dois momentos assustadores para os jogadores, mas os 
+personagens deveriam se sair vitoriosos sem 
+casualidades. Um ou mais deles podem precisar usar 
+recursos de cura. 
+Difícil. Um encontro difícil poderia ir mal para os 
+aventureiros. Personagens mais fracos podem cair no 
+combate e existe uma pequena possibilidade que um ou 
+mais deles morram.  
+Mortal. Um encontro mortal poderia ser fatal para 
+um ou mais personagens dos jogadores. Sobreviver 
+frequentemente requer boas táticas e pensamento rápido, 
+e o grupo tem chance de ser derrotado. 
+ 
+LIMITES DE XP POR NÍVEL DE PERSONAGEM 
+Nível de 
+Personagem 
+–––––––––Dificuldade do Encontro–––––––––– 
+Fácil 
+Média 
+Difícil 
+Mortal 
+1° 
+25 
+50 
+75 
+100 
+2° 
+50 
+100 
+150 
+200 
+3° 
+75 
+150 
+225 
+400 
+4° 
+125 
+250 
+375 
+500 
+5° 
+250 
+500 
+750 
+1.100 
+6° 
+300 
+600 
+900 
+1.400 
+7° 
+350 
+750 
+1.100 
+1.700 
+8° 
+450 
+900 
+1.400 
+2.100 
+9° 
+550 
+1.100 
+1.600 
+2.400 
+10° 
+600 
+1.200 
+1.900 
+2.800 
+11° 
+800 
+1.500 
+2.400 
+3.600 
+12° 
+1.000 
+2.000 
+3.000 
+4.500 
+13° 
+1.100 
+2.200 
+3.400 
+5.100 
+14° 
+1.250 
+2.500 
+3.800 
+5.700 
+15° 
+1.400 
+2.800 
+4.300 
+6.500 
+16° 
+1.600 
+3.200 
+4.800 
+7.200 
+17° 
+2.000 
+3.900 
+5.900 
+8.800 
+18° 
+2.100 
+4.200 
+6.300 
+9.500 
+19° 
+2.400 
+4.900 
+7.300 
+10.900 
+20° 
+2.800 
+5.700 
+8.500 
+12.700 
+ 
+NÍVEL DE DESAFIO 
+Quando juntar um encontro ou aventura, especialmente em níveis 
+baixos, seja cauteloso quando usar monstros cujo nível de desafio 
+seja maior que o nível médio do grupo. Tal criatura pode causar 
+dano suficiente em uma única ação para derrubar aventureiros de 
+nível baixo. Por exemplo, um ogro tem nível de desafio 2, mas ele 
+pode matar um mago de 1° nível com um único golpe. 
+ Além disso, alguns monstros tem características que podem 
+ser difíceis ou impossíveis para personagens de nível baixo 
+superar. Por exemplo, um rakshasa tem nível de desafio 13 e é 
+imune a magias de 6° nível ou inferiores. Conjuradores de 12° 
+nível ou inferior não possuem magias superiores ao 6° nível, o que 
+significa que eles não serão capazes de afetar o rakshasa com sua 
+mágica, colocando os aventureiros em séria desvantagem. Tal 
+encontro seria significativamente mais difícil para o grupo que o 
+nível de desafio do monstro poderia sugerir. 
+ 
+AVALIANDO A DIFICULDADE DO ENCONTRO  
+Use o método a seguir para medir a dificuldade de 
+qualquer encontro de combate. 
+1. Determine os Limites de XP. Primeiro, determine 
+os limites de pontos de experiência (XP) para cada 
+personagem no grupo. A tabela Limites de XP por Nível 
+de Personagem acima tem quatro limites de XP para cada 
+nível de personagem, uma para cada categoria de 
+dificuldade de encontro. Use o nível do personagem para 
+determinar os limites de XP dele. Repita esse processo 
+para cada personagem do grupo. 
+2. Determine o Limite de XP do Grupo. Para cada 
+categoria de dificuldade de encontro, adicione os limites 
+de XP do personagem. Isso determinar o limite de XP do 
+grupo. Você acabará com quatro totais, um para cada 
+categoria de dificuldade de encontro. 
+Por exemplo, se seu grupo inclui três personagens de 
+3° nível e um personagem de 2° nível, o limite totalizado 
+de XP do grupo seria o seguinte: 
+Fácil: 275 XP (75 + 75 + 75 + 50) 
+Média: 550 XP (150 + 150 + 150 + 100) 
+Difícil: 875 XP (225 + 225 + 225 + 150) 
+Mortal: 1.400 XP (400 + 400 + 400 + 200) 
+Anote os totais, pois você pode usar esses valores para 
+cada encontro na sua aventura. 
+3. Total de XP dos Monstros. Adicione o XP de todos 
+os monstros no encontro. Cada monstro tem um valor de 
+XP em seu bloco de estatísticas. 
+4. Modifique o Total de XP por Diversos Monstros. 
+Se o encontro incluir mais de um monstro, aplique um 
+multiplicador ao total de XP dos monstros. Quanto mais 
+monstros tiver, mais jogadas de ataque você faz contra os 
+personagens em cada rodada e mais perigoso o encontro 
+se torna. Para mensurar corretamente a dificuldade de 
+um encontro, multiplique o total de XP de todos os 
+monstros no encontro pelo valor dado na tabela 
+Multiplicadores de Encontro. 
+Por exemplo, se um encontro incluir quatro monstros 
+valendo um total de 500 XP, você deveria multiplicar o 
+total de XP dos monstros por 2, chegando a um valor 
+ajustado de 1.000 XP. Esse valor ajustado não é o que os 
+monstros valem em termos de XP; o único propósito do 
+valor ajustado é ajudar você a definir precisamente a 
+dificuldade do encontro. 
+Quando estiver fazendo esse cálculo, não considere 
+qualquer monstros cujo nível de desafio seja 
+significativamente inferior ao nível de desafio médio dos 
+outros monstros no grupo, a não ser que você considere 
+que o monstros mais fraco contribuiu significativamente 
+para a dificuldade do encontro. 
+ 
+MULTIPLICADORES DE ENCONTRO 
+Número de 
+Monstros 
+Multiplicador 
+ 
+Número de 
+Monstros 
+Multiplicador 
+1 
+X 1 
+ 
+7–10 
+X 2,5 
+2 
+X 1,5 
+ 
+11–14 
+X 3 
+3–6 
+X 2 
+ 
+15 ou mais 
+X 4 
+ 
+5. Compare o XP. Compare o valor de XP ajustado do 
+monstro com os limites de XP do grupo. O limite que se 
+iguale ao valor de XP ajustado determina a dificuldade do 
+encontro. Se não houver um equivalente, use o limite 
+mais próximo que for menor que o valor de XP ajustado. 
+Por exemplo, um encontro com um bugbear e três 
+hobgoblins tem um valor de XP ajustado de 1.000, 
+tornando esse encontro difícil para um grupo de três 
+personagens de 3° nível e um personagem de 2° nível (que 
+tem um limite de encontro difícil de 825 XP e um limite 
+de encontro mortal de 1.400 XP). 
+
+ 
+83 
+ 
+TAMANHO DO GRUPO  
+As orientações anteriores assumem que você tem um 
+grupo consistindo de três a cinco aventureiros. 
+Se o grupo tiver menos de três personagens, aplique o 
+próximo multiplicador mais alto na tabela 
+Multiplicadores de Encontro. Por exemplo, aplique um 
+multiplicador de 1,5 quando os personagens lutarem com 
+um único monstro e um multiplicador de 5 para grupos de 
+quinze monstros ou mais. 
+Se o grupo tiver seis ou mais personagens, use o 
+próximo multiplicador mais baixo na tabela 
+Multiplicadores de Encontro. Use um multiplicador de 0,5 
+para um único monstro. 
+ 
+ENCONTROS FRACIONADOS  
+Às vezes, um encontro se caracteriza por diversos 
+inimigos que o grupo não enfrenta todos ao mesmo tempo. 
+Por exemplo, monstros podem vir até o grupo em ondas. 
+Para tais encontros, considere cada parte ou onda distinta 
+como um encontro separado com o propósito de 
+determinar sua dificuldade. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Uma grupo não se beneficia de um descanso curto 
+entre partes de um encontro concatenado, assim, eles não 
+seriam capazes de gastar Dados de Vida para recuperar 
+pontos de vida ou recuperar qualquer habilidade que 
+requeira um descanso curto para ser recuperada. Como 
+uma regra, se o valor de XP ajustado para os monstros em 
+um encontro concatenado for maior que um terço do total 
+de XP esperado para o grupo para o dia de aventura (veja 
+“O Dia de Aventura” abaixo), o encontro será muito mais 
+difícil que a soma de suas partes. 
+ 
+CONSTRUINDO ENCONTROS EM UM ORÇAMENTO  
+Você pode construir um encontro se souber a dificuldade 
+desejada. Os limites de XP do grupo dão a você um 
+orçamento de XP que você pode gastar em monstros para 
+criar encontros fáceis, médios, difíceis ou mortais. Apenas 
+lembre-se que grupos de monstros consomem mais desse 
+orçamento que seus valores base de XP poderiam indicar 
+(veja o passo 4). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+84 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Por exemplo, usando o grupo do passo 2, você pode 
+construir um encontro médio garantindo que o valor de 
+XP ajustado dos monstros seja pelo menos 550 XP (o 
+limite do grupo para um encontro médio) e não mais que 
+825 XP (o limite do grupo para um encontro difícil). Um 
+único monstro de nível de desafio 3 (como uma manticora 
+ou urso-coruja) valeria 700 XP, então, é uma 
+possibilidade. Se você deseja um par de monstros, cada 
+um irá contar como 1,5 vezes seu valor base de XP. Um 
+par de lobos atrozes (valendo 200 XP cada) tem um valor 
+de XP ajustado de 600, fazendo deles um encontro médio 
+para o grupo também. 
+Para ajudá-lo nessa abordagem, o apêndice B 
+apresenta uma lista de todos os monstros do Manual dos 
+Monstros organizados por nível de desafio. 
+ 
+O DIA DE AVENTURA  
+Considerando condições típicas de aventura e sorte 
+padrão, a maioria dos grupos de aventura podem lidar 
+com aproximadamente seis a oito encontros médios ou 
+difíceis em um dia. Se a aventura tiver mais encontros 
+fáceis, os aventureiros podem passar por mais. Se ele 
+tiver mais encontros mortais, eles podem lidar com 
+menos. 
+Da mesma forma que você calcula a dificuldade de um 
+encontro, você pode usar os valores de XP dos monstros e 
+outros oponentes em uma aventura como parâmetros do 
+quão longe o grupo tem possibilidade de progredir. 
+Para cada personagem no grupo, use a tabela XP por 
+Dia de Aventura para estimar quanto XP espera-se que 
+esse personagem ganhe em um dia. Junte os valores de 
+todos os membros do grupo para ter um total para o dia 
+de aventura do grupo. Isso fornece uma estimativa 
+aproximada do valor de XP ajustado para encontros com 
+que o grupo pode lidar antes dos personagens precisarem 
+realizar um descanso longo. 
+ 
+XP POR DIA DE AVENTURA 
+Nível Ajuste de XP por Dia 
+por Personagem 
+ 
+Nível Ajuste de XP por Dia 
+por Personagem 
+1° 
+300 
+ 
+11° 
+10.500 
+2° 
+600 
+ 
+12° 
+11.500 
+3° 
+1.200 
+ 
+13° 
+13.500 
+4° 
+1.700 
+ 
+14° 
+15.000 
+5° 
+3.500 
+ 
+15° 
+18.000 
+6° 
+4.000 
+ 
+16° 
+20.000 
+7° 
+5.000 
+ 
+17° 
+25.000 
+8° 
+6.000 
+ 
+18° 
+27.000 
+9° 
+7.500 
+ 
+19° 
+30.000 
+10° 
+9.000 
+ 
+20° 
+40.000 
+ 
+DESCANSOS CURTOS  
+Em geral, ao longo de um dia de aventura completo, o 
+grupo provavelmente precise realizar dois descansos 
+curtos, entre um terço e dois terços do caminho ao logo do 
+dia. 
+ 
+MODIFICANDO A DIFICULDADE DO 
+ENCONTRO 
+Um encontro pode ser facilitado ou dificultado baseado na 
+escolha do local e da situação. 
+Aumente a dificuldade do encontro em um passo (de 
+fácil para média, por exemplo) se os personagens tiverem 
+uma desvantagem que seus inimigos não tenham. Reduza 
+a dificuldade em um passo se os personagens tiverem um 
+

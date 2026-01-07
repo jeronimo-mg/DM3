@@ -1,0 +1,406 @@
+Title: Ambiente Selvagem...................................................
+Pages: 105-107
+
+ 
+105 
+ 
+SONS 
+A geografia fechada de uma masmorra ajuda a canalizar 
+o som. O rangido alto de uma porta sendo aberta pode 
+ecoar por centenas de metros da passagem. Barulhos 
+altos como o ressoar de martelos de uma forja ou o 
+estrondo de batalha pode reverberar através de toda a 
+masmorra. Muitas criaturas que vivem no subterrâneo 
+usam tais sons como forma de localizar uma presa ou 
+ficam alertas com qualquer som que a intromissão de um 
+grupo de aventuras faça. 
+ 
+PERIGOS NA MASMORRA 
+Os perigos descritos aqui são apenas alguns exemplos dos 
+perigos ambientais encontrados no subterrâneo e em 
+outros locais escuros. Os perigos na masmorra são 
+funcionalmente similares à armadilhas, que são descritas 
+no final deste capítulo. 
+Detectando um Perigo. Nenhum teste de habilidade 
+é necessário para ver um perigo, a não ser que ele esteja 
+escondido. Um perigo que pareça algo inofensivo, como 
+uma mancha de lodo ou bolor podem ser corretamente 
+identificados com um teste bem sucedido de Inteligência 
+(Natureza). Use as orientações no capítulo 8 para 
+determinar uma CD apropriada para qualquer teste feito 
+para observar e reconhecer um perigo. 
+Gravidade do Perigo. Para determinar a letalidade 
+relativa de um perigo para os personagens, pense no 
+perigo como uma armadilha e compare o dano que ele 
+causa com o nível do grupo usando a tabela Gravidade do 
+Dano por Nível posteriormente nesse capítulo (a tabela 
+também aparece no capítulo 8). 
+ 
+BOLOR AMARELO 
+Bolor amarelo cresce em locais escuros e uma mancha 
+cobre um quadrado de 1,5 metro. Se tocado, o bolor expele 
+uma nuvem de esporos que preenche 3 metros cúbicos, 
+originado no bolor. Qualquer criatura na área deve ser 
+bem sucedida num teste de resistência de Constituição 
+CD 15 ou sofrerá 110 (2d10) de dano de veneno e ficará 
+envenenada por 1 minuto. Enquanto estiver envenenada 
+dessa forma, uma criatura sofre 5 (1d10) de dano de 
+veneno no início de cada um dos seus turnos. A criatura 
+pode repetir o teste de resistência no final de cada um dos 
+seus turnos, terminando o efeito sobre si com um sucesso. 
+Luz solar ou qualquer quantidade de dano de fogo 
+destrói instantaneamente uma mancha de bolor amarelo. 
+ 
+BOLOR MARROM 
+Bolor marrom se alimenta de calor, drenando o calor de 
+tudo a sua volta. Uma mancha de bolor marrom 
+geralmente cobre um quadrado de 3 metros e a 
+temperatura a até 9 metros dele é sempre gelada. 
+Quando uma criatura se aproxima a até 1,5 metros do 
+bolor pela primeira vez em um turno, ou começa seu 
+turno ali, ela deve realizar um teste de resistência de 
+Constituição CD 12, sofrendo 22 (4d10) de dano de frio se 
+fracassar na resistência, ou metade desse dano se obtiver 
+sucesso. 
+O bolor marrom é imune a fogo e qualquer fonte de 
+fogo trazida a até 1,5 metro da mancha faz com que ela se 
+expanda instantaneamente em direção do fogo, cobrindo 
+uma área de 3 metros quadrados (com a fonte do fogo no 
+centro da área). Uma mancha de bolor marrom exposta a 
+um efeito que cause dano de frio é instantaneamente 
+destruída.  
+LIMO VERDE 
+Esse limo ácido devora carne, material orgânico e metal 
+ao contato. Verde vivo, úmido e pegajoso, ele se gruda as 
+paredes, solos e tetos em manchas. 
+Uma mancha de limo verde cobre um quadrado de 1,5 
+metro, tem percepção às cegas com alcance de 9 metros e 
+cai de paredes e tetos quando detecta movimento abaixo 
+dela. Além disso, ela não possui qualquer capacidade de 
+movimento. Uma criatura ciente da presença do limo 
+pode evitar ser atingida por ele com um teste de 
+resistência de Destreza CD 10. Do contrário, o limo não 
+pode ser evitado quando cai. 
+Uma criatura que entre em contato com o livro verde 
+sofre 5 (1d10) de dano de ácido. A criatura sofre o dano 
+novamente no início do seu próximo turno até o limo ser 
+removido ou destruído. Contra madeira ou metal, o limo 
+verde causa 11 (2d10) de dano de ácido a cada rodada e 
+qualquer madeira não-mágica ou arma de metal ou 
+ferramenta usada para remover o limo é efetivamente 
+destruída. 
+Luz solar, qualquer efeito que cure doença e qualquer 
+efeito que cause dano de frio, fogo ou radiante destrói 
+uma mancha de limo verde 
+ 
+TEIAS 
+Aranhas gigantes tecem teias finas e pegajosas através de 
+passagens e no fundo de fossos para enredar presas. 
+Essas áreas cheias de teia são terreno difícil. Além disso, 
+uma criatura que entrar numa área de teia pela primeira 
+vez em um turno ou começar seu turno nela, deve ser bem 
+sucedida num teste de resistência de Destreza CD 12 ou 
+ficará impedida pelas teias. Uma criatura impedida pode 
+usar sua ação para tentar escapar, fazendo isso com um 
+teste bem sucedido de Força (Atletismo) ou Destreza 
+(Acrobacia) CD 12. 
+Cada cubo de 3 metros de teias gigantes tem CA 10, 15 
+pontos de vida, vulnerabilidade a fogo e imunidade a dano 
+de concussão, perfurante e psíquico. 
+ 
+AMBIENTE SELVAGEM 
+Entre as masmorras e os assentamentos do seu mundo de 
+campanha existe campos, florestas, desertos, cadeias de 
+montanhas, oceanos e outras extensões de ambiente 
+selvagem aguardado para serem atravessadas. Dar vida a 
+áreas selvagens pode ser uma parte divertida do seu jogo, 
+tanto par você quanto para seus jogadores. As duas 
+abordagens a seguir funcionam particularmente bem. 
+ 
+ABORDAGEM DE MONTAGEM DE VIAGEM 
+Às vezes, o destino é mais importante que a jornada. Se o 
+propósito de uma viagem pelo ambiente selvagem for 
+levar os personagens para o lugar onde a verdadeira 
+aventura está, passe por cima da viagem sem fazer 
+verificações para encontros pelo caminho. Assim como os 
+filmes usam montagens de viagem para transmitir 
+jornadas longas e árduas em questão de segundos, você 
+pode usar algumas sequencias de texto descritivo para 
+pintar um quadro da viagem pelo ambiente selvagem na 
+mente dos seus jogadores antes de seguir adiante. 
+Descreva a jornada com a nitidez que você desejar, 
+mas mantenha a dinâmica. “Vocês andam muitos 
+quilômetros e não encontram nada interessante” está 
+certo, mas muito menos evocativo e memorável que, “Um 
+chuva fraca umedece as planícies onduladas conforme 
+vocês viajada para o norte. Por volta do meio dia, vocês 
+
+106 
+ 
+param para almoçar sob uma árvore solitária. Ali, o 
+ladino encontra uma pequena pedra que parece um rosto 
+sorridente, mas, no mais, vocês não encontram nada além 
+do ordinário.” O truque é focar em alguns detalhes que 
+reforcem o humor desejado ao invés de descrever tudo, até 
+a última folha de grama.  
+Chame atenção para características incomuns do 
+terreno: uma cachoeira, um afloramento rochoso que 
+oferece uma vista deslumbrante sob o topo das árvores ao 
+redor, uma área onde a floresta foi queimada ou cortada, 
+e assim por diante. Também descreva cheiros e sons 
+notáveis, como o fugido de um monstro distante, o cheiro 
+de madeira queimada ou o aroma suave de flores em uma 
+floresta élfica. 
+Além da linguagem evocativa, recursos visuais podem 
+ajudar a definir a cena nas viagens dos personagens. 
+Imagens procuradas na Internet podem levar você a 
+paisagens deslumbrantes (de fato, é uma boa frase para 
+se buscar) tanto reais quanto fantásticas. Tão 
+surpreendentes quanto cenários do mundo real podem 
+ser, viagens pelo ambiente selvagem podem ser usadas 
+para lembrar os jogadores que seus personagens estão 
+num mundo de fantasia. De vez em quando, apimente 
+suas descrições com elementos verdadeiramente mágicos. 
+Uma floresta poderia ser o lar de dragonetes miúdos ao 
+invés de pássaros ou suas árvores poderiam estar 
+envoltas por teias gigantes ou ter uma misteriosa seiva 
+verde brilhante. Use esses elementos moderadamente; 
+paisagens muito exóticas podem atrapalhar o sentimento 
+de imersão dos seus jogadores no mundo. Um único 
+elemento fantástico dentro de uma paisagem realista e 
+memorável é suficiente. 
+Use a paisagem para definir o humor e entonação da 
+sua aventura. Em uma floresta, árvores bem juntas 
+encobrem toda a luz e parecem vigiar os aventureiros 
+enquanto eles passam. Em outra, a luz solar atravessa as 
+folhas acima e videiras carregadas de flores se enroscam 
+em todos os troncos. Sinais de corrupção – madeira podre, 
+água com cheiro desagradável e pedras cobertas por 
+musgo marrom viscoso – podem ser um sinal de que os 
+aventureiros estão se aproximando de um local de poder 
+maligno que é seu destino ou podem fornecer pistas da 
+natureza das ameaças a serem encontradas. 
+Locais selvagens específicos podem ter suas próprias 
+características. Por exemplo, a Floresta dos Espíritos e a 
+Floresta Assombrada das Aranhas poderiam ter tipos 
+diferentes de árvores e tabelas de encontros aleatórios 
+diferentes. 
+Finalmente, uma viagem pelo ambiente selvagem pode 
+ser aprimorada ao chamar a atenção para o clima. “Vocês 
+passam os próximos três dias atravessando um pântano” 
+soa menos angustiante que, “Vocês passam os próximos 
+três dias arrastando-se com lama até os joelhos – os 
+primeiros dois dias e noites de chuva torrencial e então 
+outro dia sob sol forte, com enxames de insetos famintos 
+alimentando-se do seu sangue.” 
+ 
+ABORDAGEM HORA-A-HORA 
+Às vezes, a jornada exige tanto tempo e atenção quanto o 
+destino. Se uma viagem pelo ambiente selvagem tiver 
+características proeminentes na sua aventura e não for 
+algo que você queira pular, você irá precisar de mais que 
+uma mera visão geral descritiva para dar vida a uma 
+longa e angustiante jornada; você precisará saber a ordem 
+de marcha do grupo e ter encontros preparados. 
+Deixe seus jogadores determinarem a ordem de 
+marcha do grupo (veja o Livro do Jogador para mais 
+informações). Os personagens na fileira da frente 
+provavelmente sejam os primeiros a perceber pontos de 
+referência e características do terreno, assim como os 
+responsáveis pela navegação. Os personagens na fileira 
+de trás geralmente são responsáveis por garantir que o 
+grupo não esteja sendo seguido. Encoraje os personagens 
+nas fileiras do meio a fazerem algo além de marchar 
+cegamente atrás dos personagens da fileira da frente. O 
+Livro do Jogador sugere atividades como desenhar mapas 
+e forragear atrás de comida. 
+Jornadas no ambiente selvagem geralmente 
+caracterizam-se por uma combinação de encontros 
+planejados (encontros que você preparou anteriormente) e 
+encontros aleatórios (encontros determinados ao rolar em 
+uma tabela). Um encontro planejado pode precisar de um 
+mapa do local onde o encontro irá ocorrer, como uma 
+ruína, uma ponte abrangendo um desfiladeiro ou outro 
+local memorável. Encontros aleatórios tendem a ter locais 
+menos específicos. Quanto menos encontros planejados 
+que você tenha, mais você precisará contar com encontros 
+aleatórios para manter a jornada interessante. Veja o 
+capítulo 3 para orientações na criação de suas próprias 
+tabelas de encontro aleatório e quando fazer uma 
+verificação de encontros aleatórios. 
+Uma boa forma de impedir que encontros no ambiente 
+selvagem tornem-se banais é garantir que todos eles não 
+comecem e terminem da mesma forma. Em outras 
+palavras, se o ambiente selvagem é seu palco e sua 
+aventura é a peça ou filme, pense em cada encontro 
+selvagem como uma cena individual e tente organizar 
+cada um de uma forma levemente diferente para manter 
+o interesse dos jogadores. Se um encontro aparece para os 
+personagens na frente, o próximo deveria vir até eles de 
+cima ou por trás. Se um encontro caracteriza-se por 
+monstros furtivos, um personagem que esteja próximo dos 
+animais de carga do grupo poderia ter a primeira 
+indicação que monstros estão próximos quando um pónei 
+relinchar nervosamente. Se um encontro caracteriza-se 
+por monstros barulhentos, o grupo poderia ter a opção de 
+se esconder ou preparar uma emboscada. Um grupo de 
+monstros poderia atacar o grupo de aventureiros à 
+primeira vista e outro poderia permitir passagem segura 
+por comida. 
+Recompense os personagens por procurarem enquanto 
+viajam fornecendo coisas para que eles encontrem. 
+Estátuas quebradas, rastros, acampamentos 
+abandonados e outras descobertas podem adicionar 
+interesse ao seu mundo, encubra encontros e eventos 
+futuros ou forneça ganchos para aventuras posteriores. 
+Uma jornada pelo ambiente selvagem pode levar 
+diversas sessões para se desenrolar. Dito isso, se a 
+jornada selvagem incluir longos períodos sem encontros, 
+use a abordagem de montagem de viagem para preencher 
+lacunas entre encontros. 
+ 
+MAPEANDO UM AMBIENTE 
+SELVAGEM 
+Em contraste com uma masmorra, um cenário ao ar livre 
+apresenta opções aparentemente ilimitadas. Os 
+aventureiros podem se mover em qualquer direção 
+através de um deserto sem trilhas ou uma pradaria 
+aberta, então, como você como Mestre lida com todos os 
+locais e eventos possíveis que podem formar um 
+campanha no ambiente selvagem? E se você definiu um 
+ 
+
+ 
+107 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+

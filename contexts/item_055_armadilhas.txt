@@ -1,0 +1,592 @@
+Title: Armadilhas................................................................
+Pages: 120-124
+
+120 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Conforme os aventureiros viajam pelo ar, verifique 
+para encontros aleatórios como normalmente faria. Ignore 
+qualquer resultado que indique um monstros não-voador, 
+a não ser que os personagens estejam voando próximo o 
+suficiente do solo para serem alvos de criaturas não-
+voadoras realizando ataques à distância. Os personagens 
+tem chances normais de avistar criaturas no solo e podem 
+decidir quando se engajaram com elas. 
+ 
+ARMADILHAS 
+Armadilhas podem ser encontradas praticamente em 
+qualquer lugar. Um passo em falso em uma tumba antiga 
+pode ativar uma série de lâminas ceifadoras, que 
+atravessam armadura e ossos. As vinhas, aparentemente 
+inócuas, penduradas na entrada de uma gruta podem 
+agarrar e enforcar qualquer um que se aproxime delas. 
+Uma rede escondida entre as árvores poderia cair sob 
+viajantes que passarem abaixo dela. No jogo de D&D, 
+aventureiros desatentos podem cair para a morte, ser 
+queimados vivos ou serem fuzilados por dardos 
+envenenados. 
+Uma armadilha pode ser de natureza mecânica ou 
+mágica. Armadilhas mecânicas incluem fossos, 
+armadilhas de projétil, blocos em queda, salas inundadas, 
+lâminas giratórias e qualquer outra coisa que dependa de 
+um mecanismo para funcionar. Armadilhas mágicas 
+são ou dispositivos mágicos ou armadilhas de magia. 
+Armadilhas de dispositivo mágico iniciam um efeito de 
+magia quando ativadas. Armadilhas de magia são magias 
+como glifo de vigilância e símbolo que funcionam como 
+armadilhas. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ARMADILHAS NO JOGO 
+Quando os aventureiros passam por uma armadilha, você 
+precisa saber como a armadilha é acionada e o que ela 
+faz, assim como a possibilidade dos personagens 
+detectarem a armadilha e desarmarem ou evitarem ela. 
+ 
+ACIONANDO UMA ARMADILHA 
+A maioria das armadilhas são acionadas quando uma 
+criatura vai até algum lugar ou toca alguma coisa que o 
+criador da armadilha desejava proteger. Gatilhos comuns 
+incluem pisar em uma placa de pressão ou uma seção 
+falsa do piso, puxar um fio esticado, girar uma maçaneta 
+e usar a chave errada em uma fechadura. Armadilhas 
+mágicas frequentemente se ativam quando uma criatura 
+adentra uma área ou toca um objeto. Algumas armadilhas 
+mágicas (como a magia glifo de vigilância) tem condições 
+de ativação mais complicadas, incluindo uma senha que 
+impede a armadilha de se ativar. 
+ 
+DETECTANDO E DESARMANDO UMA ARMADILHA 
+Geralmente, alguns elementos de uma armadilha ficam 
+visíveis durante uma inspeção atenciosa. Os personagens 
+podem perceber um ladrilho desigual que esconde uma 
+placa de pressão, avistar o reflexo luminoso de um fio 
+esticado, perceber pequenos buracos nas paredes de onde 
+jatos de fogo serão expelidos ou, de alguma outra forma, 
+detectar algo que aponta a presença de uma armadilha. 
+A descrição de uma armadilha especifica os testes e 
+CDs necessárias para detecta-la, desarma-la ou ambos. 
+Um personagem procurando ativamente por uma 
+armadilha pode realizar um teste de Sabedoria 
+(Percepção) contra a CD da armadilha. Você também pode 
+
+ 
+121 
+ 
+comparar a CD para detectar a armadilha com o valor de 
+Sabedoria (Percepção) passivo de cada personagem para 
+determinar se alguém no grupo percebe a armadilha ao 
+passar. Se os aventureiros detectarem uma armadilha 
+antes de acionarem-na, eles podem ser capazes de 
+desarmarem-na, tanto permanentemente quanto por 
+tempo suficiente para passarem por ela. Você poderia 
+pedir um teste de Inteligência (Investigação) para um 
+personagem deduzir o que precisa ser feito, seguido por 
+um teste de Destreza usando ferramentas de ladrão para 
+realizar a sabotagem necessária. 
+Qualquer personagem pode realizar um teste de 
+Inteligência (Arcanismo) para detectar ou desarmar uma 
+armadilha mágica, além de qualquer outro teste citado na 
+descrição da magia. As CDs são as mesmas, independente 
+do teste usado. Além disso, dissipar magia tem uma 
+chance de desativar a maioria das armadilhas mágicas. A 
+descrição de uma armadilha mágica fornece a CD para o 
+teste de habilidade feito quando você usa dissipar magia. 
+Na maioria dos casos, a descrição de uma armadilha é 
+clara o bastante para você julgar se as ações de um 
+personagem localizam ou frustram uma armadilha. Como 
+em diversas situações, você não deveria permitir que uma 
+rolagem de dados substitua uma jogada inteligente e bom 
+planejamento. Use o bom senso, seguindo a descrição da 
+armadilha para determinar o que acontece. Nenhum 
+projeto de armadilha pode antecipar todas as ações 
+possíveis que um personagem poderia fazer. 
+Você deveria permitir que um personagem descubra 
+uma armadilha sem realizar um teste de habilidade se 
+uma ação poderia revelar claramente a presença da 
+armadilha. Por exemplo, se um personagem levantar o 
+tapete que esconde uma placa de pressão, ele terá 
+encontrado o gatilho e nenhum teste é necessário. 
+Frustrar armadilhas pode ser um pouco mais 
+complicado. Considere um baú de tesouro com uma 
+armadilha. Se o baú for aberto sem puxar as duas alças 
+laterais dele, um mecanismo dentro dispara uma rajada 
+de agulhas envenenadas em qualquer um a frente dele. 
+Após inspecionar o baú realizando alguns testes, os 
+personagens ainda não tem certeza se ele tem uma 
+armadilha. Ao invés de simplesmente abrir o baú, eles 
+colocam um escudo na frente dele e abrem o baú à 
+distância usando uma vara de ferro. Nesse caso, a 
+armadilha ainda se ativa, mas a rajada de agulhas é 
+disparada no escudo sem causar danos. 
+As armadilhas frequentemente são projetadas com 
+mecanismos que permitem que elas sejam desarmadas ou 
+contornadas. Monstros inteligentes que coloquem 
+armadilhas dentro ou ao redor de seus covis precisam de 
+formas de passar por essas armadilhas sem se ferirem. 
+Tais armadilhas podem ter alavancas escondidas que 
+desarmam seus gatilhos ou uma porta secreta poderia 
+esconder uma passagem que contorna a armadilha. 
+ 
+EFEITOS DE ARMADILHA 
+Os efeitos de armadilhas podem variar de 
+inconveniente até mortal, fazendo uso de elementos como 
+flechas, cravos, lâminas, veneno, gás tóxico, rajadas de 
+fogo e fossos profundos. As armadilhas mais mortais 
+combinam diversos elementos para matar, ferir,  
+ 
+ 
+ 
+ 
+conter ou afugentar qualquer criatura azarada o 
+suficiente para aciona-las. A descrição de uma armadilha 
+especifica o que acontece quando ela é acionada. 
+O bônus de ataque de uma armadilha, a CD de 
+resistência para resistir ao seu efeito e o dano que ela 
+causa pode variar a depender da gravidade da armadilha. 
+Use a tabela CDs de Resistência e Bônus de Ataque de 
+Armadilha e a tabela Gravidade do Dano por Nível para 
+sugestões baseadas em três níveis de gravidade de 
+armadilha. 
+Uma armadilha projetada para ser inconveniente 
+dificilmente irá matar ou ferir gravemente os 
+personagens dos níveis indicados, já uma armadilha 
+perigosa provavelmente ferirá gravemente (e 
+potencialmente matará) personagens dos níveis 
+indicados. Uma armadilha mortal provavelmente matará 
+os personagens dos níveis indicados. 
+ 
+CDS DE RESISTÊNCIA E BÔNUS DE ATAQUE DE ARMADILHA 
+Perigo da Armadilha 
+CD de Resistência 
+Bônus de Ataque 
+Inconveniente 
+10–11 
++3 até +5 
+Perigosa 
+12–15 
++6 até +8 
+Mortal 
+16–20 
++9 até +12 
+ 
+GRAVIDADE DO DANO POR NÍVEL 
+Nível de Personagem Inconveniente 
+Perigosa 
+Mortal 
+1°–4° 
+1d10 
+2d10 
+4d10 
+5°–10° 
+2d10 
+4d10 
+10d10 
+11°–16° 
+4d10 
+10d10 
+18d10 
+17°–20° 
+10d10 
+18d10 
+24d10 
+ 
+ARMADILHAS COMPLEXAS 
+Armadilhas complexas funcionam como armadilhas 
+padrão, exceto que quando ativadas, elas executam uma 
+série de ações a cada rodada. Uma armadilha complexa 
+torna o processo de lidar com uma armadilha em algo 
+muito mais parecido com um encontro de combate. 
+Quando uma armadilha complexa se ativa, ela rola 
+iniciativa. A descrição da armadilha inclui um bônus de 
+iniciativa. No turno dela, a armadilha se ativa 
+novamente, frequentemente realizando uma ação. Ela 
+pode realizar ataques sucessivos contra intrusos, criar um 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+122 
+ 
+efeito que muda com o tempo ou, caso contrário, produzir 
+um desafio dinâmico. No mais, a armadilha complexa 
+pode ser detectada e desarmada ou evitada das formas 
+usuais. 
+Por exemplo, uma armadilha que faz uma sala 
+inundar lentamente funciona melhor como uma 
+armadilha complexa. No turno da armadilha, o nível da 
+água sobe. Após diversas rodadas, a sala estará 
+completamente inundada. 
+ 
+EXEMPLOS DE ARMADILHAS 
+As armadilhas mágicas e mecânicas apresentadas aqui 
+variam em letalidade e são apresentadas em ordem 
+alfabética. 
+ 
+AGULHA ENVENENADA 
+Armadilha mecânica 
+Uma agulha envenenada está escondida dentro de um 
+baú de tesouro trancado ou em alguma outra coisa que 
+uma criatura possa abrir. Abrir o baú sem a chave 
+apropriada faz com que a agulha salte pra fora, liberando 
+uma dose de veneno. 
+Quando a armadilha é acionada, a agulha estende-se 
+7,5 centímetros diretamente da fechadura. Uma criatura 
+dentro do alcance sofre 1 de dano perfurante e 11 (2d10) 
+de dano de veneno e deve ser bem sucedida num teste de 
+resistência de Constituição CD 15 ou ficará envenenada 
+por 1 hora. 
+Um teste bem sucedido de Inteligência (Investigação) 
+CD 20 permite que um personagem deduza a presença da 
+armadilha devido a alterações na fechadura para 
+acomodar a agulha. Um teste bem sucedido de Destreza 
+CD 15 usando ferramentas de ladrão desarma a 
+armadilha, removendo a agulha da fechadura. Tentativas 
+fracassadas de abrir a fechadura acionam a armadilha. 
+ 
+DARDOS ENVENENADOS 
+Armadilha mecânica 
+Quando uma criatura pisa em uma placa de pressão 
+escondida, dardos envenenados são disparados através de 
+molas ou tubos pressurizados engenhosamente embutidos 
+nas paredes ao redor. Uma área pode incluir diversas 
+placas de pressão, cada uma ligada ao seu próprio 
+conjunto de dardos. 
+Os minúsculos buracos nas paredes estão obscurecidos 
+por poeira e teias de aranha, ou habilmente escondidos 
+entre baixo-relevo, murais ou afrescos que adornam as 
+paredes. A CD para percebe-los é 15. Com um teste bem 
+sucedido de Inteligência (Investigação) CD 15, um 
+personagem pode deduzir a presença da placa de pressão 
+pelas variações na argamassa e pedras usadas para cria-
+la, comparando com o solo em volta. Prender uma cavilha 
+de ferro ou outro objeto embaixo da placa impede que a 
+armadilha se ative. Entupir os buracos com tecido ou cera 
+impede que os dardos contidos dentro sejam disparados. 
+A armadilha é ativada quando mais de 10 quilos de 
+peso é colocado sobre a placa de pressão, liberando 4 
+dardos. Cada dardo realiza uma jogada de ataque à 
+distância com +8 de bônus contra um alvo aleatório a até 
+3 metros da placa de pressão (a visão é irrelevante para 
+essa jogada de ataque). (Se não houver alvos na área, os 
+dardos não atingem nada.) Um alvo sofre 2 (1d4) de dano 
+perfurante e deve ser bem sucedido num teste de 
+resistência de Constituição CD 15, sofrendo 11 (2d10) de 
+dano de veneno se fracassar na resistência, ou metade 
+desse dano se obtiver sucesso.  
+ESFERA DE ANIQUILAÇÃO 
+Armadilha mágica 
+Escuridão mágica e impenetrável preenche a boca 
+escancarada de uma face de pedra esculpida em uma 
+parede. A boca tem 60 centímetros de diâmetro e é 
+grosseiramente circular. Nenhum som vem dela, 
+nenhuma luz pode iluminar seu interior e qualquer 
+matéria que entre nela é instantaneamente obliterada. 
+Um teste bem sucedido de Inteligência (Arcanismo) 
+CD 20 revela que essa boca contém uma esfera de 
+aniquilação que não pode ser controlada ou movida. Ela é, 
+no mais, idêntica a uma esfera de aniquilação normal, 
+como descrito no capítulo 7, “Tesouro”. 
+Alguma versões dessa armadilha incluem um 
+encantamento colocado na face de pedra, fazendo com que 
+criaturas específicas sintam uma vontade incontrolável de 
+se aproximar e rastejar para dentro da boca. Esse efeito é, 
+no mais, como o aspecto de simpatia da magia 
+antipatia/simpatia. Um sucesso em dissipar magia (CD 
+18) remove o encantamento. 
+ 
+ESFERA ROLANTE 
+Armadilha mecânica 
+Quando 10 ou mais quilos de pressão são colocados sobre 
+a placa de pressão dessa armadilha, um alçapão 
+escondido no teto se abre, liberando uma esfera rolante de 
+3 metros de diâmetro de rocha sólida. 
+Com um teste bem sucedido de Sabedoria (Percepção) 
+CD 15, um personagem pode perceber o alçapão e a placa 
+de pressão. Uma busca no solo acompanhada de um teste 
+bem sucedido de Inteligência (Investigação) CD 15 revela 
+variações na argamassa e na pedra denunciam a presença 
+da placa de pressão. O mesmo teste feito enquanto se 
+inspeciona o teto percebe variações na alvenaria que 
+revela o alçapão. Prender uma cavilha de ferro ou outro 
+objeto embaixo da placa impede que a armadilha se ative. 
+A ativação da esfera requer que todas as criaturas 
+rolem iniciativa. No turno dela, ela se move 18 metros em 
+linha reta. A esfera pode se mover pelo espaço das 
+criaturas e as criatura podem se mover pelo espaço dela, 
+considerando-o como terreno difícil. Sempre que a esfera 
+entrar no espaço de uma criatura ou uma criatura entrar 
+no espaço da esfera enquanto ela está rolando, essa 
+criatura deve ser bem sucedida num teste de resistência 
+de Destreza CD 15, ou sofrerá 55 (10d10) de dano de 
+concussão e ficará caído no chão. 
+A esfera para quando atingir uma parede ou barreira 
+similar. Ela não pode dobrar esquinas, mas construtores 
+de masmorras espertos incorporam curvas suaves em 
+passagens próximas que permitem que a esfera continue 
+se movendo. 
+Com uma ação, uma criatura a até 1,5 metro da esfera 
+pode tentar retarda-la com um teste de Força CD 20. Se 
+obtiver sucesso, o deslocamento da esfera é reduzido em 
+4,5 metros. Se o deslocamento da esfera chegar a 0, ela 
+para de se mover e não será mais uma ameaça. 
+ 
+ESTÁTUA CUSPINDO FOGO 
+Armadilha mágica 
+Esta armadilha é ativada quando um intruso pisa em 
+uma placa de pressão escondida, liberando um sopro 
+mágico de fogo de uma estátua próxima. A estátua pode 
+ser qualquer coisa, incluindo um dragão ou um mago 
+conjurando uma magia. 
+A CD é 15 para perceber a placa de pressão, assim 
+como para ver suaves marcas de queimadura no solo e 
+
+ 
+123 
+ 
+paredes. Uma magia ou outro efeito que possa sentir a 
+presença de mágica, como detectar magia, revela uma 
+aura de mágica de evocação em volta da estátua. 
+A armadilha é ativada quando mais de 10 quilos de 
+peso é colocado sobre a placa de pressão, fazendo a 
+estátua liberar um cone de fogo de 9 metros. Cada 
+criatura na área deve realizar um teste de resistência de 
+Destreza CD 13, sofrendo 22 (4d10) de dano de fogo se 
+fracassar na resistência, ou metade desse dano se obtiver 
+sucesso. 
+Colocar uma cavilha de metal ou outro objeto embaixo 
+da placa de pressão impede a armadilha de se ativar. Um 
+sucesso em dissipar magia (CD 13) conjurada na estátua 
+destrói a armadilha. 
+ 
+FOSSOS 
+Armadilha mecânica 
+Quatro armadilhas de fosso básicas são apresentadas 
+aqui. 
+Fosso Simples. Uma armadilha de fosso simples é um 
+buraco escavado no solo. O buraco é coberto por um tecido 
+longo preso nas bordas do fosso e camuflado com sujeira e 
+entulhos. 
+A CD para perceber o fosso é 10. Qualquer um que pise 
+no tecido cairá através dele e levará o tecido junto para o 
+fosso, sofrendo dano baseado na profundidade do fosso 
+(geralmente de 3 metros, mas alguns fossos são mais 
+fundos). 
+Fosso Escondido. Este fosso tem uma cobertura 
+construída de material idêntico ao do piso a sua volta. 
+Um teste bem sucedido de Sabedoria (Percepção) CD 
+15 distingue a falta de pegadas sobre a seção do piso que 
+forma a cobertura do fosso. Um teste bem sucedido de 
+Inteligência (Investigação) CD 15 é necessário para 
+confirmar que a seção do solo com a armadilha realmente 
+é a cobertura de um fosso. 
+Quando uma criatura pisa na cobertura, ela se abre 
+como um alçapão, fazendo o intruso tombar no fosso 
+abaixo. O fosso geralmente tem entre 3 e 6 metros de 
+profundidade, mas pode ser mais profundo. 
+Quando a armadilha de fosso é detectada, uma cavilha 
+de ferro ou objeto similar pode ser colocada entre a 
+cobertura do fosso e o solo ao redor de uma forma que 
+impeça a cobertura de se abrir, tornando-a segura para se 
+atravessar. A cobertura também pode ser magicamente 
+selada usando a magia tranca arcana ou mágica similar. 
+Fosso Trancado. Esta armadilha de fosso é idêntica à 
+armadilha de fosso escondido, com uma diferença 
+fundamental: o alçapão que cobre o fosso é ativado por 
+molas. Após uma criatura cair no fosso, a cobertura se 
+fecha para prender a vida dentro. 
+Um teste bem sucedido de Força CD 20 é necessário 
+para forçar a abertura da cobertura. A cobertura também 
+pode ser derrubada (determine as estatísticas da 
+cobertura usando as orientações no capítulo 8). Um 
+personagem dentro do fosso também pode tentar 
+desarmar o mecanismo de molas com um teste de 
+Destreza CD 15 usando ferramentas de ladrão, 
+considerando que o mecanismo possa ser alcançado e que 
+o personagem possa vê-lo. Em alguns casos, um 
+mecanismo (geralmente escondido atrás de uma porta 
+secreta próxima) abri o fosso. 
+Fosso com Estacas. Esta armadilha de fosso é uma 
+armadilha de fosso simples, escondido ou trancado com 
+estacas afiadas de madeira ou ferro no fundo. Uma 
+criatura que caia no fosso sofre 11 (2d10) de dano 
+perfurante das estacas, além de qualquer dano de queda. 
+Versões ainda mais sórdidas podem ter veneno cobrindo 
+as estacas. Nesse caso, qualquer um que sofra dano 
+perfurante das estacas também deve realizar um teste de 
+resistência de Constituição CD 13, sofrendo 22 (4d10) de 
+dano de veneno se fracassar na resistência, ou metade 
+desse dano caso obtenha sucesso. 
+ 
+REDE CAINDO 
+Armadilha mecânica 
+Esta armadilha usa um fio esticado para liberar uma rede 
+suspensa no teto. 
+O fio está a 7,5 centímetros do solo e esticado entre 
+duas colunas ou árvores. A rede está escondida por teias 
+de aranha ou folhagens. A CD para perceber o fio e a rede 
+é 10. Um sucesso num teste de Destreza CD 15 usando 
+ferramentas de ladrão parte o fio sem prejuízos. Um 
+personagem sem ferramentas de ladrão pode tentar 
+realizar esse teste com desvantagem usando qualquer 
+arma laminada ou ferramenta laminada. Se fracassar, a 
+armadilha se ativa. 
+Quando a armadilha é ativada, a rede é liberada 
+cobrindo uma área de 3 metros quadrados. Aqueles na 
+área ficam presos sob a rede e estão impedidos, e aqueles 
+que fracassarem num teste de resistência de Força CD 10 
+também estarão caídos no chão. Uma criatura pode usar 
+sua ação para realizar um teste de Força CD 10, 
+libertando a si mesmo ou outra criatura ao seu alcance 
+com sucesso. A rede tem CA 10 e 20 pontos de vida. 
+Causar 5 de dano cortante a rede (CA 10) destrói uma 
+seção de 1,5 metro quadrado, libertando qualquer 
+criatura presa nessa seção. 
+ 
+TETO DESMORONANDO 
+Armadilha mecânica 
+Esta armadilha usa um fio esticado para desmoronar os 
+suportes que mantem uma seção instável do teto do lugar. 
+O fio está a 7,5 centímetros do solo e estica-se entre 
+duas vigas de apoio. A CD para perceber o fio é 10. Um 
+testes bem sucedido de Destreza CD 15 usando 
+ferramentas de ladrão desarma o fio sem prejuízos. Um 
+personagem sem ferramentas de ladrão pode tentar 
+realizar esse teste com desvantagem usando qualquer 
+arma laminada ou ferramenta laminada. Se fracassar, a 
+armadilha se ativa. 
+Qualquer um que inspecionar as vigas pode facilmente 
+determinar que eles estão apenas encravadas no lugar. 
+Com uma ação, um personagem pode derrubar uma viga, 
+fazendo a armadilha se ativar. 
+O teto sobre o fio está em más condições e qualquer um 
+que possa vê-lo perceberá que ele tem perigo de 
+desmoronar. 
+Quando a armadilha é ativada, o teto instável 
+desmorona. Qualquer criatura na área abaixo da seção 
+instável deve ser bem sucedida num teste de resistência 
+de Destreza CD 15, sofrendo 22 (4d10) de dano de 
+concussão se fracassar na resistência, ou metade desse 
+dano se obtiver sucesso. Uma vez que a armadilha tenha 
+sido ativada, o solo da área fica cheio de entulhos e torna-
+se terreno difícil. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+124 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+

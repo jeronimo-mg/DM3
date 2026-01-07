@@ -1,0 +1,135 @@
+Title: CAPÍTULO 7: TESOUROS
+Pages: 133-133
+
+133 
+ 
+CAPÍTULO 7: TESOURO
+VENTUREIROS AMBICIONAM MUITAS COISAS, 
+incluindo glória, conhecimento e justiça. Muitos 
+aventureiros também buscam algo mais 
+tangível: fortuna. Fios de correntes douradas, 
+pilhas de moedas de platina, coroas adornadas 
+com pedras preciosas, cetros esmaltados, peças  
+de tecido de seda e poderosos itens mágicos, todos 
+esperando para serem apanhados ou descobertos por 
+intrépidos aventureiros caçadores de tesouros. 
+Este capítulo detalha os itens mágicos e a fixação de 
+tesouros em uma aventura, assim como recompensas 
+especiais que podem ser concedidas ao invés ou em adição 
+a itens mágicos e tesouro mundano. 
+ 
+TIPOS DE TESOURO 
+Os tesouros aparecem em muitas formas. 
+Moedas. O tipo de tesouro mais básico é o dinheiro, 
+incluindo peças de cobre (pc), peças de prata (pp), peças 
+de electro (pe), peças de ouro (po) e peças de platina (pl). 
+Cem moedas de qualquer tipo pesam 1 quilo. 
+Gemas. As gemas são pequenas, leves e facilmente 
+armazenadas, em comparação ao mesmo valor de moedas. 
+Veja a seção “Gemas” para os tipos de pedras, gemas e 
+joias que podem ser encontradas como tesouro. 
+Objetos de Arte. Ídolos feitos de ouro maciço, 
+gargantilhas cravejadas de pedras preciosas, pinturas de 
+reis antigos, prataria cravejada de joias – objetos de arte 
+inclui tudo isso e muito mais. Veja a seção “Objetos de 
+Arte” para os tipos de objetos de arte decorativos e 
+valiosas que podem ser encontradas como tesouro.  
+Itens Mágicos. Os tipos de itens mágicos abrange 
+armaduras, poções, pergaminhos, anéis, bastões, cajados, 
+varinhas, armas e itens maravilhosos. Os itens mágicos 
+também possuem raridades: comum, incomum, raro, 
+muito raro e lendário. 
+Monstros inteligentes frequentemente usam os itens 
+mágicos em sua posse, enquanto que outros podem 
+esconde-los para garantir que eles não se percam ou 
+sejam roubados. Por exemplo, se uma tribo hobgoblin 
+tiver uma espada longa +1 e um jarro de alquimia em sua 
+pilha de tesouro, o senhor da guerra da tribo poderia 
+empunhar a espada, enquanto que o jarro seria mantido 
+em algum local seguro. 
+ 
+TESOURO ALEATÓRIO 
+As páginas a seguir contém tabelas que você pode usar 
+para gerar tesouros aleatórios carregados por monstros, 
+guardados em seus covis ou escondidos de alguma outra 
+forma. A colocação de tesouros fica a seu critério. A chave 
+é ter certeza que os jogadores sintam-se recompensados 
+por jogar e que seus personagens estão sendo 
+recompensados por sobrepujar desafios perigosos. 
+ 
+TABELAS DE TESOURO 
+O tesouro pode ser alocado aleatoriamente baseado no 
+nível de desafio do monstro. Existem tabelas para nível 
+de desafio 0–4, nível de desafio 5–10, nível de desafio 11–
+16 e nível de desafio 17 ou maior. Use essas tabelas para 
+determinar aleatoriamente quanto dinheiro um monstros 
+individual carrega (o equivalente em D&D de troca de 
+dinheiro) ou a quantidade de riqueza encontrada em uma 
+grande pilha de tesouro. 
+USANDO AS TABELAS DE TESOURO INDIVIDUAL 
+Uma tabela de Tesouro Individual ajuda você a 
+determinar aleatoriamente quanto tesouro uma criatura 
+carrega em sua posse. Se um monstro não tiver interesse 
+em acumular tesouro, você pode usar essa tabela para 
+determinar o tesouro casual deixado pelas vítimas do 
+monstro. 
+Use a tabela de Tesouro Individual que corresponde ao 
+nível de desafio do monstro. Role um d100 e leia o 
+resultado indicado para determinar quantas moedas de 
+cada tipo o monstro carrega. A tabela também inclui o 
+resultado médio entre parênteses, caso você queira evitar 
+outra rolagem para poupar tempo. Para determinar a 
+quantidade total de tesouro individual para um grupo de 
+criaturas similares, você pode poupar tempo ao rolar uma 
+vez e multiplicar o resultado pela quantidade de criaturas 
+no grupo. 
+Caso não faça sentido para um monstro carregar uma 
+grande pilha de moedas, você pode converter as moedas 
+em gemas ou objetos de arte de valor equivalente. 
+ 
+USANDO AS TABELAS DE PILHA DE TESOURO  
+Uma tabela de Pilha de Tesouro ajuda você a determinar 
+aleatoriamente o conteúdo de um grande baú de tesouro, 
+a riqueza acumulada por um grande grupo de criaturas 
+(como uma tribo orc ou exército hobgoblin), os pertences 
+de uma única criatura poderosa que adora esconder 
+tesouros (como um dragão), ou a recompensa outorgada 
+para um grupo após completar uma missão para um 
+benfeitor. Você também pode dividir uma pilha de tesouro 
+para que os aventureiros não encontrem ou recebam ele 
+todo de uma vez. 
+Quando estiver determinando o conteúdo de uma pilha 
+de tesouro pertencente a um monstro, use a tabela que 
+corresponde ao nível de desafio desse monstro. Quando 
+rolar para determinar a pilha de tesouro pertencente a 
+um grupo grande de monstros, use o nível de desafio do 
+monstro que lidera o grupo. Se a pilha de tesouro não for 
+de ninguém, use o nível de desafio do monstro que preside 
+a masmorra ou covil que você está lotando. Se o tesouro 
+for um presente de um benfeitor, use o nível de desafio 
+equivalente ao nível médio do grupo. 
+Cada pilha de tesouro contém uma quantidade 
+aleatória de moedas, como mostrado no topo de cada 
+tabela. Role um d100 e consulte a tabela para determinar 
+quantas gemas ou objetos de arte o tesouro possui, se 
+tiver alguma. Use a mesma rolagem para determinar 
+quando o tesouro tiver itens mágicos. 
+Assim como as tabelas de tesouro individual, valores 
+médios são dados entre parênteses. Você pode usar um 
+valor médio ao invés de rolar o dado para poupar tempo. 
+Se uma pilha de tesouro parecer muito pouco, você 
+pode rolar na tabela diversas vezes. Use essa abordagem 
+para monstros que sejam particularmente afeiçoados por 
+acumular tesouro. Criaturas lendárias que acumulam 
+tesouros são mais ricas que o normal. Sempre role pelo 
+menos duas vezes na tabela apropriada e adicione o 
+resultado somado. 
+Você pode conceder o tanto ou tão pouco tesouro você 
+desejar. Ao longo de uma campanha típica, um grupo 
+encontrará pilhas de tesouro equivalentes a sete rolagens 
+na tabela de Encontro 0–4, dezoito rolagens na tabela de 
+Encontro 5–10, doze rolagens na tabela de Encontro 11–
+16 e oito rolagens na tabela de Encontro 17+.  
+  
+ 
+

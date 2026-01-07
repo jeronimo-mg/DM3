@@ -1,0 +1,307 @@
+Title: Venenos......................................................................
+Pages: 258-259
+
+258 
+ 
+FEBRE TAGARELANTE 
+Essa doença afeta humanoides, apesar de gnomos serem 
+estranhamente imunes. Enquanto estiverem nas garras 
+dessa doença, as vítimas frequentemente sucumbem a 
+surtos de risada insana, dando a doença seu nome comum 
+e um apelido mórbido: “os grunhidos.” 
+Os sintomas se manifestam em 1d4 horas após a 
+infecção e incluem febre e desorientação. A criatura 
+infectada ganha um nível de exaustão que não pode ser 
+removido até a doença ser curada. 
+Qualquer evento que cause grande desgaste na 
+criatura infectada – incluindo entrar em combate, sofrer 
+dano, experimentar medo ou ter um pesadelo – obriga a 
+criatura a realizar um teste de resistência de Constituição 
+CD 13. Se fracassar na resistência, a criatura sofre 5 
+(1d10) de dano psíquico e fica incapacitada pela risada 
+insana por 1 minuto. A criatura pode repetir o teste de 
+resistência ao final de cada um dos seus turnos, 
+terminando a risada insana e a condição de incapacitado 
+com um sucesso. 
+Qualquer criatura humanoide que comece seu turno a 
+até 3 metros de uma criatura infectada durante o surto de 
+risada insana, deve ser bem sucedido num teste de 
+resistência de Constituição CD 10 ou também será 
+infectado pela doença. Se uma criatura for bem sucedida 
+nessa resistência, ela fica imune a febre tagarelante dessa 
+criatura infectada em particular por 24 horas. 
+No final de cada descanso longo, uma criatura 
+infectada pode realizar um teste de resistência de 
+Constituição CD 13. Se obtiver sucesso na resistência, a 
+CD dessa resistência e da resistência para evitar um 
+ataque de risada insana cai em 1d6. Quando a CD chegar 
+a 0, a criatura se recupera da doença. Uma criatura que 
+fracasse em três desses testes de resistência ganha uma 
+forma de loucura permanente aleatória, como descrito 
+posteriormente neste capítulo. 
+ 
+PRAGA DO ESGOTO 
+A praga do esgoto é um termo genérico para uma vasta 
+categoria de mazelas que se incubam nos esgotos, pilhas 
+de dejetos e pântanos estagnados e que é, às vezes, 
+transmitida por criaturas que vivem nessas áreas, como 
+ratos e otyughs. 
+Quando uma criatura humanoide é mordida por uma 
+criatura que porte a doença, ou quando ela entra em 
+contato com lixo ou resíduos contaminados pela doença, a 
+criatura deve ser bem sucedida num teste de resistência 
+de Constituição CD 11 ou será infectada. 
+Leva 1d4 dias para que os sintomas da praga do esgoto 
+se manifestem em uma criatura infectada. Os sintomas 
+incluem fadiga e cãibras. A criatura infectada sofre um 
+nível de exaustão e recupera apenas metade da 
+quantidade normal de pontos de vida ao gastar um Dado 
+de Vida e não recupera pontos de vida ao terminar um 
+descanso longo. 
+Ao final de cada descanso longo, uma criatura 
+infectada deve realizar um teste de resistência de 
+Constituição CD 11. Se fracassar na resistência, o 
+personagem ganha um nível de exaustão. Caso obtenha 
+sucesso na resistência, o nível de exaustão do personagem 
+reduz em um. Se um teste de resistência reduzir o nível 
+de exaustão de uma criatura infectada abaixo de 1, a 
+criatura se recupera da doença. 
+ 
+ 
+ 
+DECOMPOSIÇÃO OCULAR 
+Essa dolorosa infecção provoca sangramentos dos olhos e, 
+eventualmente, cega a vítima. 
+Uma besta ou humanoide que beba água contaminada 
+pela decomposição ocupar deve ser bem sucedida num 
+teste de resistência de Constituição CD 15 ou será 
+infectada. Um dia após a infecção, a visão da criatura 
+começa a ficar turva. A criatura sofre –1 de penalidade 
+nas jogadas de ataque e testes de resistência relacionados 
+à visão. Ao final de um descanso longo após os sintomas 
+aparecerem, a penalidade piora em 1. Quando ela chegar 
+a –5, a vítima fica cega até que sua visão seja restaurada 
+por mágica como restauração menor ou cura completa. 
+A decomposição ocular pode ser curada usando uma 
+rara flor chamada Eufrásia, que cresce em alguns 
+pântanos. Dando-se uma hora, um personagem que seja 
+proficiente com um kit de herbalismo pode transformar a 
+flor em uma dose de pomada. Aplicada nos olhos antes de 
+um descanso longo, uma dose dela previne que a doença 
+piore após o descanso. Após três doses, a pomada cura a 
+doença completamente.  
+ 
+VENENOS 
+Devido à sua natureza insidiosa e letal, venenos são 
+ilegais na maioria das sociedades, mas são a ferramenta 
+predileta entre assassinos, drow e outras criaturas 
+malignas. 
+Os venenos aparecem nos quatro seguintes tipos. 
+Contato. Veneno de contato pode ser besuntado em 
+um objeto e permanece efetivo até ser tocado ou lavado. 
+Uma criatura que toque um veneno de contato com a pele 
+exposta sofre seus efeitos. 
+Ferimento. Veneno de ferimento pode ser aplicado a 
+armas, munições componentes de armadilha e outros 
+objetos que causem dano perfurante ou cortante, 
+permanecendo efetivo até ser aplicado em uma ferida ou 
+lavado. Uma criatura que sofrer dano perfurante ou 
+cortante de um objeto coberto com o veneno é exposto aos 
+seus efeitos. 
+Inalação. Esses venenos são pós ou gases que afetam 
+aqueles que os inalarem. Soprar o pó ou liberar o gás 
+submete as criaturas num cubo de 1,5 metro aos sus 
+efeitos. A nuvem resultante se dissipa imediatamente 
+após isso. Prender a respiração é ineficaz contra venenos 
+de inalação, já que eles afetam membranas nasais, dutos 
+lacrimais e outras partes do corpo.  
+Ingestão. Uma criatura deve engolir uma dose 
+completa de um veneno de ingestão para sofrer seus 
+efeitos. A dose pode ser aplicada através de comida ou de 
+um líquido. Você poderia decidir que uma dose parcial 
+cause efeitos reduzidos, como conceder vantagem no teste 
+de resistência ou causar apenas metade do dano em um 
+fracasso na resistência. 
+ 
+VENENOS 
+Item 
+Tipo 
+Preço por Dose 
+Essência de éter 
+Inalação 
+300 po 
+Lágrimas da meia-noite 
+Ingestão 
+1.500 po 
+Malícia 
+Inalação 
+250 po 
+Muco de verme da carniça 
+Contato 
+200 po 
+Óleo de taggit 
+Contato 
+400 po 
+Sangue de assassino 
+Ingestão 
+150 po 
+Sérum da verdade 
+Ingestão 
+150 po 
+Tintura pálida 
+Ingestão 
+250 po 
+Torpor 
+Ingestão 
+600 po 
+Vapores causticantes de othur  Inalação 
+500 po 
+Veneno de serpente 
+Ferimento 
+200 po 
+Veneno de verme púrpura 
+Ferimento 
+2.000 po 
+Veneno de wyvern 
+Ferimento 
+1.200 po 
+Veneno drow 
+Ferimento 
+200 po 
+
+259 
+ 
+EXEMPLOS DE VENENOS 
+Cada tipo de veneno tem seus próprios efeitos 
+debilitantes. 
+Essência de Éter (Inalação). Uma criatura sujeita a 
+esse veneno deve ser bem sucedida num teste de 
+resistência de Constituição CD 15 ou ficará envenenada 
+por 8 horas. A criatura envenenada fica inconsciente. A 
+criatura acorda se sofrer dano ou se alguma outra 
+criatura usar uma ação para sacudi-la. 
+Lágrimas da Meia-Noite (Ingestão). A criatura que 
+ingerir esse veneno não sofre nenhum efeito até chegar à 
+meia-noite. Se o veneno não tiver sido neutralizado antes 
+disso, a criatura deve ser bem sucedida num teste de 
+resistência de Constituição CD 17, sofrendo 31 (9d6) de 
+dano de veneno se fracassar na resistência, ou metade 
+desse dano se obtiver sucesso. 
+Malícia (Inalação). Uma criatura sujeita a esse 
+veneno deve ser bem sucedida num teste de resistência de 
+Constituição CD 15 ou ficará envenenada por 1 hora. A 
+criatura envenenada está cega. 
+Muco de Verme da Carniça (Contato). Esse veneno 
+deve ser extraído de um verme da carniça morto ou 
+incapacitado. Uma criatura sujeita a esse veneno deve ser 
+bem sucedida num teste de resistência de Constituição 
+CD 13 ou ficará envenenada por 1 minuto. A criatura 
+envenenada fica paralisada. A criatura pode repetir o 
+teste de resistência no final de cada um dos seus turnos, 
+terminando o efeito sobre si com um sucesso. 
+Óleo de Taggit (Contato). Uma criatura sujeita a 
+esse veneno deve ser bem sucedida num teste de 
+resistência de Constituição CD 13 ou ficará envenenada 
+por 24 horas. A criatura envenenada está inconsciente. A 
+criatura acorda se sofrer dano 
+Sangue de Assassino (Ingestão). Uma criatura 
+sujeira a esse veneno deve realizar um teste de 
+resistência de Constituição CD 10. Se fracassar na 
+resistência, ela sofre 6 (1d12) de dano de veneno e fica 
+envenenada por 24 horas. Com um sucesso na resistência, 
+a criatura sofre metade do dano e não fica envenenada. 
+Sérum da Verdade (Ingestão). Uma criatura sujeita 
+a esse veneno deve ser bem sucedida num teste de 
+resistência de Constituição CD 11 ou ficará envenenada 
+por 1 hora. A criatura envenenada não consegue contar 
+uma mentira intencionalmente, como se estivesse sob 
+efeito da magia zona da verdade. 
+Tintura Pálida (Ingestão). Uma criatura sujeira a 
+esse veneno deve ser bem sucedida num teste de 
+resistência de Constituição CD 16 ou sofrerá 3 (1d6) de 
+dano de veneno e ficará envenenada. A criatura 
+envenenada deve repetir o teste de resistência a cada 24 
+horas, sofrendo 3 (1d6) de dano de veneno se falhar na 
+resistência. Até esse veneno acabar, o dano causado por 
+ele não pode ser curado por quaisquer meios. Após sete 
+testes de resistência bem sucedidos, o efeito termina e a 
+criatura pode ser curada normalmente. 
+Torpor (Ingestão). Uma criatura sujeita a esse 
+veneno deve ser bem sucedida num teste de resistência de 
+Constituição CD 15 ou ficará envenenada por 4d6 horas. 
+A criatura envenenada fica incapacitada. 
+Vapores Causticantes de Othur (Inalação). Uma 
+criatura sujeira a esse veneno deve ser bem sucedida num 
+teste de resistência de Constituição CD 13 ou sofrerá 10 
+(3d6) de dano de veneno e deve repetir o teste de 
+resistência no início de cada um dos seus turnos. A cada 
+fracasso sucessivo na resistência, a criatura sofre 3 (1d6) 
+de dano de veneno. Após três sucessos na resistência, o 
+veneno termina. 
+Veneno de Serpente (Ferimento). Esse veneno deve 
+ser extraído de uma serpente venenosa gigante morta ou 
+incapacitada. Uma criatura sujeita a esse veneno deve ser 
+bem sucedida num teste de resistência de Constituição 
+CD 11, sofrendo 10 (3d6) de dano de veneno se falhar na 
+resistência, ou metade desse dano se obtiver sucesso. 
+Veneno de Verme Púrpura (Ferimento). Esse 
+veneno deve ser extraído de um verme púrpura morto ou 
+incapacitado. Uma criatura sujeita a esse veneno deve 
+realizar um teste de resistência de Constituição CD 19, 
+sofrendo 42 (12d6) de dano de veneno se falhar na 
+resistência, ou metade desse dano se obtiver sucesso. 
+Veneno de Wyvern (Ferimento). Esse veneno deve 
+ser extraído de um wyvern morto ou incapacitado. Uma 
+criatura sujeita a esse veneno deve realizar um teste de 
+resistência de Constituição CD 15, sofrendo 24 (7d6) de 
+dano de veneno se falhar na resistência, ou metade desse 
+dano se obtiver sucesso. 
+Veneno Drow (Ferimento). Esse veneno é feito 
+tipicamente apenas por drow e apenas em um local bem 
+distante da luz solar. Uma criatura sujeita a esse veneno 
+deve ser bem sucedida num teste de resistência de 
+Constituição CD 13 ou ficará envenenada por 1 hora. Se o 
+teste de resistência falhar por 5 ou mais, a criatura 
+também ficará inconsciente enquanto estiver envenenada 
+desse jeito. A criatura acorda se sofrer dano ou se alguma 
+outra criatura usar uma ação para sacudi-la. 
+ 
+COMPRANDO VENENO 
+Em alguns cenários, leis severas proíbem a posse e uso de 
+veneno, mas um negociante do mercado negro ou boticário 
+inescrupuloso poderia ter um esconderijo secreto. 
+Personagens com contatos criminosos seriam capazes de 
+adquirir veneno com relativa facilidade. Outros 
+personagens podem ter que fazer inquéritos dispendiosos 
+e pagar propinas antes de encontrarem o veneno que 
+buscam. 
+A tabela Venenos fornece sugestões de preços para 
+doses únicas de diversos venenos. 
+ 
+CRIANDO E EXTRAINDO VENENO 
+Durante o tempo livre entre aventuras, um personagem 
+pode usar as regras de construção do Livro do Jogador 
+para criar venenos básicos, se o personagem for 
+proficiente com kit de venenos. Ao seu critério, o 
+personagem pode criar outros tipos de veneno. Nem todos 
+os ingredientes de veneno estão disponíveis para compra 
+e conseguir certos ingredientes pode formar a base de 
+uma aventura completa. 
+Um personagem pode, ao invés, tentar extrair o 
+veneno de uma criatura peçonhenta, como uma serpente, 
+wyvern ou verme da carniça. A criatura deve estar 
+incapacitada ou morta e a extração requer 1d6 minutos 
+seguido de um teste de Inteligência (Natureza) CD 20. 
+(Proficiência com o kit de venenos aplica-se a esse teste se 
+o personagem não for proficiente em Natureza.) Com um 
+teste bem sucedido, o personagem extrai veneno 
+suficiente para uma única dose. Se fracassar no teste, o 
+personagem é incapaz de extrair qualquer veneno. Se o 
+personagem fracassar por 5 ou mais, ele é afetado pelo 
+veneno da criatura. 
+ 
+ 
+ 
+ 
+ 
+

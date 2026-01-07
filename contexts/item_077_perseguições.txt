@@ -1,0 +1,434 @@
+Title: Perseguições...............................................................
+Pages: 253-255
+
+253 
+ 
+arcos laterais esquerdo e direito e um arco traseiro. Uma 
+criatura também pode mudar sua frente como uma reação 
+quando qualquer outra criatura se mover.  
+Uma criatura normalmente pode afetar apenas 
+criaturas em seus arcos frontal e laterais. Ela não pode 
+ser em seu arco traseiro. Isso significa que um atacante 
+no arco traseiro da criatura realiza jogadas de ataque 
+contra ela com vantagem. 
+Escudos aplicam seus bônus na CA apenas contra 
+ataques vindos do arco frontal ou do arco lateral do 
+mesmo lado do escudo. Por exemplo, um guerreiro com 
+um escudo no braço esquerdo pode usá-lo contra ataques 
+dos arcos frontal e esquerdo. 
+Sinta-se à vontade para determinar que nem todas as 
+criaturas tem cada tipo de arco. Por exemplo, uma gosma 
+ocre amorfa poderia tratar todos os seus arcos como 
+frontais, enquanto que uma hidra poderia ter três arcos 
+frontais e um traseiro. 
+Em quadrados, você escolhe um lado do espaço da 
+criatura como direção de sua frente. Desenhe uma linha 
+diagonal entre cada quina desse lado para determinar os 
+quadrados em seu arco frontal. O lado oposto do espaço 
+determina seu arco traseiro da mesma forma. Os espaços 
+restantes de ambos os lados da criatura formam seus 
+arcos laterais. 
+Em hexágonos, determinar os arcos frontal, traseiro e 
+laterais requer mais discernimento. Escolha um lado do 
+espaço da criatura e crie uma expansão em forma de 
+cunha saindo dali para o arco frontal e outra do lado 
+oposto da criatura para o arco traseiro. Os espaços 
+restantes de ambos os lados da criatura são seus arcos 
+laterais. 
+Um quadrado ou hexágono pode estar em mais de um 
+arco, dependendo de como você desenhou as linhas no 
+espaço de uma criatura. Se mais da metade de um 
+quadrado ou hexágono estiver em um arco, ele está nesse 
+arco. Se ele se dividir exatamente no meio, use essa regra: 
+se metade dele estiver no arco frontal, ele está nesse arco. 
+Se metade dele estiver em um arco lateral e no arco 
+traseiro, ele está num arco lateral.  
+ 
+ADJUDICANDO O TEMPO DE REAÇÃO 
+Combatentes típicos contam com ataques de oportunidade 
+e a ação Preparada para a maioria de suas reações numa 
+luta. Várias magias e características dão a uma criatura 
+mais opções de reação e, às vezes, o tempo de reação pode 
+ser difícil de adjudicar. Use essa regra básica: siga o 
+tempo que estiver especificado na descrição da reação. Por 
+exemplo, o ataque de oportunidade e a magia escudo 
+arcano são claros sobre o fato de poderem interromper 
+seus gatilhos. Se uma reação não tiver um tempo 
+especificado, ou o tempo não estiver claro, a reação ocorre 
+depois do seu gatilho terminar, como na ação Preparada. 
+ 
+COMBINANDO EFEITOS DE JOGO 
+Diferentes características de jogo podem afetar um alvo 
+ao mesmo tempo. Porém, quando duas ou mais 
+características de jogo tiverem o mesmo nome, apenas os 
+efeitos de uma delas – a mais potente – se aplicará 
+enquanto as durações dos efeitos se sobrepuserem. Por 
+exemplo, se um alvo for incendiado pelo traço Forma de 
+Fogo de um elemental do fogo, o dano de fogo persistente 
+não aumenta se a criatura em chamas for alvo desse traço 
+novamente. Características de jogo incluem magias, 
+características de classe, talentos, traços raciais, 
+habilidades de monstro e itens mágicos. Veja as regras 
+relacionadas na seção “Combinando Efeitos Mágicos” do 
+capítulo 10 no Livro do Jogador. 
+ 
+PERSEGUIÇÕES 
+Aplicações estritas das regras de movimento podem 
+tornar uma perseguição potencialmente excitante em 
+uma enfadonho momento previsível. As criaturas mais 
+rápidas sempre irão apanhar as mais lentas, enquanto 
+que criaturas com o mesmo deslocamento nunca 
+reduzirão a distância entre elas. Esse conjunto de regras 
+pode tornar as perseguições mais excitantes ao introduzir 
+elementos aleatórios. 
+ 
+COMEÇANDO UMA PERSEGUIÇÃO 
+Uma perseguição requer uma presa e, pelo menos, um 
+perseguidor. Quaisquer participantes que ainda não 
+estejam na ordem de iniciativa devem jogar a iniciativa. 
+Como num combate, cada participante na perseguição 
+pode realizar uma ação e uma ação de movimento em seu 
+turno. A perseguição termina quando um lado cai fora ou 
+a presa escapa. 
+Quando uma perseguição começa, determine a 
+distância inicial entre a presa e os perseguidores. 
+Monitore a distância entre eles e designe o perseguidor 
+mais próximo da presa como líder. O perseguidor líder 
+pode mudar de rodada para rodada. 
+ 
+CONDUZINDO UMA PERSEGUIÇÃO 
+Os participantes de uma perseguição são fortemente 
+motivados a usar a ação de Disparada a cada rodada. Os 
+perseguidores que pararem para conjurar magias e fazer 
+ataques correm o risco de perder sua presa, e a presa que 
+faz o mesmo possivelmente será pega. 
+ 
+DISPARANDO 
+Durante a perseguição, um participante pode usar 
+livremente a ação de Disparada um número de vezes 
+igual a 3 + seu modificador de Constituição. Cada ação de 
+Disparada adicional que fizer durante a perseguição 
+requer que a criatura seja bem sucedida num teste de 
+Constituição CD 10 no final do seu turno, ou ganhará um 
+nível de exaustão. 
+Um participante sai da perseguição se sua exaustão 
+atingir o nível 5, já que seu deslocamento torna-se 0. Uma 
+criatura pode remover os níveis de exaustão que ganhar 
+durante uma perseguição ao terminar um descanso curto 
+ou longo. 
+ 
+MAGIAS E ATAQUES 
+Um participante de uma perseguição pode realizar 
+ataques e conjurar magias contra outras criaturas dentro 
+do alcance. Aplique as regras normais para cobertura, 
+terreno e similares para os ataques e magias. 
+Participantes de uma perseguição não podem efetuar 
+ataques de oportunidade uns contra os outros, já que 
+presumisse que todos estão se movendo na mesma direção 
+ao mesmo tempo. 
+Porém, os participantes ainda podem ser alvos de 
+ataques de oportunidade de criaturas que não estejam 
+participando da perseguição. Por exemplo, aventureiros 
+que estejam perseguindo um ladrão passando por uma 
+gangue de rufiões em um beco podem provocar ataques de 
+oportunidade dos rufiões. 
+
+254 
+ 
+TERMINANDO UMA PERSEGUIÇÃO 
+Uma perseguição termina quando um dos lados para, 
+quando a presa escapa ou quando os perseguidores estão 
+próximos o suficiente para capturar a presa. 
+Se nenhum dos lados desistir da perseguição, a presa 
+faz um teste de Destreza (Furtividade) no final de cada 
+rodada, após cada participante na perseguição ter 
+realizado seu turno. O resultado é comparado aos valores 
+de Sabedoria (Percepção) passivo dos perseguidores. Se a 
+presa consistir de diversas criaturas, todas fazem o teste. 
+Se a presa nunca sair da visão do perseguidor líder, o 
+teste falha automaticamente. Do contrário, se o resultado 
+do teste da presa for maior que o valor passivo mais alto, 
+a presa escapa. Se não, a perseguição continua por outra 
+rodada. 
+A presa ganha vantagem ou desvantagem em seu teste 
+baseado em circunstâncias prevalecentes, como mostrado 
+na tabela Fatores de Fuga. Se um ou mais fatores derem 
+à presa tanto vantagem quanto desvantagem em seu 
+teste, a presa não terá nenhum dos dois, como normal.  
+ 
+FATORES DE FUGA 
+Fator 
+Teste Tem... 
+Presa tem muitas coisas para se esconder atrás 
+Vantagem 
+Presa está em uma área lotada ou barulhenta 
+Vantagem 
+Presa tem poucas coisas pra se esconder atrás 
+Desvantagem 
+Presa está em uma área vazia ou silenciosa 
+Desvantagem 
+O perseguidor líder é um patrulheiro ou tem 
+proficiência em Sobrevivência 
+Desvantagem 
+ 
+Outros fatores podem ajudar ou atrapalhar a 
+capacidade de fuga da presa, à seu critério. Por exemplo, 
+uma presa com a magia fogo das fadas conjurada sobre 
+ela deveria ter desvantagem em testes feitos para 
+escapar, já que ela é muito mais fácil de se observar. 
+Escapar não significa necessariamente que a presa 
+superou os perseguidores. Por exemplo, em um cenário 
+urbano, escapar poderia significar que a presa se entrosou 
+em uma multidão ou se escondeu atrás de uma esquina, 
+não deixando pistas de pra onde foi. 
+ 
+COMPLICAÇÕES NUMA PERSEGUIÇÃO 
+Como em qualquer boa cena de perseguição, complicações 
+podem surgir para tornar a perseguição mais 
+emocionante. A tabela Complicações em uma Perseguição 
+Urbana e a tabela Complicações em uma Perseguição na 
+Natureza concedem diversos exemplos. 
+As complicações ocorrem aleatoriamente. Cada 
+participante na perseguição rola um d20 no final de cada 
+do seu turno. Consulte a tabela apropriada para 
+determinar se uma complicação ocorre. Se ocorrer, ela 
+afeta o próximo participante da perseguição na ordem de 
+iniciativa, não o participante que rolou o dado. O 
+participante que rolou o dado ou o participante afetado 
+pela complicação pode gastar inspiração para negar a 
+complicação. 
+Os personagens podem criar suas próprias 
+complicações para atrapalhar os perseguidores (por 
+exemplo, conjurar a magia teia em um beco apertado). 
+Julgue isso da forma que achar adequado. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+255 
+ 
+COMPLICAÇÕES EM UMA PERSEGUIÇÃO URBANA 
+d20 
+Complicação 
+1 
+Um grande obstáculo como um cavalo ou carroça 
+bloqueia seu caminho. Faça um teste de Destreza 
+(Acrobacia) CD 15 para passar pelo obstáculo. Se 
+fracassar no teste, o obstáculo conta como 3 metros de 
+terreno difícil. 
+2 
+Uma multidão bloqueia seu caminho. Faça um teste de 
+Força (Atletismo) ou Destreza (Acrobacia) CD 10 (à sua 
+escolha) para abrir caminho pela multidão. Se fracassar 
+no teste, a multidão contra como 3 metros de terreno 
+difícil. 
+3 
+Uma grande janela de vitral ou barreira similar bloqueia 
+seu caminho. Faça um teste de resistência de Força CD 
+10 para quebrar a barreira e prosseguir. Se fracassar na 
+resistência, você rebate na barreira e cai no chão. 
+4 
+Um labirinto de barris, caixotes ou obstáculos similares 
+impõe-se no seu caminho. Faça um teste de Destreza 
+(Acrobacia) ou Inteligência CD 10 (à sua escolha) para 
+passar pelo labirinto. Se fracassar no teste, o labirinto 
+conta como 3 metros de terreno difícil. 
+5 
+O solo abaixo de seus pés está escorregadio devido à 
+chuva, óleo derramado ou outro líquido. Faça um teste 
+de resistência de Destreza CD 10. Se fracassar na 
+resistência, você cai no chão.  
+6 
+Você se depara com um bando de cães brigando por 
+comida. Faça um teste de Destreza (Acrobacia) CD 10 
+para passar desimpedido pelo bando. Se fracassar na 
+resistência, você é mordido e sofre 1d4 de dano 
+perfurante e os cães contam como 1,5 metro de terreno 
+difícil. 
+7 
+Você entra em uma briga em andamento. Faça um 
+teste de Força (Atletismo), Destreza (Acrobacia) ou 
+Carisma (Intimidação) CD 10 (à sua escolha) para passar 
+desimpedido pelos brigões. Se fracassar no teste, você 
+sofre 2d4 de dano de concussão e os brigões contam 
+com 3 metros de terreno difícil. 
+8 
+Um mendigo bloqueia seu caminho. Faça um teste de 
+Força (Atletismo), Destreza (Acrobacia) ou Carisma 
+(Intimidação) CD 10 (à sua escolha) para passar por ele. 
+Você obtém sucesso automaticamente se jogar uma 
+moeda para o mendigo. Se fracassar no teste, o 
+mendigo conta como 1,5 metro de terreno difícil. 
+9 
+Um guarda (veja o Manual dos Monstros para as 
+estatísticas de jogo) superzeloso confunde você com 
+outra pessoa. Se você se mover 6 metros ou mais no 
+seu turno, o guarda fará um ataque de oportunidade 
+contra você com uma lança (+3 para atingir; 1d6 + 1 de 
+dano perfurante, se atingir) 
+10 
+Você é forçado a fazer uma curva acentuada para evitar 
+colidir com algo intransponível. Faça um teste de 
+resistência de Destreza CD 10 para fazer a curva. Se 
+fracassar na resistência, você colide com algo duro e 
+sofre 1d4 de dano de concussão. 
+11–20 Sem complicação. 
+ 
+ 
+PROJETANDO SUAS PRÓPRIAS TABELAS DE 
+PERSEGUIÇÃO 
+As tabelas apresentadas aqui não funcionam em todos os 
+ambientes possíveis. Uma perseguição nos esgotos de 
+Portão de Baldur ou pelos becos cheios de teias de 
+aranhas de Menzoberranzan podem inspirar você a criar 
+sua própria tabela. 
+ 
+ 
+ 
+COMPLICAÇÕES EM UMA PERSEGUIÇÃO NA NATUREZA 
+d20 
+Complicação 
+1 
+Seu caminho leva você para um monte de arbustos. 
+Faça um teste de Força (Atletismo) ou Destreza 
+(Acrobacia) CD 10 (à sua escolha) para passar através 
+do arbusto. Se fracassar no teste, o arbusto conta como 
+1,5 metro de terreno difícil. 
+2 
+Terreno irregular ameaça retardar seu progresso. Faça 
+um teste de Destreza (Acrobacia) CD 10 para passar 
+pela área. Se fracassar no teste, o solo conta como 3 
+metros de terreno difícil. 
+3 
+Você entra em um enxame de insetos (veja o Manual 
+dos Monstros para estatísticas de jogo, com o Mestre 
+escolhendo qual tipo de insetos faz mais sentido). O 
+enxame faz um ataque de oportunidade contra você 
+(+3 para atingir; 4d4 de dano perfurante, se atingir). 
+4 
+Um córrego, ravina ou terreno pedregoso bloqueia seu 
+caminho. Faça um teste de Força (Atletismo) ou 
+Destreza (Acrobacia) CD 10 (à sua escolha) para 
+atravessar o obstáculo. Se fracassar no teste, o 
+obstáculo conta como 3 metros de terreno difícil. 
+5 
+Faça um teste de resistência de Constituição CD 10. Se 
+fracassar na resistência, você fica cego por um sopro de 
+areia, poeira, cinzas, neve ou pólen até o final do seu 
+turno. Enquanto estiver cego dessa forma, seu 
+deslocamento é reduzido à metade. 
+6 
+Uma queda súbita pega você de surpresa. Faça um 
+teste de resistência de Destreza CD 10 para passar pelo 
+obstáculo. Se fracassar na resistência, você cai 1d4 x 
+1,5 metro, sofrendo 1d6 de dano de concussão para 
+cada 3 metros de queda, como normal, e fica caído no 
+chão. 
+7 
+Você é pego por uma armadilha de caçador. Faça um 
+teste de resistência de Destreza CD 15 para evita-la. Se 
+fracassar na resistência, você é pego por uma rede e 
+fica impedido. Veja o capítulo 5, “Equipamento”, no 
+Livro do Jogador para as regras sobre como escapar de 
+uma rede. 
+8 
+Você é pego por um estouro de animais assustados. 
+Faça um teste de resistência de Destreza CD 10. Se 
+fracassar na resistência, você é arrebatado e sofre 1d4 
+de dano de concussão e 1d4 de dano perfurante. 
+9 
+Seu caminho leva você a um monte de vinhas-navalha. 
+Faça um teste de resistência de Destreza CD 15 ou use 3 
+metros do seu movimento (à sua escolha) para evita-las. 
+Se fracassar na resistência, você sofre 1d10 de dano 
+cortante. 
+10 
+Uma criatura nativa da área persegue você. O Mestre 
+escolhe uma criatura apropriada para o terreno. 
+11–20 Sem complicação. 
+ 
+SE SEPARANDO 
+As criaturas perseguidas podem se separar em grupos 
+menores. Essa tática força os perseguidores a dividirem 
+suas forças também ou permite que parte da presa 
+escape. Se uma caçada se dividir em diversas 
+perseguições menores, resolva cada perseguição 
+separadamente. Conduza uma rodada em uma 
+perseguição, então uma rodada da seguinte e assim por 
+diante, monitorando as distâncias de cada grupo 
+separado. 
+ 
+MAPEANDO UMA PERSEGUIÇÃO 
+Se você tiver a oportunidade de planejar uma 
+perseguição, passe um tempo desenhando um mapa 
+grosseiro para mostrar a rota. Insira obstáculos em 
+pontos específicos, principalmente os que requeiram que 
+os personagens façam testes de habilidade ou testes de 
+resistência para evitar retardo ou parada, ou use uma 
+

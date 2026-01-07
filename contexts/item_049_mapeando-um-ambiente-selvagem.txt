@@ -1,0 +1,152 @@
+Title: Mapeando um Ambiente Selvagem
+Pages: 108-108
+
+108 
+ 
+encontro em um oásis no deserto, mas os personagens 
+perderam o oásis por terem vagado para fora do curso? 
+Como você evita criar uma sessão de jogo entediante de 
+andança ininterrupta através de um ermo rochoso? 
+Uma solução é pensar no cenário ao ar livre da mesma 
+forma que você pensa em uma masmorra. Até mesmo os 
+terrenos mais vastos apresentam trilhas claras. Estradas 
+raramente seguem em linha reta pois eles seguem os 
+contornos do terreno, buscando o melhor nivelamento ou, 
+caso contrário, a rota mais fácil através de solo irregular. 
+Vales e serras direcionam a viagem em certas direções. 
+Cadeias de montanhas apresentam barreiras 
+desafiadoras atravessadas apenas por passagens remotas. 
+Até mesmo o deserto mais aberto revelará rotas 
+favoráveis, onde exploradores e condutores de caravanas 
+tenham descoberto áreas de rocha descoberta pelo vento 
+que são mais fáceis de atravessar que areia fofa. 
+Caso o grupo se afaste do rastro, você é capaz de 
+realocar um ou mais dos encontros que você planejou em 
+algum lugar do mapa para garantir que o tempo gasto 
+preparando esses encontros não seja desperdiçado. 
+O capítulo 1 discute as bases da criação de mapas de 
+ambiente selvagem em três escalas diferentes para ajudar 
+você a desenhar seu mundo e a área inicial da sua 
+campanha. Especialmente quando você descer para a 
+escala de província (1 hexágono = 2 quilômetros), pense 
+em caminhos de viagem – pistas, passagens, serras e 
+vales e assim por diante – que possam guiar o movimento 
+dos personagens através do seu mapa. 
+ 
+MOVIMENTO NO MAPA 
+Narre viagens no ambiente selvagem com um nível de 
+detalhe apropriado para o mapa que você está usando. Se 
+você estiver monitorando o movimento hora-a-hora em 
+um mapa com escala de província (1 hexágono = 2 
+quilômetros), você pode descrever cada lugarejo em que os 
+aventureiros passarem. Nessa escala, você pode assumir 
+que os personagens encontram um lugar digno de atenção 
+quando eles entram no seu hexágono, a não ser que o 
+lugar esteja especificamente escondido. Os personagens 
+podem não caminhar diretamente para a porta da frente 
+de um castelo arruinado quando eles entra em um 
+hexágono, mas eles podem encontrar caminhos, ruínas 
+longínquas e outros sinais da presença dele na área. 
+Se você estiver monitorando uma jornada por diversos 
+dias em um mapa com escala de reino (1 hexágono = 10 
+quilômetros), não se incomode com os detalhes muito 
+pequenos para aparecem no seu mapa. É suficiente para 
+os jogadores saberem que no terceiro dia de jornada, eles 
+atravessarão um rio e a terra começará a se erguer ante 
+eles e que eles alcançam a passagem na montanha dois 
+dias depois. 
+ 
+CARACTERÍSTICAS DO AMBIENTE 
+SELVAGEM 
+Nenhum mapa selvagem é completo sem alguns 
+assentamentos, fortalezas, ruínas e outros locais que 
+mereçam ser descobertos. Uma dúzia de locais como esses 
+espalhados numa área de aproximadamente 80 
+quilômetros de diâmetro está bom pra começar. 
+ 
+COVIS DE MONSTROS 
+Uma área selvagem de aproximadamente 80 quilômetros 
+de diâmetro pode conter até meia dúzia de covis de 
+monstros, mas provavelmente não mais de um 
+superpredador como um dragão. 
+Se você espera que os personagens explorem o covil de 
+um monstro, você precisará encontrar ou criar um mapa 
+apropriado para esse covil e abastecer o covil como faria 
+com uma masmorra. 
+ 
+MONUMENTOS 
+Em locais onde a civilização domina ou já dominou, os 
+aventureiros podem encontrar monumentos construídos 
+em honra de grandes líderes, deuses e culturas. Use a 
+tabela Monumentos para se inspirar ou role 
+aleatoriamente para determinar com qual monumento os 
+aventureiros se deparam. 
+ 
+MONUMENTOS 
+d20 
+Monumento 
+1 
+Túmulo ou pirâmide selado 
+2 
+Túmulo ou pirâmide saqueado 
+3 
+Faces esculpidas na encosta de uma montanha ou 
+penhasco 
+4 
+Estátuas gigantes esculpidas na encosta de uma 
+montanha ou penhasco 
+5–6 
+Obelisco intacto gravado com um aviso, conhecimento 
+histórico, dedicatória ou iconografia religiosa  
+7–8 
+Obelisco em ruínas ou tombado 
+9–10 
+Estátua intacta de uma personalidade ou divindade 
+11–13 Estátua arruinada ou tombada de uma personalidade 
+ou divindade 
+14 
+Grande muralha de pedra, intacta, com torres 
+fortificadas espaçadas em intervalos de 1,5 quilômetro 
+15 
+Grande muralha de pedra em ruínas 
+16 
+Grande arco de pedra 
+17 
+Fonte 
+18 
+Círculo de menires intacto 
+19 
+Círculo de menires arruinado ou tombado 
+20 
+Poste totêmico 
+ 
+RUÍNAS 
+Torres desmoronadas, templos antigos e cidades 
+arrasadas são locais perfeitos para aventuras. Além disso, 
+notar a existência de uma velha muralha desmoronada 
+que corre ao longo de uma estrada, de um moinho de 
+pedra cedendo no topo de uma colina ou de uma bagunça 
+de menires pode adicionar textura ao seu ambiente 
+selvagem. 
+ 
+ASSENTAMENTOS 
+Assentamentos existem em locais onde comida, água, 
+terras cultiváveis e materiais de construções são 
+abundantes. Uma província civilizada de 
+aproximadamente 80 quilômetros de diâmetro poderia ter 
+uma metrópole, algumas cidades rurais e diversas vilas e 
+postos comerciais espalhados. Uma área incivilizada teria 
+um único posto comercial que ficaria nas margens da 
+fronteira selvagem, mas nenhum assentamento maior.  
+Além de assentamentos, uma província teria vilas e 
+cidades arruinadas que foram ou abandonadas ou servem 
+de covis para bandidos e monstros saqueadores. 
+ 
+FORTALEZAS 
+Fortalezas conferem à população local proteção em 
+tempos de dificuldade. O número de fortalezas em uma 
+área depende da sociedade dominante, da população, da 
+importância estratégica ou vulnerabilidade da região e da 
+riqueza do território. 
+ 
+

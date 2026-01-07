@@ -1,0 +1,37 @@
+import type { ChatResponse, Session } from './types';
+
+const API_BASE = 'http://localhost:8000';
+
+export async function startNewSession(): Promise<Session> {
+    const res = await fetch(`${API_BASE}/session/new`, {
+        method: 'POST'
+    });
+    return res.json();
+}
+
+export async function sendMessage(sessionId: string, message: string): Promise<ChatResponse> {
+    const res = await fetch(`${API_BASE}/chat`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ session_id: sessionId, message })
+    });
+    if (!res.ok) throw new Error('Failed to send message');
+    return res.json();
+}
+
+export async function uploadFile(sessionId: string, file: File, type: 'character' | 'adventure'): Promise<any> {
+    const formData = new FormData();
+    formData.append('session_id', sessionId);
+    formData.append('file', file);
+
+    // Endpoint depends on type, but for now we only have /upload/character
+    // We can add /upload/adventure to backend if needed, or share endpoint.
+    // Backend has /upload/character.
+    const endpoint = type === 'character' ? '/upload/character' : '/upload/character'; // Reusing for MVP
+
+    const res = await fetch(`${API_BASE}${endpoint}`, {
+        method: 'POST',
+        body: formData
+    });
+    return res.json();
+}

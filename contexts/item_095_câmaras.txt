@@ -1,0 +1,130 @@
+Title: Câmaras.......................................................................
+Pages: 293-293
+
+293 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CONECTANDO ÁREAS 
+Quando seu mapa estiver pronto, considere adicionar 
+portas entre câmaras e passagens que estejam próximas 
+entre si, mas não estejam conectadas. Tais portas criam 
+mais caminhos pela masmorra e expandem as opções dos 
+jogadores. 
+Se sua masmorra consiste de mais de um nível, 
+garanta que qualquer escada, fosso ou outras passagens 
+verticais estejam alinhadas entre os níveis. Se você 
+estiver usando papel quadriculado, coloque uma nova 
+folha em cima do mapa existente, marcando as 
+localizações das escadas e outras características 
+partilhadas pelos dois níveis e comece a mapear o novo 
+nível. 
+ 
+PREENCHENDO UMA MASMORRA 
+Criar um mapa para sua masmorra é apenas metade da 
+diversão. Quando você tiver o esboço, você precisa decidir 
+quais desafios e recompensas podem ser encontradas nas 
+passagens e câmaras da masmorra. Qualquer espaço 
+razoavelmente grande deveria ser abastecido com 
+paisagens, sons, objetos e criaturas interessantes. 
+Você não precisa ter cada pequeno detalhe da sua 
+masmorra preparado. Você pode ter nada além de uma 
+lista de monstros, uma lista de tesouros e uma lista de 
+um ou dois elementos chave para cada área da masmorra. 
+ 
+PROPÓSITO DA CÂMARA 
+O propósito de uma sala pode ajudar a determinar suas 
+mobílias e outros conteúdos. 
+Para cada câmara no mapa da sua masmorra, 
+estabeleça seu propósito ou use as tabelas a seguir para 
+gerar ideias. Cada tipo de masmorra descrita na seção 
+“Propósito da Masmorra” no capítulo 5, “Ambientes de  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Aventura”, tem sua própria tabela contendo câmaras 
+voltadas para o propósito da masmorra. Por exemplo, se 
+você estiver construindo uma tumba, use a tabela 
+Masmorra: Tumba para ajudar você a determinar o 
+propósito de cada câmara. Essas tabelas específicas de 
+masmorra são seguidas pela tabela Câmaras da 
+Masmorra em Geral, a qual você pode usar se sua 
+masmorra não se encaixar perfeitamente em um dos tipos 
+de masmorra padrão ou se você deseja misturar as coisas. 
+Contar com rolagens aleatórias para preencher uma 
+masmorra inteira pode levar a resultados incongruentes. 
+Uma sala minúscula poderia terminar acabar sendo 
+identificada como um templo, enquanto que uma câmara 
+imensa na porta seguinte serve como armazém. Pode ser 
+divertido tentar dar sentido para tais ideias estranhas de 
+projeto, mas faça mudanças da forma que você achar 
+melhor. Você pode deixar de lado algumas salas 
+principais e criar conteúdos específicos para elas. 
+ 
+MASMORRA: ARMADILHA MORTAL  
+d20 
+Propósito 
+1 
+Antecâmara ou sala de estar para espectadores 
+2–8 
+Casa da guarda fortificada contra intrusos 
+9–11 Cobre para guardar tesouros importantes, acessível 
+apenas por uma porta trancada ou secreta (75 por cento 
+de chance de ter armadilha) 
+12–14 Sala contendo um enigma que deve ser resolvido para 
+evitar uma armadilha ou monstro 
+15–19 Armadilha projetada para matar ou capturar criaturas 
+20 
+Sala de observação, permite que guardas ou espectadores 
+observem as criaturas se movendo pela masmorra. 
+ 
+ 
+ 
+

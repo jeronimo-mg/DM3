@@ -1,0 +1,440 @@
+Title: Sobrevivendo no Ambiente Selvagem
+Pages: 109-111
+
+ 
+109 
+ 
+LOCAIS ESTRANHOS 
+Locais estranhos fazem do fantástico e sobrenatural uma 
+parte intrínseca das suas aventuras no ambiente 
+selvagem.  
+ 
+SOBREVIVÊNCIA NO AMBIENTE 
+SELVAGEM 
+Aventurar-se no ambiente selvagem apresenta uma série 
+de perigos além das ameaças de predadores monstruosos 
+e saqueadores selvagens. 
+ 
+LOCAIS ESTRANHOS 
+d20 
+Local 
+1–2 
+Zona de magia morta (similar a um campo antimagia) 
+3 
+Zona de magia selvagem (role na tabela Surto de Magia 
+Selvagem no Livro do Jogador sempre que uma magia 
+for conjurada dentro da zona) 
+4 
+Pedregulho esculpido com rostos falantes 
+5 
+Caverna de cristal que responde perguntas 
+misticamente 
+6 
+Árvore antiga contendo um espírito aprisionado 
+7–8 
+Campo de batalha onde uma nevoa duradoura 
+ocasionalmente assume formas humanoides 
+9–10 
+Portal permanente para outro plano de existência 
+11 
+Poço dos desejos 
+12 
+Estilha de cristal gigante projetando-se do solo 
+13 
+Navio naufragado, em algum lugar longe da água 
+14–15 Colina ou monte assombrado 
+16 
+Balsa de rio guiada por um capitão esquelético 
+17 
+Campo de soldados ou outras criaturas petrificadas 
+18 
+Floresta de árvores petrificadas ou despertas 
+19 
+Desfiladeiro contendo um cemitério de dragões 
+20 
+Pedaço de terra flutuante com uma torre em cima 
+ 
+CLIMA 
+Você pode escolher o clima que se encaixe na sua 
+campanha ou rolar na tabela Clima para determinar o 
+clima de um determinado dia, ajustando o terreno e 
+estação de forma apropriada. 
+ 
+CLIMA 
+d20 
+Temperatura 
+1–14 
+Normal para a estação 
+15–17 1d4 x 5 graus célsius mais frio que o normal  
+18–20 1d4 x 5 graus célsius mais quente que o normal 
+ 
+ 
+d20 
+Vento 
+1–12 
+Nenhum 
+13–17 Fraco 
+18–20 Forte 
+ 
+ 
+d20 
+Precipitação 
+1–12 
+Nenhuma 
+13–17 Chuva fraca ou nevasca fraca 
+18–20 Chuva forte ou nevasca forte 
+ 
+FRIO EXTREMO 
+Sempre que a temperatura estiver em –17° célsius ou 
+abaixo disso, uma criatura exposta ao frio deve ser bem 
+sucedida num teste de resistência de Constituição CD 10, 
+ao final de cada hora, ou receberá um nível de exaustão. 
+As criaturas com resistência ou imunidade a dano de frio 
+obtém sucesso automaticamente no teste de resistência, 
+assim como criaturas vestindo trajes de clima frio 
+(casacos grossos, luvas e similares) e criaturas 
+naturalmente adaptadas à climas frios. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+110 
+ 
+CALOR EXTREMO 
+Quando a temperatura estiver em 38° célsius ou acima 
+disso, uma criatura exposta ao calor e sem acesso a água 
+potável deve ser bem sucedida num teste de resistência 
+de Constituição, ao final de cada hora, ou receberá um 
+nível de exaustão. A CD é 5 para a primeira hora e 
+aumenta em 1 para cada hora adicional. Criaturas 
+vestindo armaduras médias ou pesadas ou que estejam 
+vestindo roupas pesadas, tem desvantagem no teste de 
+resistência. Criaturas com resistência ou imunidade a 
+dano de fogo obtém sucesso automaticamente no teste de 
+resistência, assim como criaturas naturalmente 
+adaptadas a climas quentes. 
+ 
+VENTO FORTE 
+Um vento forte impõe desvantagem em jogadas de ataque 
+com armas à distância e em testes de Sabedoria 
+(Percepção) relacionados à audição. Um vento forte 
+também extingue chamas expostas, dispersa nevoa e 
+torna o voo através de meios não-mágicos quase 
+impossível. Uma criatura voadora em um vento forte deve 
+aterrissar no final do seu turno ou cairá. 
+Um vento forte em um deserto pode criar uma 
+tempestade de areia que impõe desvantagem em testes de 
+Sabedoria (Percepção) relacionados à visão. 
+ 
+PRECIPITAÇÃO PESADA 
+Tudo na área de uma chuva forte ou nevasca forte fica sob 
+escuridão leve e as criaturas na área tem desvantagem 
+em testes de Sabedoria (Percepção) relacionados à visão. 
+A chuva forte também extingue chamas expostas e impõe 
+desvantagem em testes de Sabedoria (Percepção) 
+relacionados à audição. 
+ 
+ALTITUDE ELEVADA 
+Viajar por altitudes de 3.000 metros ou mais alto acima 
+do nível do mar é desgastante para uma criatura que 
+precise respirar, devido à redução da quantidade de 
+oxigênio no ar. Cada hora que uma criatura dessa passe 
+viajando em altitudes elevadas conta como 2 horas com o 
+propósito de determinar o quanto essa criatura pode 
+viajar. 
+Criaturas que respirem podem se aclimatar à altitude 
+elevada passando 30 dias ou mais nessa elevação. 
+Criaturas que respiram não conseguem se aclimatar a 
+elevações acima de 6.000 metros, a não ser que sejam 
+nativas desses ambientes. 
+ 
+PERIGOS NO AMBIENTE SELVAGEM 
+Essa seção descreve alguns exemplos de perigos que os 
+aventureiros podem encontrar no ambiente selvagem. 
+Alguns perigos, como gelo escorregadio e vinha-
+navalha não requerem teste de habilidade para serem 
+vistos. Outros, com solo profanado, são indetectáveis por 
+sentidos normais. Os outros perigos apresentados aqui 
+podem ser identificados com um teste bem sucedido de 
+Inteligência (Natureza). Use as orientações no capítulo 8 
+para determinar uma CD apropriada para cada teste feito 
+para avistar ou reconhecer um perigo. 
+ 
+SOLO PROFANADO 
+Alguns cemitérios e catacumbas estão impregnados com 
+traços invisíveis de mal antigo. Uma área de solo 
+profanado pode ter qualquer tamanho e a magia detectar 
+bem e mal conjurada no alcance revelará sua presença.  
+Mortos-vivos que estejam no solo profanada tem 
+vantagem em todos os testes de resistência. 
+Um frasco de água benta purifica 3 metros quadrados 
+de área de solo profanado quando aspergida nele e a 
+magia consagrar purifica o solo profanado dentro da sua 
+área. 
+ 
+ÁGUA GELADA 
+Uma criatura pode ficar submersa em água gelada por 
+um número de minutos igual ao seu valor de Constituição 
+antes de sofrer os efeitos nocivos. Cada minuto adicional 
+passado na água gelada requer que a criatura seja bem 
+sucedida num teste de resistência de Constituição CD 10 
+ou receberá um nível de exaustão. Criaturas com 
+resistência ou imunidade a dano de frio obtém sucesso 
+automaticamente no teste de resistência, assim como 
+criaturas que sejam naturalmente adaptadas a viver em 
+águas geladas. 
+ 
+AREIA MOVEDIÇA 
+Um fosso de areia movediça cobre o solo em 
+aproximadamente 3 metros quadrados de área e tem 
+geralmente 3 metros de profundidade. Quando uma 
+criatura entra na área, ela afunda 1d4 +1 x 30 
+centímetros na areia movediça e fica impedida. No início 
+de cada turno da criatura, ela afunda mais 1d4 x 30 
+centímetros. Contanto que a criatura não esteja 
+completamente submersa na areia movediça, ela pode 
+escapar usando sua ação e sendo bem sucedida num teste 
+de Força. A CD é 10 mais o número de frações de 30 
+centímetros que a criatura afundou na areia movediça. 
+Uma criatura completamente submersa por areia 
+movediça não consegue respirar (veja as regras de 
+sufocamento no Livro do Jogador). 
+Uma criatura pode ser puxada por outra ao seu 
+alcance fora do fosso de areia movediça usando sua ação e 
+sendo bem sucedida num teste de Força. A CD é 5 mais o 
+número de frações de 30 centímetros que a criatura 
+afundou na areia movediça. 
+ 
+VINHA-NAVALHA 
+Vinha-navalha é uma planta que cresce em emaranhados 
+silvestres e cervas vivas. Ela também prende-se as 
+paredes de construções e outras superfícies como 
+trepadeiras fazem. Uma parede ou cerca de 3 metros de 
+altura, 3 metros de largura e 1,5 metro de espessura de 
+vinha-navalha tem CA 11, 25 pontos de vida e imunidade 
+a dano de concussão, perfurante e psíquico. 
+Quando uma criatura entra em contato direto com a 
+vinha-navalha pela primeira vez num turno, a criatura 
+deve ser bem sucedida num teste de resistência de 
+Destreza CD 10 ou sofrerá 5 (1d10) de dano cortante pelos 
+espinhos em forma de navalha da vinha. 
+ 
+GELO ESCORREGADIO 
+Gelo escorregadio é terreno difícil. Quando uma criatura 
+se move por gelo escorregadio pela primeira vez num 
+turno, ela deve ser bem sucedida num teste de Destreza 
+(Acrobacia) CD 10 ou cairá no chão. 
+ 
+GELO FINO 
+Gelo fino tem uma tolerância de peso igual a 3d10 x 5 
+quilos para cada 3 metros quadrados de área. Sempre que 
+o peso total em uma área de gelo fino exceder sua 
+tolerância, o gelo na área se quebra. Todas as criaturas 
+na área de gelo quebrado caem através dele. 
+ 
+ 
+
+ 
+111 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+FORRAGEIO 
+Os personagens podem coletar comida e água conforme o 
+grupo viaja em um ritmo de viagem normal ou lento. Um 
+personagem forrageando faz um teste de Sabedoria 
+(Sobrevivência) sempre que você solicitar, com a CD 
+determinada pela abundância de comida e água na 
+região. 
+ 
+CDS DE FORRAGEIO 
+Comida e Água Disponíveis 
+CD 
+Fontes de comida e água abundantes 
+10 
+Fontes de comida e água limitadas 
+15 
+Fontes de comida e água escassas, se houver 
+20 
+ 
+Se diversos personagens forragearem, cada 
+personagem realiza um teste separado. Um personagem 
+forrageando não encontra nada se fracassar no teste. 
+Caso obtenha sucesso, role 1d6 + o modificador de 
+Sabedoria do personagem para determinar quanto de 
+comida (modificador x 0,5 quilo) o personagem acha, e 
+repita a jogada para água (modificador x 4 litros). 
+ 
+COMIDA E ÁGUA 
+Os requerimentos de comida e água descritos no Livro do 
+Jogador são para personagens. Cavalos e outras criaturas 
+requerem quantidades diferentes de comida e água por 
+dia, baseado no tamanho delas. A água necessária é 
+dobrada se o clima estiver quente. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+COMIDA E ÁGUA NECESSÁRIOS 
+Tamanho da Criatura 
+Comida por Dia 
+Água por Dia 
+Miúda 
+125 gramas 
+1 litro 
+Pequena 
+0,5 quilo 
+4 litros 
+Média 
+0,5 quilo 
+4 litros 
+Grande 
+2 quilos 
+16 litros 
+Enorme 
+8 quilos 
+64 litros 
+Imensa 
+32 quilos 
+256 litros 
+ 
+SE PERDENDO 
+A não ser que estejam seguindo uma trilha, ou algo 
+parecido, os aventureiros viajando no ambiente selvagem 
+correm o risco de se perderem. O navegador do grupo faz 
+um teste de Sabedoria (Sobrevivência) quando você decide 
+que é apropriado, contra uma CD determinada pelo 
+terreno predominante, como mostrado na tabela 
+Navegação Pelo Ambiente Selvagem. Se o grupo estiver se 
+movendo em ritmo lento, o navegador ganha +5 de bônus 
+no teste e um ritmo rápido impõe –5 de penalidade. Se o 
+grupo tiver um mapa preciso da região ou puder ver o sol 
+ou estrelas, o navegador tem vantagem no teste. 
+Se o teste de Sabedoria (Sobrevivência) for bem 
+sucedido, o grupo viaja na direção desejada sem se perder. 
+Se o teste fracassar, o grupo viaja inadvertidamente na 
+direção errada e se perde. O grupo pode repetir o teste 
+após passar 1d6 horas tentando voltar ao curso. 
+ 
+ 
+

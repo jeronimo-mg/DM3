@@ -1,0 +1,640 @@
+Title: Ambientes Incomuns.................................................
+Pages: 116-119
+
+116 
+ 
+cujos valores de Sabedoria (Percepção) passivo seja igual 
+ou maior que o total do teste de Destreza (Prestidigitação) 
+do ladrão pegará o ladrão no ato. 
+Bêbado. Um bêbado alegre cambaleia em direção de 
+um membro aleatório do grupo, confundindo-o com outra 
+pessoa.  
+Briga. Uma briga irrompe próximo dos aventureiros. 
+Pode ser uma briga de taverna; uma batalha entre fações, 
+famílias ou gangues rivais na cidade; ou uma luta entre 
+guardas da cidade e criminosos. Os personagens podem 
+ser testemunhas, atingidos por flechas voando ou 
+confundidos com membros de um grupo e atacados pelo 
+outro. 
+Cadáver. Os aventureiros encontram um cadáver 
+humanoide. 
+Carroça em Fuga. Um bando de cavalos puxando um 
+vagão correm pelas ruas da cidade. Os aventureiros 
+devem desviar dos cavalos. Se eles pararem o vagão, o 
+dono (que está correndo atrás dele) ficará agradecido. 
+Convocados. Os personagens são convocados por um 
+membro da guarda da cidade, que precisa da ajuda deles 
+para lidar com um problema imediato. Como uma 
+reviravolta, o membro da guarda poderiam ser um 
+criminoso disfarçado tentando atrair o grupo para uma 
+emboscada (use as estatísticas de rufião no Manual dos 
+Monstros para o criminoso e seus comparsas). 
+Disputa. Os personagens são levados a uma disputa 
+improvisada – qualquer coisa desde um teste intelectual 
+até uma competição de bebida – ou testemunham um 
+duelo. 
+Encontra uma Bugiganga. Os personagens 
+encontram uma bugiganga aleatória. Você pode 
+determinar a bugiganga rolando na tabela de Bugigangas 
+no Livro do Jogador. 
+Espetáculo. Os personagens testemunham um forma 
+de entretenimento público, como um bardo talentoso 
+interpretando um personagem da realeza, um circo de 
+rua, uma apresentação de marionetes, um vistoso ato de 
+mágica, uma visita real ou uma execução pública. 
+Garoto de Rua. Um garoto de rua se aproxima dos 
+aventureiros e os persegue por todo lugar até ser 
+afugentado. 
+Incêndio. Um incêndio ocorre e os personagens tem 
+uma chance de ajudar a apagar as chamas antes que elas 
+se espalhem. 
+Procissão. Os aventureiros encontram um grupo de 
+cidadãos ou desfilando em celebração ou formando uma 
+procissão funerária. 
+Protesto. Os aventureiros veem um grupo de cidadãos 
+protestando pacificamente contra uma nova lei ou 
+decreto. Um punhado de guardas mantém a ordem. 
+Transação Suspeita. Os personagens testemunham 
+uma transação suspeita entre duas figuras de mantos. 
+Valentões. Os personagens testemunham 1d4 + 2 
+valentões molestando um forasteiro (use as estatísticas de 
+plebeu no Manual dos Monstros para todos eles). Um 
+valentão fugirá assim que sofrer qualquer quantidade de 
+dano. 
+ 
+AMBIENTES INCOMUNS 
+Viajar pelo ambiente selvagem nem sempre significa uma 
+jornada terrestre. Aventureiros podem navegar em mar 
+aberto em uma caravela ou uma galera movida a energia 
+elemental, voar pelo ar em hipogrifos ou em um tapete 
+voador, ou cavalgar cavalos marinhos gigantes até 
+palácios de coral nas profundezas do mar. 
+ 
+SUBMERSO 
+Veja o capítulo 9 do Livro do Jogador para regras de 
+combate submerso. 
+ 
+ENCONTROS ALEATÓRIOS SUBMERSOS 
+Você pode verificar para encontros aleatórios submersos 
+com a mesma frequência que faria para encontros 
+terrestres (veja o capítulo 3). A tabela Encontros 
+Aleatórios Submersos apresenta diversas opções 
+intrigantes. Você pode tanto rolar na tabela para um 
+resultado aleatório quanto escolher o que funcionar 
+melhor. 
+ 
+ENCONTROS ALEATÓRIOS SUBMERSOS  
+d12 + d8 Encontro 
+2 
+Navio afundado coberto por cracas (25 por cento de 
+chance do navio conter tesouro; role aleatoriamente 
+nas tabelas de tesouro do capítulo 7) 
+3 
+Navio afundado com tubarões dos arrecifes (águas 
+rasas) ou tubarões caçadores (águas profundas) 
+rondando em volta dele (50 por cento de chance de 
+conter tesouro; role aleatoriamente nas tabelas de 
+tesouro do capítulo 7) 
+4 
+Campo de ostras gigantes (cada ostra tem 1 por cento 
+de chance de ter uma pérola gigante de 5.000 po 
+dentro) 
+5 
+Saída de vapor submersa (25 por cento de chance da 
+saída ser um portal para o Plano Elemental do Fogo) 
+6 
+Ruína inundada (desabitada) 
+7 
+Ruína inundada (habitada ou assombrada) 
+8 
+Estátua ou monólito afundado 
+9 
+Cavalo marinho gigante amigável e curioso 
+10 
+Patrulha de povo do mar amigáveis 
+11 
+Patrulha de sirenídeos hostis (águas costeiras) ou 
+sahuagin (águas profundas) 
+12 
+Campo de algas enorme (role novamente na tabela 
+para determinar o que está escondido no campo de 
+algas) 
+13 
+Caverna submersa (vazia) 
+14 
+Caverna submersa (covil de bruxa do mar) 
+15 
+Caverna submersa (covil de povo do mar) 
+16 
+Caverna submersa (covil de polvo gigante) 
+17 
+Caverna submersa (covil de tartaruga-dragão) 
+18 
+Dragão de bronze procurando tesouro 
+19 
+Gigante da tempestade andando no leito do oceano 
+20 
+Baú de tesouro afundado (25 por cento de chance de 
+conter algo valioso; role aleatoriamente nas tabelas de 
+tesouro do capítulo 7) 
+ 
+NADANDO 
+A não ser com o auxílio de mágica, um personagem não 
+pode nadar por 8 horas seguidas num dia. Após cada hora 
+de natação, um personagem deve ser bem sucedido num 
+teste de resistência de Constituição CD 10 ou receberá 
+um nível de exaustão. 
+Uma criatura que tenha deslocamento de natação – 
+incluindo um personagem com um anel de natação ou 
+mágica similar – pode nadar o dia todo sem penalidades e 
+usa as regras normais de marcha forçadas do Livro do 
+Jogador. 
+Nadar em águas profundas é similar a viajar em 
+altitudes elevadas, devido à pressão da água e a 
+temperatura fria. Para uma criatura com deslocamento 
+de natação, cada hora gasta nadando em uma 
+profundidade maior que 30 metros conta como 2 horas 
+com o propósito de determinar exaustão. Nadar por uma 
+
+ 
+117 
+ 
+hora em uma profundidade maior que 60 metros conta 
+como 4 horas. 
+ 
+VISIBILIDADE EMBAIXO D’ÁGUA 
+A visibilidade embaixo d‟água depende da claridade da 
+água e da luz disponível. A não ser que os personagens 
+tenham fontes de luz, use a tabela Distância de Encontro 
+Submerso para determinar a distância a qual os 
+personagens embaixo d‟água ficam cientes de um possível 
+encontro. 
+ 
+DISTÂNCIA DE ENCONTRO SUBMERSO 
+Claridade da Água 
+Distância de Encontro 
+Água límpida, luz plena 
+18 m 
+Água límpida, penumbra 
+9 m 
+Água escura ou sem luz 
+3 m 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+O MAR 
+Personagens podem remar em um barco durante 8 horas 
+por dia, ou podem remar mais tempo sofrendo risco de 
+exaustão (como nas regras de marcha forçada no capítulo 
+8 do Livro do Jogador). Um veleiro totalmente tripulado 
+pode navegar o dia inteiro, assumindo que seus 
+marinheiros trabalham em turnos. 
+ 
+NAVEGAÇÃO 
+Embarcações marítimas ficam próximas ao litoral quando 
+podem, pois a navegação é mais fácil quando pontos de 
+referência estão visíveis. Contanto que um barco tenha 
+visão da terra, não existe chance da embarcação se 
+perder. Do contrário, o navegador do navio deve contar 
+com um cálculo de posição (monitorando a direção e 
+distância da viagem do navio) ou com o sol e as estrelas. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+118 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Use a tabela Navegação Pelo Ambiente Selvagem 
+anterior neste capítulo para determinar se uma 
+embarcação saiu do curso. 
+ 
+ENCONTROS ALEATÓRIOS NO MAR 
+Você pode fazer uma verificação de encontros aleatórios 
+no mar com a mesma frequência que varia em terra (veja 
+o capítulo 3 para mais informações). A tabela Encontros 
+Aleatórios no Mar apresenta um número de opções e 
+ideias. 
+ 
+NAUFRÁGIOS 
+Um naufrágio é um elemento de enredo que pode ser usado 
+moderadamente com ótimo efeito, particularmente se você 
+deseja que os personagens sejam arrastados para alguma ilha 
+infestada de monstros ou (no caso de um dirigível) caiam no meio 
+de alguma terra exótica. Não existem regras para determinar 
+quando um naufrágio acontece; ele acontece quando você quiser 
+ou precisar que aconteça. 
+Até mesmo a embarcação mais resistente e segura pode 
+naufragar em uma tormenta, encalhando em rochas ou recifes, 
+afundando durante um ataque pirata ou ser dragada para dentro 
+d’água por um monstro marinho. Uma tempestade ou dragão 
+faminto pode arrasar um dirigível da mesma forma. Um naufrágio 
+tem o potencial de mudar a direção de uma campanha. Ele não é, 
+no entanto, uma forma particularmente boa de matar os 
+personagens e terminar uma campanha. 
+Se você e sua campanha conspiram para naufragar um navio 
+no qual os personagens estão viajando, presumisse que os 
+personagens sobrevivam com o equipamento que eles estão 
+vestindo ou carregando ainda em sua posse. O destino de 
+quaisquer PdMs e carga a bordo do navio naufragado cabe 
+inteiramente a você. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ENCONTROS ALEATÓRIOS NO MAR 
+d12 + d8 Encontro 
+2 
+Navio fantasma 
+3 
+Dragão de bronze amigável e curioso 
+4 
+Vórtice (25 por cento de chance do vórtice ser um 
+portal para o Plano Elemental da Água) 
+5 
+Povo do mar comerciantes 
+6 
+Navio de guerra de passagem (amigável ou hostil) 
+7–8 
+Navio pirata (hostil) 
+9–10 
+Navio mercante de passagem (galera ou veleiro) 
+11–12 
+Baleia assassina avistada 
+13–14 
+Destroços flutuando 
+15 
+Dracar tripulado por furiosos hostis 
+16 
+Grifos ou harpias hostis 
+17 
+Iceberg (facilmente evitado se visto de longe) 
+18 
+Grupo de invasão sahuagin 
+19 
+PdM na água (agarrado a destroços flutuantes) 
+20 
+Monstro marinho (como uma tartaruga-dragão ou 
+kraken) 
+ 
+CLIMA NO MAR 
+Se a tabela Clima anterior neste capítulo quando verificar 
+o clima no mar. 
+Se as condições climáticas indicarem tanto um vento 
+forte quanto chuva forte, elas se combinam para criar 
+uma tormenta com ondas elevadas. Uma tripulação pega 
+numa tormenta perde a visão de todos os pontos de 
+referência (a não ser que haja um farol ou outra 
+característica brilhante) e testes de habilidade feitos para 
+navegar durante uma tormenta tem desvantagem. 
+Durante uma calmaria (sem vento), barcos não 
+conseguem se mover por meio de velas e devem ser 
+remados. Um veleiro contra um vento forte se move à 
+metade da velocidade. 
+
+ 
+119 
+ 
+VEÍCULOS AÉREOS E AQUÁTICOS 
+Barco 
+Custo 
+Velocidade 
+Tripulação 
+Passageiros 
+Carga (tons) 
+CA 
+PV 
+Limite de Dano 
+Barco a remo 
+50 po 
+2 km/h 
+1 
+3 
+– 
+11 
+50 
+– 
+Barco de quilha 
+3.000 po 
+1,5 km/h 
+1 
+6 
+1/2 
+15 
+100 
+10 
+Dirigível 
+20.000 po 
+13 km/h 
+10 
+20 
+1 
+13 
+300 
+– 
+Dracar 
+10.000 po 
+5 km/h 
+40 
+150 
+10 
+15 
+300 
+15 
+Galera 
+30.000 po 
+6,5 km/h 
+8 
+– 
+150 
+15 
+500 
+20 
+Navio de guerra 
+25.000 po 
+4 km/h 
+60 
+60 
+200 
+15 
+500 
+20 
+Veleiro 
+10.000 po 
+3 km/h 
+20 
+20 
+100 
+15 
+300 
+15 
+ 
+VISIBILIDADE 
+Um mar relativamente calmo oferece uma ótima 
+visibilidade. De uma cofa, um vigia pode avistar outro 
+barco ou litoral a até 15 quilômetros de distância, 
+considerando um céu limpo. Um céu nublado reduz a 
+distância à metade. Chuva e neblina reduzem a 
+visibilidade da mesma forma que em terra. 
+ 
+POSSUINDO UM BARCO 
+Em algum momento de sua campanha, os aventureiros 
+poderiam ganhar custódia de um barco. Eles poderiam 
+comprar ou capturar um ou receber um para dar 
+seguimento a uma missão. Cabe a você decidir se um 
+barco está disponível para compra e você tem o poder de 
+privar os aventureiros de um barco a qualquer momento 
+que ele se torne um incómodo (veja a nota “Naufrágio”). 
+Tripulação. Um barco precisa de uma tripulação de 
+serviçais treinados para funcionar. De acordo com o Livro 
+do Jogador, um serviçal treinado custa, no mínimo, 2 po 
+por dia. O número mínimo de serviçais treinados 
+necessário para tripular um barco depende do tipo de 
+embarcação, como mostrado na tabela Veículos Aéreos e 
+Aquáticos. 
+Você pode monitorar a lealdade de membros 
+individuais da tripulação ou da tripulação como um todo 
+usando as regras opcionais de lealdade no capítulo 4. Se 
+pelo menos metade da tripulação se tornar desleal 
+durante uma viagem, a tripulação se tornará hostil e 
+começará um motim. Se o barco estiver atracado, os 
+membros desleais da tripulação sairão do barco e nunca 
+mais voltarão. 
+Passageiros. A tabela indica o número de passageiros 
+Pequenos e Médios que um barco pode acomodar. As 
+acomodações consistem de redes compartilhadas em 
+alojamentos apertados. Um barco equipado com 
+acomodações privativas pode carregar um quinto da 
+quantidade de passageiros. 
+Espera-se que um passageiro pague 5 pp por dia em 
+uma vede, mas os preços podem variar de barco pra barco. 
+Uma pequena cabine privada geralmente custa 2 po por 
+dia. 
+Carga. A tabela indica o máximo de toneladas que 
+cada tipo de navio pode carregar. 
+Limite de Dano. Um navio é imune a todos os danos, 
+a não ser que ele sofra uma quantidade de dano igual ou 
+maior que seu limite de dano, nesse caso, ele sofre dano 
+normalmente. Qualquer dano que fracasse em atingir ou 
+exceder o limite de dano é considerado superficial e não 
+reduz os pontos de vida do barco. 
+Consertando o Barco. Consertar um barco 
+danificado pode ser feito enquanto a embarcação estiver 
+atracada. Consertar 10 pontos de dano requer 1 dia e 
+custa 20 po em material e mão-de-obra. 
+ 
+ 
+ 
+O CÉU 
+Personagens voando podem se mover de um local para 
+outro em uma linha relativamente reta, ignorando 
+terreno e monstros que não podem voar ou que não 
+possuam ataques à distância. 
+Voar através de magia ou item mágico funciona da 
+mesma forma que viajar à pé, como descrito no Livro do 
+Jogador. Uma criatura que sirva como montaria alada 
+deve descansar 1 hora para cada 3 horas voando e não 
+pode voar mais de 9 horas por dia. Então, personagens 
+montados em grifos (que possui um deslocamento de voo 
+de 24 metros) podem viajar a 12 quilômetros por hora, 
+cobrindo 108 quilômetros em 9 horas com dois descansos 
+de 1 hora de duração ao decorrer do dia. Montarias que 
+não se cansam (como um constructo voador) não estão 
+sujeitas a essa limitação. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+

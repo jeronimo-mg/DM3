@@ -1,0 +1,3164 @@
+Title: APÊNDICE B: LISTA DE MONSTROS
+Pages: 303-314
+
+303 
+ 
+APÊNDICE B: LISTAS DE MONSTROS 
+MONSTROS POR AMBIENTE 
+As tabelas a seguir organizam os monstros por ambiente 
+e nível de desafio. Essas tabelas omitem monstros que 
+não habitam costumeiramente os ambientes inclusos 
+aqui, como anjos e demônios. 
+ 
+MONSTROS DO ÁRTICO 
+Monstros 
+Nível de Desafio (XP) 
+Plebeu, coruja 
+0 (10 XP) 
+Bandido, falcão de sangue, kobold, 
+guerreiro tribal  
+1/8 (25 XP) 
+Coruja gigante, kobold alado 
+1/4 (50 PX) 
+Mephit do gelo, orc, batedor 
+1/2 (100 XP) 
+Meio-ogro, urso marrom 
+1 (200 XP) 
+Capitão dos bandidos, furioso, druida, 
+grifo, ogro, orc Olho de Gruumsh, orog, 
+urso polar, tigre dente de bengala 
+2 (450 XP) 
+Manticora, veterano, lobo invernal, yeti  
+3 (700 XP) 
+Ressurgido, troll, homem-urso, remorhaz 
+jovem 
+5 (1.800 XP) 
+Mamute, dragão branco jovem 
+6 (2.300 XP) 
+Gigante do gelo 
+8 (3.900 XP) 
+Yeti abominável 
+9 (5.000 XP) 
+Remorhaz, roca 
+11 (7.200 XP) 
+Dragão branco adulto 
+13 (10.000 XP) 
+Dragão brando ancião 
+20 (25.000 XP) 
+ 
+MONSTROS DA COLINA 
+Monstros 
+Nível de Desafio (XP) 
+Babuíno, plebeu, águia, bode, hiena, 
+corvo, abutre 
+0 (10 XP) 
+Bandido, falcão de sangue, arminho 
+gigante, guarda, kobold, mastim, mula, 
+serpente venenosa, stirge, guerreiro tribal 
+1/8 (25 XP) 
+Bico de machado, javali, alce, coruja 
+gigante, aranha-lobo gigante, goblin, 
+pantera (puma), psedodargão, enxame de 
+morcegos, enxame de corvos, kobold 
+alado, lobo 
+1/4 (50 PX) 
+Bode gigante, gnoll, hobgoblin, orc, 
+batedor, enxame de insetos, worg 
+1/2 (100 XP) 
+Urso marrom, lobo atroz, águia gigante, 
+hiena gigante, chefe goblin, meio-ogro, 
+harpia, hipogrifo, leão 
+1 (200 XP) 
+Capitão dos bandidos, furioso, druida, 
+javali gigante, alce gigante, gnoll líder de 
+matilha, grifo, ogro, orc Olho de Gruumsh, 
+orog, Pégaso, peryton 
+2 (450 XP) 
+Bruxa verde, capitão hobgoblin, 
+manticora, aranha interplanar, veterano, 
+lobisomem 
+3 (700 XP) 
+Ettin, gnoll presa de Yeenoghu, homem-
+javali 
+4 (1.100 XP) 
+Bulette, gorgon, gigante da colina, 
+ressurgido, troll, homem-urso 
+5 (1.800 XP) 
+Quimera, ciclope, galeb duhr, wyvern 
+6 (2.300 XP) 
+Gigante de pedra, dragão de cobre jovem 
+7 (2.900 XP) 
+Dragão vermelho jovem 
+10 (5.900 XP) 
+Roca 
+11 (7.200 XP) 
+Dragão de cobre adulto 
+14 (11.500 XP) 
+Dragão vermelho adulto 
+17 (18.000 XP) 
+Dragão de cobre ancião 
+21 (33.000 XP) 
+Dragão vermelho ancião 
+24 (62.000 XP) 
+MONSTROS DA COSTA 
+Monstros 
+Nível de Desafio (XP) 
+Plebeu, águia, caranguejo 
+0 (10 XP) 
+Bandido, falcão de sangue, caranguejo 
+gigante, guarda, kobold, povo do mar, 
+serpente venenosa, stirge, guerreiro tribal 
+1/8 (25 XP) 
+Lagarto gigante, aranha-lobo gigante, 
+pseudodragão, pteranodonte, kobold 
+alado 
+1/4 (50 PX) 
+Sahuagin, batedor 
+1/2 (100 XP) 
+Águia gigante, sapo gigante, harpia 
+1 (200 XP) 
+Capitão dos bandidos, furioso, druida, 
+grifo, ogro, merrow, plesiossauro, 
+sacerdotisa sahuagin, bruxa do mar 
+2 (450 XP) 
+Manticora, veterano 
+3 (700 XP) 
+Banshee 
+4 (1.100 XP) 
+Barão sahuagin, elemental da água 
+5 (1.800 XP) 
+Ciclope 
+6 (2.300 XP) 
+Dragão de bronze jovem 
+8 (3.900 XP) 
+Dragão azul jovem 
+9 (5.000 XP) 
+Djinni, marid, roca 
+11 (7.200 XP) 
+Gigante da tempestade 
+13 (10.000 XP) 
+Dragão de bronze adulto 
+15 (13.000 XP) 
+Dragão azul adulto 
+16 (15.000 XP) 
+Tartaruga-dragão 
+17 (18.000 XP) 
+Dragão de bronze ancião 
+22 (41.000 XP) 
+Dragão azul ancião 
+23 (50.000 XP) 
+ 
+MONSTROS DO DESERTO 
+Monstros 
+Nível de Desafio (XP) 
+Gato, plebeu, hiena, chacal, escorpião, 
+abutre 
+0 (10 XP) 
+Bandido, camelo, cobra voadora, guarda, 
+kobold, mula, serpente venenosa, stirge, 
+guerreiro tribal 
+1/8 (25 XP) 
+Cobra constritora, lagarto gigante, serpente 
+venenosa gigante, aranha-lobo gigante, 
+pseudodragão, kobold alado 
+1/4 (50 PX) 
+Mephit da poeira, gnoll, hobgoblin, 
+homem-chacal, batedor, enxame de insetos 
+1/2 (100 XP) 
+Cão da morte, hiena gigante, aranha 
+gigante, sapo gigante, abutre gigante, meio-
+ogro, leão, thri-kreen, yuan-ti puro-sangue 
+1 (200 XP) 
+Capitão dos bandidos, furioso, druida, 
+cobra constritora gigante, gnoll líder de 
+matilha, ogro 
+2 (450 XP) 
+Escorpião gigante, hobgoblin capitão, 
+múmia, aranha interplanar, inumano,  
+yuan-ti mestiço 
+3 (700 XP) 
+Couatl, gnoll presa de Yeenoghu, lâmia, 
+homem-tigre 
+4 (1.100 XP) 
+Elemental do ar, elemental do fogo, 
+ressurgido 
+5 (1.800 XP) 
+Ciclope, medusa, dragão de latão jovem 
+6 (2.300 XP) 
+Yuan-ti abominação 
+7 (2.900 XP) 
+Dragão azul jovem 
+9 (5.000 XP) 
+Naga guardiã 
+10 (5.900 XP) 
+Efreeti, ginoesfinge, roca 
+11 (7.200 XP) 
+Dragão de latão adulto 
+13 (10.000 XP) 
+Senhor das múmias, verme púrpura 
+15 (13.000 XP) 
+Dragão azul adulto 
+16 (15.000 XP) 
+Dracolich azul adulto, androesfinge 
+17 (18.000 XP) 
+Dragão de latão ancião 
+20 (25.000 XP) 
+Dragão azul ancião 
+23 (50.000 XP) 
+
+304 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MONSTROS DA FLORESTA 
+Monstros 
+Nível de Desafio (XP) 
+Arbusto desperto, babuíno, texugo, gato, 
+plebeu, veado, hiena, coruja 
+0 (10 XP) 
+Bandido, falcão de sangue, cobra voadora, 
+rato gigante, arminho gigante, guarda, 
+kobold, mastim, serpente venenosa, 
+stirge, guerreiro tribal, galho infectado 
+1/8 (25 XP) 
+Cão teleportador, javali, cobra constritora, 
+alce, texugo gigante, morcego gigante, rã 
+gigante, lagarto gigante, coruja gigante, 
+serpente venenosa gigante, aranha-lobo 
+gigante, goblin, kenku, espeto infectado, 
+pantera, pixie, pseudodragão, Sprite, 
+enxame de corvos, kobold alado, lobo 
+1/4 (50 PX) 
+Gorila, urso negro, vespa gigante, gnoll, 
+hobgoblin, povo lagarto, orc, sátiro, 
+batedor, enxame de insetos, vinha 
+infectada, worg 
+1/2 (100 XP) 
+Urso marrom, bugbear, lobo atroz, dríade, 
+dragão-fada (amarelo ou mais jovem), 
+hiena gigante, aranha gigante, sapo 
+gigante, chefe goblin, meio-ogro, harpia, 
+tigre, yuan-ti puro-sangue 
+1 (200 XP) 
+Ankheg, árvore desperta, capitão dos 
+bandidos, furioso, centauro, druida, 
+ettercap, dragão-fada (verde ou mais 
+velho), javali gigante, cobra constritora 
+gigante, alce gigante, gnoll líder de 
+matilha, grick, xamã do povo lagarto, ogro, 
+orc Olho de Gruumsh, orog, pégaso, 
+enxame de serpentes venenosas, homem-
+rato, fogo-fátuo 
+2 (450 XP) 
+Pantera deslocadora, bruxa verde, capitão 
+hobgoblin, urso-coruja, aranha 
+interplanar, veterano, lobisomem, yuan-ti 
+mestiço 
+3 (700 XP) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Monstros 
+Nível de Desafio (XP) 
+Banshee, couatl, gnoll presa de Yeenoghu, 
+homem-javali, homem-tigre 
+4 (1.100 XP) 
+Gorgon, ressurgido, arbusto errante, troll, 
+unicórnio, homem-urso 
+5 (1.800 XP) 
+Gorila gigante, grick alfa, oni, yuan-ti 
+abominação 
+7 (2.900 XP) 
+Dragão verde jovem 
+8 (3.900 XP) 
+Ente 
+9 (5.000 XP) 
+Naga guardiã, dragão de ouro jovem 
+10 (5.900 XP) 
+Dragão verde adulto 
+15 (13.000 XP) 
+Dragão de ouro adulto 
+17 (18.000 XP) 
+Dragão verde ancião 
+22 (41.000 XP) 
+Dragão de ouro ancião 
+24 (62.000 XP) 
+ 
+MONSTROS DA MONTANHA 
+Monstros 
+Nível de Desafio (XP) 
+Águia, bode 
+0 (10 XP) 
+Falcão de sangue, guarda, kobold, stirge, 
+guerreiro tribal 
+1/8 (25 XP) 
+Aarakocra, pseudodragão, pteranodonte, 
+enxame de morcegos, kobold alado 
+1/4 (50 PX) 
+Bode gigante, orc, batedor 
+1/2 (100 XP) 
+Águia gigante, meio-ogro, harpia, 
+hipogrifo, leão 
+1 (200 XP) 
+Furioso, druida, alce gigante, grifo, ogro, 
+orc Olho de Gruumsh, orog, peryton, tigre 
+dentes-de-sabre 
+2 (450 XP) 
+Basilisco, cão infernal, manticora, 
+veterano 
+3 (700 XP) 
+Ettin 
+4 (1.100 XP) 
+Elemental do ar, bulette, troll 
+5 (1.800 XP) 
+Quimera, ciclope, galeb duhr, wyvern 
+6 (2.300 XP) 
+Gigante de pedra 
+7 (2.900 XP) 
+Gigante do gelo 
+8 (3.900 XP) 
+Gigante das nuvens, gigante do fogo, 
+dragão de prata jovem 
+9 (5.000 XP) 
+
+305 
+ 
+Monstros 
+Nível de Desafio (XP) 
+Dragão vermelho jovem 
+10 (5.900 XP) 
+Roca 
+11 (7.200 XP) 
+Dragão de prata adulto 
+16 (15.000 XP) 
+Dragão vermelho adulto 
+17 (18.000 XP) 
+Dragão de prata ancião 
+23 (50.000 XP) 
+Dragão vermelho ancião 
+24 (62.000 XP) 
+ 
+MONSTROS DO PÂNTANO 
+Monstros 
+Nível de Desafio (XP) 
+Rato, corvo 
+0 (10 XP) 
+Rato gigante, kobold, serpente venenosa, 
+stirge, guerreiro tribal 
+1/8 (25 XP) 
+Bullywug, cobra constritora, rã gigante, 
+lagarto gigante, serpente venenosa 
+gigante, mephit da lama, enxame de ratos, 
+enxame de corvos, kobold alado 
+1/4 (50 PX) 
+Crocodilo, povo lagarto, orc, batedor, 
+enxame de insetos 
+1/2 (100 XP) 
+Carniçal, aranha gigante, sapo gigante, 
+yuan-ti puro-sangue 
+1 (200 XP) 
+Druida, lívido, cobra constritora gigante, 
+xamã do povo lagarto, ogro, orc Olho de 
+Gruumsh, enxame de serpentes 
+venenosas, fogo-fátuo 
+2 (450 XP) 
+Bruxa verde, inumano, yuan-ti mestiço 
+3 (700 XP) 
+Crocodilo gigante, ressurgido, arbusto 
+errante, troll, elemental da água 
+5 (1.800 XP) 
+Dragão negro jovem, yuan-ti abominação 
+7 (2.900 XP) 
+Hidra 
+8 (3.900 XP) 
+Dragão negro adulto 
+14 (11.500 XP) 
+Dragão negro ancião 
+21 (33.000 XP) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MONSTROS DA PLANÍCIE 
+Monstros 
+Nível de Desafio (XP) 
+Gato, plebeu, veado, águia, bode, hiena, 
+chacal, abutre 
+0 (10 XP) 
+Falcão de sangue, cobra voadora, arminho 
+gigante, guarda, serpente venenosa, 
+stirge, guerreiro tribal 
+1/8 (25 XP) 
+Bico de machado, javali, alce, serpente 
+venenosa gigante, aranha-lobo gigante, 
+goblin, pantera (leopardo), pteranodonte, 
+cavalo de montaria, lobo 
+1/4 (50 PX) 
+Cocatriz, bode gigante, vespa gigante, 
+gnoll, hobgoblin, homem-chacal, orc, 
+batedor, enxame de insetos, worg 
+1/2 (100 XP) 
+Bugbear, águia gigante, hiena gigante, 
+abutre gigante, chefe goblin, hipogrifo, 
+leão, espantalho, thri-kreen, tigre 
+1 (200 XP) 
+Alossauro, ankheg, centauro, druida, javali 
+gigante, alce gigante, gnoll líder de 
+matilha, grifo, ogro, orc Olho de Gruumsh, 
+orog, Pégaso, rinoceronte 
+2 (450 XP) 
+Anquilossauro, capitão hobgoblin, 
+manticora, aranha interplanar, veterano 
+3 (700 XP) 
+Couatl, elefante, gnoll presa de Yeenoghu, 
+homem-javali, homem-tigre 
+4 (1.100 XP) 
+Bulette, gorgon, tricerátops 
+5 (1.800 XP) 
+Quimera, ciclope 
+6 (2.300 XP) 
+Tiranossauro 
+8 (3.900 XP) 
+Dragão de ouro jovem 
+10 (5.900 XP) 
+Dragão de ouro adulto 
+17 (18.000 XP) 
+Dragão de ouro ancião 
+24 (62.000 XP) 
+ 
+MONSTROS SUBAQUÁTICOS 
+Monstros 
+Nível de Desafio (XP) 
+Piranha 
+0 (10 XP) 
+Povo do mar 
+1/8 (25 XP) 
+Cobra constritora, mephit do vapor 
+1/4 (50 PX) 
+Cavalo marinha gigante, tubarão dos 
+arrecifes, sahuagin 
+1/2 (100 XP) 
+Polvo gigante, enxame de piranhas 
+1 (200 XP) 
+Cobra constritora gigante, turbação 
+caçador, sirenídeo, plesiossauro, 
+sacerdotisa sahuagin, bruxa do mar 
+2 (450 XP) 
+Baleia assassina 
+3 (700 XP) 
+Tubarão gigante, barão sahuagin, 
+elemental da água 
+5 (1.800 XP) 
+Marid 
+11 (7.200 XP) 
+Gigante da tempestade 
+13 (10.000 XP) 
+Tartaruga-dragão 
+17 (18.000 XP) 
+Kraken 
+23 (50.000 XP) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+306 
+ 
+MONSTROS DO SUBTERRÂNEO 
+Monstros 
+Nível de Desafio (XP) 
+Besouro de fogo gigante, guinchador, 
+miconide esporo 
+0 (10 XP) 
+Flumph, rato gigante, kobold, stirge, 
+guerreior tribal 
+1/8 (25 XP) 
+Drow, morcego gigante, centopeia gigante, 
+lagarto gigante, serpente venenosa gigante, 
+goblin, grimlock, kuo-toa, enxame de 
+morcegos, fungo violeta, kobold alado 
+1/4 (50 PX) 
+Manto negro, gnomo das profundezas, 
+esporo de gás, limo cinzento, hobgoblin, 
+mephit do magma, miconide adulto, orc, 
+perfurador, monstro da ferrugem, batedor, 
+sombra, enxame de insetos 
+1/2 (100 XP) 
+Bugbear, duergar, serpente de fogo, 
+carniçal, aranha gigante, sapo gigante, 
+chefe goblin, meio-ogro, açoitador kuo-toa, 
+servo esporo quaggoth, espectro 
+1 (200 XP) 
+Verme da carniça, druida, gárgula, cubo 
+gelatinoso, lívido, cobra constritora gigante, 
+abocanhador matraqueante, grick, 
+devorador de intelecto, mímico, esqueleto 
+de minotauro, nótico, gosma ocre, ogro, orc 
+Olho de Gruumsh, orog, urso polar (urso da 
+caverna), quaggoth 
+2 (450 XP) 
+Duplo, grell, hobgoblin capitão, cão 
+infernal, horror de gancho, kuo-toa 
+monitor, minotauro, quaggoth thonot, 
+aranha interplanar, espectador, veterano, 
+anomalia da água, inumano 
+3 (700 XP) 
+Pudim negro, naga dos ossos, chuul, ettin, 
+caveira flamejante, fantasma 
+4 (1.100 XP) 
+Observador zumbi, drow guerreiro de elite, 
+elemental da terra, otyugh, estrangulador, 
+salamandra, troll, tríbulo brutal, cria 
+vampírica, aparição, xorn 
+5 (1.800 XP) 
+Quimera, ciclope, drider 
+6 (2.300 XP) 
+Drow arcano, grick alfa, devorador de 
+mentes, gigante de pedra 
+7 (2.900 XP) 
+Mantor, fomori, naga espiritual 
+8 (3.900 XP) 
+Gigante do fogo 
+9 (5.000 XP) 
+Abolete 
+10 (5.900 XP) 
+Behir, dao 
+11 (7.200 XP) 
+Observador, dragão vermelho das sombras 
+jovem 
+13 (10.000 XP) 
+Tirano da morte 
+14 (11.500 XP) 
+Verme púrpura 
+15 (13.000 XP) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MONSTROS URBANOS 
+Monstros 
+Nível de Desafio (XP) 
+Gato, plebeu, bode, rato, corvo 
+0 (10 XP) 
+Bandido, cultista, cobra voadora, rato 
+gigante, guarda, kobold, mastim, mula, 
+nobre, pônei, stirge 
+1/8 (25 XP) 
+Acólito, cavalo de carga, centopeia 
+gigante, serpente venenosa gigante, 
+kenku, pseudodragão, cavalo de montaria, 
+esqueleto, mephit da fumaça, enxame de 
+morcegos, enxame de ratos, enxame de 
+corvos, kobold alado, zumbi 
+1/4 (50 PX) 
+Crocodilo, vespa gigante, sombra, enxame 
+de insetos, rufião, cavalo de guerra 
+1/2 (100 XP) 
+Carniçal, aranha gigante, meio-ogro, 
+espectro, espião, yuan-ti puro-sangue 
+1 (200 XP) 
+Capitão dos bandidos, fanático do culto, 
+gárgula, lívido, mímico, sacerdote, 
+homem-rato, fogo-fátuo 
+2 (450 XP) 
+Duplo, cavaleiro, aranha interplanar, 
+veterano, anomalia da água, inumano 
+3 (700 XP) 
+Couatl, fantasma, súcubo ou íncubo 
+4 (1.100 XP) 
+Cambion, gladiador, ressurgido, cria 
+vampírica 
+5 (1.800 XP) 
+Caçador invisível, arcano 
+6 (2.300 XP) 
+Oni, guardião do escudo 
+7 (2.900 XP) 
+Assassino 
+8 (3.900 XP) 
+Slaad cinza, dragão de prata jovem 
+9 (5.000 XP) 
+Arquimago 
+12 (8.400 XP) 
+Rarkshasa, vampiro 
+13 (10.000 XP) 
+Vampiro conjurador ou guerreiro 
+15 (13.000 XP) 
+Dragão de prata adulto 
+16 (15.000 XP) 
+Dragão de prata ancião 
+23 (50.000 XP) 
+Tarrasque 
+30 (155.000 XP) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+307 
+ 
+MONSTROS POR NÍVEL DE DESAFIO 
+Esse índice organiza os monstros do Manual dos 
+Monstros por nível de desafio. 
+ 
+ 
+ 
+ 
+DESAFIO 0 (0–10 XP) 
+Abutre 
+Águia 
+Aranha 
+Arbusto desperto 
+Arminho 
+Babuíno 
+Besouro de fogo gigante 
+Bode 
+Caranguejo 
+Cavalo marinho 
+Chacal 
+Coruja 
+Corvo 
+Escorpião 
+Falcão 
+Garra rastejante 
+Guinchador 
+Hiena 
+Homúnculo 
+Lagarto 
+Lêmure 
+Miconide esporo 
+Morcego 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Piranha 
+Plebeu 
+Polvo 
+Rato 
+Sapo 
+Texugo 
+Veado 
+ 
+DESAFIO 1/8 (25 XP) 
+Arminho gigante 
+Camelo 
+Caranguejo gigante 
+Cobra voadora 
+Cultista 
+Falcão de sangue 
+Flumph 
+Galho infectado 
+Guarda 
+Guerreiro tribal 
+Kobold 
+Larva slaad 
+Manes 
+Mastim 
+Monodrone 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Mula 
+Nobre 
+Pônei 
+Povo do mar 
+Rato gigante 
+Serpente venenosa 
+Stirge 
+ 
+DESAFIO 1/4 (50 XP) 
+Aarakocra 
+Acólito 
+Alce 
+Aranha-lobo gigante 
+Bico de machado 
+Bidrone 
+Bullywug 
+Cão teleportador 
+Cavalo de carga 
+Cavalo de montaria 
+Centopeia gigante 
+Cobra constritora 
+Coruja gigante 
+Dretch 
+Drow 
+Enxame de corvos 
+Enxame de morcegos 
+Enxame de ratos 
+Espada voadora 
+Espeto infectado 
+Esqueleto 
+Fungo violeta 
+Goblin 
+Grimlock 
+Javali 
+Kobold alado 
+Kenku 
+Kuo-toa 
+Lagarto gigante 
+Lobo 
+Mephit da fumaça 
+Mephit da lama 
+Mephit do vapor 
+Morcego gigante 
+Pantera 
+Pixie 
+Pseudodragão 
+Pteranodonte 
+Rã gigante 
+Serpente venenosa gigante 
+Sprite 
+Texugo gigante 
+Troglodita 
+Zumbi 
+ 
+ 
+ 
+ 
+DESAFIO 1/2 (100 XP) 
+Batedor 
+Bode gigante 
+Cavalo de guerra 
+Cavalo marinho gigante 
+Cocatriz 
+Crocodilo 
+Esporo de gás 
+Esqueleto de cavalo de guerra 
+Gnoll 
+Gnomo das profundezas 
+Gorila 
+Hobgoblin 
+Homem-chacal 
+Limo cinzento 
+Magmin 
+Manto negro 
+Mephit da poeira 
+Mephit do gelo 
+Mephit do magma 
+Miconide adulto 
+Monstro da ferrugem 
+Orc 
+Perfurador 
+Povo lagarto 
+Sahuagin 
+Sátiro 
+Sombra 
+Tridrone 
+Tubarão dos arrecifes 
+Urso negro 
+Vespa gigante 
+Vinha infectada 
+Worg 
+ 
+DESAFIO 1 (200 XP) 
+Abutre gigante 
+Açoitador kuo-toa 
+Águia gigante 
+Aranha gigante 
+Armadura animada 
+Bugbear 
+Cão da morte 
+Carniçal 
+Chefe goblin 
+Diabrete 
+Dragão de cobre filhote 
+Dragão de latão filhote 
+Dragão-fada (jovem) 
+Dríade 
+Duergar 
+Enxame de piranhas 
+Espantalho 
+ 
+ 
+ 
+ 
+
+308 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Espectro 
+Espião 
+Harpia 
+Hiena gigante 
+Hipogrifo 
+Leão 
+Lobo atroz 
+Meio-ogro 
+Polvo gigante 
+Quadrone 
+Quasit 
+Sapo gigante 
+Serpente de fogo 
+Servo esporo quaggoth 
+Thri-kreen 
+Tigre 
+Urso marrom 
+Yuan-ti puro-sangue 
+ 
+DESAFIO 2 (450 XP) 
+Abocanhador matraqueante 
+Alce gigante 
+Alossauro 
+Ankheg 
+Árvore desperta 
+Azer 
+Bruxa do mar 
+Capitão dos bandidos 
+Centauro 
+Cobra constritora gigante 
+Cubo gelatinoso 
+Devorador de intelecto 
+Diabo dos espinhos 
+Dragão branco filhote 
+Dragão de bronze filhote 
+Dragão de prata filhote 
+Dragão-fada (velho) 
+Dragão negro filhote 
+Dragão verde filhote 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Druida 
+Enxame de serpentes venenosas 
+Esqueleto de minotauro 
+Ettercap 
+Fanático do culto 
+Fogo-fátuo 
+Furioso 
+Gárgula 
+Gnoll líder de matilha 
+Gosma ocre 
+Grick 
+Grifo 
+Homem-rato 
+Javali gigante 
+Lívido 
+Miconide soberano 
+Mímico 
+Monge githzerai 
+Monstro da ferrugem 
+Nótico 
+Ogro 
+Ogro zumbi 
+Orc Olho de Gruumsh 
+Orog 
+Pégaso 
+Pentadrone 
+Peryton 
+Plesiossauro 
+Poltergeist (espectro) 
+Quaggoth 
+Rinoceronte 
+Sacerdote 
+Sacerdotisa sahuagin 
+Sirenídeo 
+Tigre dentes-de-sabre 
+Tubarão caçador 
+Urso polar 
+Verme da carniça 
+Xamã do povo lagarto 
+ 
+ 
+DESAFIO 3 (700 XP) 
+Anomalia da água 
+Anquilossauro 
+Aranha interplanar 
+Baleia assassina 
+Basilisco 
+Bruxa verde 
+Bugbear comandante 
+Cão infernal 
+Cavaleiro 
+Diabo barbado 
+Dragão azul filhote 
+Dragão de ouro filhote 
+Duplo 
+Escorpião gigante 
+Espectro 
+Grell 
+Guerreiro githyanki 
+Hobgolin capitão 
+Horror de gancho 
+Inumano 
+Kuo-toa monitor 
+Lobisomem 
+Lobo invernal 
+Manticora 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Minotauro 
+Múmia 
+Pantera deslocadora 
+Pesadelo 
+Quaggoth thonot 
+Urso-coruja 
+Veterano 
+Yeti 
+Yuan-ti mestiço 
+ 
+DESAFIO 4 (1.100 XP) 
+Banshee 
+Bruxa do mar (em convenção) 
+Caveira flamejante 
+Chuul 
+Couatl 
+Demônio das sombras 
+Dragão vermelho filhote 
+Elefante 
+Ettin 
+Fantasma 
+Gnoll presas de Yeenoghu 
+Homem-javali 
+Homem-tigre 
+Horror de elmo 
+Íncubo 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+309 
+ 
+Lâmia 
+Naga dos ossos 
+Pudim negro 
+Rei/rainha do povo lagarto 
+Súcubo 
+ 
+DESAFIO 5 (1.800 XP) 
+Aparição 
+Arbusto errante 
+Barão sahuagin 
+Barlgura 
+Bruxa da noite 
+Bruxa verde (em convenção) 
+Bulette 
+Cambion 
+Cria vampírica 
+Crocodilo gigante 
+Diabo farpado 
+Drow guerreiro de elite 
+Elemental da água 
+Elemental da terra 
+Elemental do ar 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Elemental do fogo 
+Estrangulador 
+Gigante da colina 
+Gladiador 
+Golem de carne 
+Gorgon 
+Homem-urso 
+Meio-dragão vermelho veterano 
+Mezzoloth 
+Observador zumbi 
+Otyugh 
+Remorhaz jovem 
+Ressurgido 
+Salamandra 
+Slaad vermelho 
+Tríbulo brutal 
+Tricerátops 
+Troll 
+Tubarão gigante 
+Unicórnio 
+Xorn 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DESAFIO 6 (2.300 XP) 
+Arcano 
+Arcebispo kuo-toa 
+Caçador invisível 
+Chasme 
+Ciclope 
+Dragão branco jovem 
+Dragão de latão jovem 
+Drider 
+Galeb duhr 
+Hobgoblin senhor da guerra 
+Mamute 
+Medusa 
+Quimera 
+Vrok 
+Wyvern 
+Zerth githzerai 
+ 
+DESAFIO 7 (2.900 XP) 
+Bruxa da noite (em convenção) 
+Devorador de mentes 
+Dragão de cobre jovem 
+Dragão negro jovem 
+Drow arcano 
+Gigante de pedra 
+Gorila gigante 
+Grick alfa 
+Guardião do escudo 
+Oni 
+Slaad azul 
+Yuan-ti abominação 
+ 
+DESAFIO 8 (3.900 XP) 
+Assassino 
+Cavaleiro githyanki  
+Devorador de mentes arcanista 
+Diabo das correntes 
+Dragão de bronze jovem 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Dragão verde jovem 
+Drow sacerdotisa de Lolth 
+Fomori 
+Gigante do gelo 
+Hezrou 
+Hidra 
+Mantor 
+Naga espiritual 
+Slaad verde 
+Tiranossauro 
+ 
+DESAFIO 9 (5.000 XP) 
+Diabo dos ossos 
+Dragão azul jovem 
+Dragão de prata jovem 
+Ente 
+Gigante das nuvens 
+Gigante do fogo 
+Glabrezu 
+Golem de barro 
+Nycaloth 
+Slaad cinza 
+Yeti abominável 
+ 
+DESAFIO 10 (5.900 XP) 
+Abolete 
+Deva 
+Dragão de ouro jovem 
+Dragão vermelho jovem 
+Golem de pedra 
+Naga guardiã 
+Slaad da morte 
+yochlol 
+ 
+DESAFIO 11 (7.200 XP) 
+Behir 
+Dao 
+Diabo de chifres 
+
+310 
+ 
+Djinni 
+Efreeti 
+Ginoesfinge 
+Marid 
+Remorhaz 
+Roca 
+ 
+DESAFIO 12 (8.400 XP) 
+Arcanaloth 
+Arquimago 
+Erínia 
+ 
+DESAFIO 13 (10.000 XP) 
+Dragão branco adulto 
+Dragão de latão adulto 
+Dragão vermelho das sombras 
+jovem 
+Gigante da tempestade 
+Nalfeshnee 
+Observador (fora do covil) 
+Rakshasa 
+Ultroloth 
+Vampiro 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DESAFIO 14 (11.500 XP) 
+Diabo do gelo 
+Dragão de cobre adulto 
+Dragão negro adulto 
+Observador (no covil) 
+Tirano da morte (fora do covil) 
+ 
+DESAFIO 15 (13.000 XP) 
+Dragão de bronze adulto 
+Dragão verde adulto 
+Senhor das múmias (fora do 
+covil) 
+Tirano da morte (no covil) 
+Verme púrpura 
+Vampiro (conjurador) 
+Vampiro (guerreiro) 
+ 
+DESAFIO 16 (15.000 XP) 
+Dragão azul adulto 
+Dragão de prata adulto 
+Golem de ferro 
+Marid 
+Planetário 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Senhor das múmias (no covil) 
+ 
+DESAFIO 17 (18.000 XP) 
+Androesfinge 
+Cavaleiro da morte 
+Dragão azul dracolich 
+Dragão de ouro adulto 
+Dragão vermelho adulto 
+Goristro 
+Tartaruga-dragão 
+ 
+DESAFIO 18 (20.000 XP) 
+Demilich (fora do covil) 
+ 
+DESAFIO 19 (22.000 XP) 
+Balor 
+ 
+DESAFIO 20 (25.000 XP) 
+Demilich (no covil) 
+Dragão branco ancião 
+Dragão de latão ancião 
+Senhor das profundezas 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DESAFIO 21 (33.000 XP) 
+Dragão de cobre ancião 
+Dragão negro ancião 
+Lich (fora do covil) 
+Solar 
+ 
+DESAFIO 22 (41.000 XP) 
+Dragão de bronze ancião 
+Dragão verde ancião 
+Lich (no covil) 
+ 
+DESAFIO 23 (50.000 XP) 
+Dragão azul ancião 
+Dragão de prata ancião 
+Empírico 
+Kraken 
+ 
+DESAFIO 24 (62.000 XP) 
+Dragão de ouro ancião 
+Dragão vermelho ancião 
+ 
+DESAFIO 30 (155.000 XP) 
+Tarrasque 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+311 
+ 
+ 
+MONSTROS POR TIPO 
+As tabelas a seguir organizam os monstros do Manual dos 
+Monstros por tipo. As listas incluem o nível de desafio de 
+cada monstros e qualquer descritor que ele possua. Os 
+monstros estão em ordem alfabética. 
+ 
+ABERRAÇÃO 
+Monstro 
+ND 
+Descritor 
+Abocanhador matraqueante 
+2 
+– 
+Abolete 
+10 
+– 
+Chuul 
+4 
+– 
+Devorador de intelecto 
+2 
+– 
+Devorador de mentes 
+7 
+– 
+Devorador de mentes arcanista 
+8 
+– 
+Espectador 
+3 
+– 
+Flumph 
+1/8 
+– 
+Grell 
+3 
+– 
+Larva slaad 
+1/8 
+– 
+Mantor 
+8 
+– 
+Nótico 
+2 
+– 
+Observador (no covil) 
+14 
+– 
+Observador (fora do covil) 
+13 
+– 
+Otyugh 
+5 
+– 
+Slaad azul 
+7 
+– 
+Slaad cinza 
+9 
+metamorfo 
+Slaad da morte 
+10 
+metamorfo 
+Slaad verde 
+8 
+metamorfo 
+Slaad vermelho 
+5 
+– 
+ 
+BESTA 
+Monstro 
+ND 
+Descritor 
+Abutre 
+0 
+– 
+Abutre gigante 
+1 
+– 
+Águia 
+0 
+– 
+Águia gigante 
+1 
+– 
+Alce 
+1/4 
+– 
+Alce gigante 
+2 
+– 
+Alossauro 
+2 
+– 
+Anquilossauro 
+3 
+– 
+Aranha 
+0 
+– 
+Aranha gigante 
+1 
+– 
+Aranha-lobo gigante 
+1/4 
+– 
+Arminho 
+0 
+– 
+Arminho gigante 
+1/8 
+– 
+Babuíno 
+0 
+– 
+Baleia assassina 
+3 
+– 
+Besouro de fogo gigante 
+0 
+– 
+Bico de machado 
+1/4 
+– 
+Bode 
+0 
+– 
+Bode gigante 
+1/2 
+– 
+Camelo 
+1/8 
+– 
+Caranguejo 
+0 
+– 
+Caranguejo gigante 
+1/8 
+– 
+Cavalo de carga 
+1/4 
+– 
+Cavalo de guerra 
+1/2 
+– 
+Cavalo de montaria 
+1/4 
+– 
+Cavalo marinho 
+0 
+– 
+Cavalo marinho gigante 
+1/2 
+– 
+Centopeia gigante 
+1/4 
+– 
+Chacal 
+0 
+– 
+Cobra constritora 
+1/4 
+– 
+Cobra constritora gigante 
+2 
+– 
+BESTA 
+Monstro 
+ND 
+Descritor 
+Cobra voadora 
+1/8 
+– 
+Coruja 
+0 
+– 
+Coruja gigante 
+1/4 
+– 
+Corvo 
+0 
+– 
+Crocodilo 
+1/2 
+– 
+Crocodilo gigante 
+5 
+– 
+Elefante 
+4 
+– 
+Enxame de corvos 
+1/4 
+– 
+Enxame de insetos 
+1/2 
+– 
+Enxame de morcegos 
+1/4 
+– 
+Enxame de piranhas 
+1 
+– 
+Enxame de ratos 
+1/4 
+– 
+Enxame de serpentes venenosas 
+2 
+– 
+Escorpião 
+0 
+– 
+Escorpião gigante 
+3 
+– 
+Falcão 
+0 
+– 
+Falcão de sangue 
+1/8 
+– 
+Gato 
+0 
+– 
+Gorila 
+1/2 
+– 
+Gorila gigante 
+7 
+– 
+Hiena 
+1/8 
+– 
+Hiena gigante 
+1 
+– 
+Javali 
+1/4 
+– 
+Javali gigante 
+2 
+– 
+Lagarto 
+0 
+– 
+Lagarto gigante 
+1/4 
+– 
+Leão 
+1 
+– 
+Lobo  
+1/4 
+– 
+Lobo atroz 
+1 
+– 
+Mamute 
+6 
+– 
+Mastim 
+1/8 
+– 
+Morcego 
+0 
+– 
+Morcego gigante 
+1/4 
+– 
+Mula 
+1/8 
+– 
+Pantera 
+1/4 
+– 
+Piranha 
+0 
+– 
+Plesiossauro 
+2 
+– 
+Polvo 
+0 
+– 
+Polvo gigante 
+1 
+– 
+Pônei 
+1/8 
+– 
+Pteranodonte 
+1/4 
+– 
+Rã gigante 
+1/4 
+– 
+Rato 
+0 
+– 
+Rato gigante 
+1/8 
+– 
+Rinoceronte 
+2 
+– 
+Sapo 
+0 
+– 
+Sapo gigante 
+1 
+– 
+Serpente venenosa 
+1/8 
+– 
+Serpente venenosa gigante 
+1/4 
+– 
+Texugo 
+0 
+– 
+Texugo gigante 
+1/4 
+– 
+Tigre 
+1 
+– 
+Tigre dentes-de-sabre 
+2 
+– 
+Tiranossauro 
+8 
+– 
+Tricerátops 
+5 
+– 
+Tubarão caçador 
+2 
+– 
+Tubarão dos arrecifes 
+1/2 
+– 
+Tubarão gigante 
+5 
+– 
+Urso marrom 
+1 
+– 
+Urso negro 
+1/2 
+– 
+Urso polar 
+2 
+– 
+Veado 
+0 
+– 
+Vespa gigante 
+1/2 
+– 
+ 
+
+312 
+ 
+CELESTIAL 
+Monstro 
+ND 
+Descritor 
+Couatl 
+4 
+– 
+Deva 
+10 
+– 
+Empírico 
+23 
+– 
+Pégaso 
+2 
+– 
+Planetário 
+16 
+– 
+Solar 
+21 
+– 
+Unicórnio 
+5 
+– 
+ 
+CONSTRUCTO 
+Monstro 
+ND 
+Descritor 
+Armadura animada 
+1 
+– 
+Bidrone 
+1/4 
+– 
+Espada voadora 
+1/4 
+– 
+Espantalho 
+1 
+– 
+Guardião do escudo 
+7 
+– 
+Golem de barro 
+9 
+– 
+Golem de carne 
+5 
+– 
+Golem de ferro 
+16 
+– 
+Golem de pedra 
+10 
+– 
+Homúnculo 
+0 
+– 
+Horror de elmo 
+4 
+– 
+Monodrone 
+1/8 
+– 
+Pentadrone 
+2 
+– 
+Quadrone 
+1 
+– 
+Tapete sufocador 
+2 
+– 
+Tridrone 
+1/2 
+– 
+ 
+CORRUPTOR 
+Monstro 
+ND 
+Descritor 
+Arcanaloth 
+12 
+yugoloth 
+Balor 
+19 
+demônio 
+Barlgura 
+5 
+demônio 
+Bruxa da noite 
+5 
+– 
+Bruxa da noite (em convenção) 
+7 
+– 
+Cambion 
+5 
+– 
+Cão infernal 
+3 
+– 
+Chasme 
+6 
+demônio 
+Demônio das sombras 
+4 
+demônio 
+Diabo barbado 
+3 
+diabo 
+Diabo das correntes 
+8 
+diabo 
+Diabo do gelo 
+14 
+diabo 
+Diabo dos chifres 
+11 
+diabo 
+Diabo dos espinhos 
+2 
+diabo 
+Diabo dos ossos 
+9 
+diabo 
+Diabo farpado 
+5 
+diabo 
+Diabrete 
+1 
+diabo 
+Dretch 
+1/4 
+demônio 
+Erínia 
+12 
+demônio 
+Glabrezu 
+9 
+demônio 
+Gnoll presa de Yeenoghu 
+4 
+gnoll 
+Goristro 
+17 
+demônio 
+Hezrou 
+8 
+demônio 
+Íncubo 
+4 
+metamorfo 
+Lêmure 
+0 
+diabo 
+Manes 
+1/8 
+demônio 
+Marilith 
+16 
+demônio 
+Mezzoloth 
+5 
+yugoloth 
+Nalfeshnee 
+13 
+demônio 
+Pesadelo 
+3 
+– 
+CORRUPTOR 
+Monstro 
+ND 
+Descritor 
+Nycaloth 
+9 
+yugoloth 
+Quasit 
+1 
+demônio 
+Rakshasa 
+13 
+– 
+Senhor das Profundezas 
+20 
+diabo 
+Súcubo 
+4 
+metamorfo 
+Ultroloth 
+13 
+yugoloth 
+Vrock 
+6 
+demônio 
+Yochlol 
+10 
+demônio 
+ 
+DRAGÃO 
+Monstro 
+ND 
+Descritor 
+Dragão azul adulto 
+16 
+– 
+Dragão azul ancião 
+23 
+– 
+Dragão azul filhote 
+3 
+– 
+Dragão azul jovem 
+9 
+– 
+Dragão branco adulto 
+13 
+– 
+Dragão branco ancião 
+20 
+– 
+Dragão branco filhote 
+2 
+– 
+Dragão branco jovem 
+6 
+– 
+Dragão de bronze adulto 
+15 
+– 
+Dragão de bronze ancião 
+22 
+– 
+Dragão de bronze filhote 
+2 
+– 
+Dragão de bronze jovem 
+8 
+– 
+Dragão de cobre adulto 
+14 
+– 
+Dragão de cobre ancião 
+21 
+– 
+Dragão de cobre filhote 
+1 
+– 
+Dragão de cobre jovem 
+7 
+– 
+Dragão de latão adulto 
+13 
+– 
+Dragão de latão ancião 
+20 
+– 
+Dragão de latão filhote  
+1 
+– 
+Dragão de latão jovem 
+6 
+– 
+Dragão de ouro adulto 
+17 
+– 
+Dragão de ouro ancião 
+24 
+– 
+Dragão de ouro filhote 
+3 
+– 
+Dragão de ouro jovem 
+10 
+– 
+Dragão de prata adulto 
+16 
+– 
+Dragão de prata ancião  
+23 
+– 
+Dragão de prata filhote 
+2 
+– 
+Dragão de prata jovem 
+9 
+– 
+Dragão-fada (verde, azul, índigo ou 
+violeta) 
+2 
+– 
+Dragão-fada (vermelho, laranja ou 
+amarelo) 
+1 
+– 
+Dragão negro adulto 
+14 
+– 
+Dragão negro ancião 
+21 
+– 
+Dragão negro filhote 
+2 
+– 
+Dragão negro jovem 
+7 
+– 
+Dragão verde adulto 
+15 
+– 
+Dragão verde ancião 
+22 
+– 
+Dragão verde filhote 
+2 
+– 
+Dragão verde jovem 
+8 
+– 
+Dragão vermelho adulto 
+17 
+– 
+Dragão vermelho ancião 
+24 
+– 
+Dragão vermelho das sombras 
+jovem 
+13 
+– 
+Dragão vermelho filhote 
+4 
+– 
+Dragão vermelho jovem 
+10 
+– 
+Tartaruga-dragão 
+17 
+– 
+Wyvern 
+6 
+– 
+ 
+ 
+
+313 
+ 
+ELEMENTAL 
+Monstro 
+ND 
+Descritor 
+Anomalia da água 
+3 
+– 
+Azer 
+2 
+– 
+Caçador invisível 
+ 
+– 
+Dao 
+11 
+– 
+Djinni 
+11 
+– 
+Efreeti 
+11 
+– 
+Elemental da água 
+5 
+– 
+Elemental da terra 
+5 
+– 
+Elemental do ar 
+5 
+– 
+Elemental do fogo 
+5 
+– 
+Galeb duhr 
+6 
+– 
+Gárgula 
+2 
+– 
+Magmin 
+1/2 
+– 
+Marid 
+11 
+– 
+Mephit da fumaça 
+1/4 
+– 
+Mephit da lama 
+1/4 
+– 
+Mephit da poeira 
+1/2 
+– 
+Mephit do gelo 
+1/2 
+– 
+Mephit do magma 
+1/2 
+– 
+Mephit do vapor 
+1/4 
+– 
+Salamandra 
+5 
+– 
+Serpente de fogo 
+1 
+– 
+Xorn 
+5 
+– 
+ 
+FADA 
+Monstro 
+ND 
+Descritor 
+Bruxa do mar 
+2 
+– 
+Bruxa do mar (em convenção) 
+4 
+– 
+Bruxa verde 
+3 
+– 
+Bruxa verde (em convenção) 
+5 
+– 
+Cão teleportador 
+1/4 
+– 
+Dríade 
+1 
+– 
+Pixie 
+1/4 
+– 
+Sátiro 
+1/2 
+– 
+Sprite 
+1/4 
+– 
+ 
+GIGANTE 
+Monstro 
+ND 
+Descritor 
+Ciclope 
+6 
+– 
+Ettin 
+4 
+– 
+Fomori 
+8 
+– 
+Gigante da colina 
+5 
+– 
+Gigante das nuvens 
+9 
+– 
+Gigante da tempestade 
+13 
+– 
+Gigante de pedra 
+7 
+– 
+Gigante do fogo 
+9 
+– 
+Gigante do gelo 
+8 
+– 
+Meio-ogro 
+1 
+– 
+Ogro 
+2 
+– 
+Oni 
+7 
+– 
+Troll 
+5 
+– 
+ 
+HUMANOIDE 
+Monstro 
+ND 
+Descritor 
+Aarakocra 
+1/4 
+aarakocra 
+Açoitador kuo-toa 
+1 
+kuo-toa 
+Acólito 
+1/4 
+– 
+Arcano 
+6 
+– 
+Arcebispo kuo-toa 
+6 
+kuo-toa 
+Arquimago 
+12 
+– 
+Assassino 
+8 
+– 
+Bandido 
+1/8 
+– 
+Barão sahuagin 
+5 
+sahuagin 
+Batedor 
+1/2 
+– 
+HUMANOIDE 
+Monstro 
+ND 
+Descritor 
+Bugbear 
+1 
+goblinoide 
+Bugbear comandante 
+3 
+goblinoide 
+Bullywug 
+1/4 
+bullywug 
+Capitão dos bandidos 
+2 
+– 
+Cavaleiro 
+3 
+– 
+Cavaleiro githyanki 
+8 
+gith 
+Chefe goblin 
+1 
+goblinoide 
+Comandante de guerra orc 
+4 
+orc 
+Cultista 
+1/8 
+– 
+Drow 
+1/4 
+elfo 
+Drow arcano 
+7 
+elfo 
+Drow guerreiro de elite 
+5 
+elfo 
+Drow sacerdotisa de Lolth 
+8 
+elfo 
+Druida 
+2 
+– 
+Duergar 
+1 
+anão 
+Espião 
+1 
+– 
+Fanático do culto 
+2 
+– 
+Furioso 
+2 
+– 
+Gladiador 
+5 
+– 
+Gnomo das profundezas 
+(svirfneblin) 
+1/2 
+gnomo 
+Gnoll 
+1/2 
+gnoll 
+Gnoll líder de matilha 
+2 
+gnoll 
+Goblin 
+1/4 
+goblinoide 
+Grimlock 
+1/4 
+grimlock 
+Guarda 
+1/8 
+– 
+Guerreiro githyanki  
+3 
+gith 
+Guerreiro tribal 
+1/8 
+– 
+Hobgoblin 
+1/2 
+goblinoide 
+Hobgoblin capitão 
+3 
+goblinoide 
+Hobgoblin senhor da guerra 
+6 
+goblinoide 
+Homem-chacal 
+1/2 
+metamorfo 
+Homem-javali 
+4 
+humano, metamorfo 
+Homem-rato 
+2 
+humano, metamorfo 
+Homem-tigre 
+4 
+humano, metamorfo 
+Homem-urso 
+5 
+humano, metamorfo 
+Kenku 
+1/4 
+kenku 
+Kobold 
+1/8 
+kobold 
+Kobold alado 
+1/4 
+kobold 
+Kuo-toa 
+1/4 
+kuo-toa 
+Kuo-toa monitor 
+3 
+kuo-toa 
+Lobisomem 
+3 
+humano, metamorfo 
+Meio-dragão vermelho veterano 
+5 
+humano 
+Monge githzerai  
+2 
+gith 
+Nobre 
+1/8 
+– 
+Orc 
+1/2 
+orc 
+Orc olho de Gruumsh 
+2 
+orc 
+Orog 
+2 
+orc 
+Plebeu 
+0 
+– 
+Povo do mar 
+1/8 
+povo do mar 
+Povo lagarto 
+1/2 
+povo lagarto 
+Quaggoth 
+2 
+quaggoth 
+Quaggoth thonot 
+3 
+quagooth 
+Rei/Rainha do povo lagarto 
+4 
+povo lagarto 
+Rufião 
+1/2 
+– 
+Sacerdote 
+2 
+– 
+Sacerdotisa sahuagin 
+2 
+sahuagin 
+Sahuagin 
+1/2 
+sahuagin 
+Thri-kreen 
+1 
+thri-kreen 
+Troglodita 
+1/4 
+troglodita 
+Veterano 
+3 
+– 
+Xamã do povo lagarto 
+2 
+povo lagarto 
+Yuan-ti puro-sangue 
+1 
+yuan-ti 
+Zerth githzerai 
+6 
+gith 
+ 
+
+314 
+ 
+LIMO 
+Monstro 
+ND 
+Descritor 
+Cubo gelatinoso 
+2 
+– 
+Gosma ogre 
+2 
+– 
+Limo cinzento 
+1/2 
+– 
+Pudim negro 
+4 
+– 
+ 
+MONSTRUOSIDADE 
+Monstro 
+ND 
+Descritor 
+Androesfinge 
+17 
+– 
+Ankheg 
+2 
+– 
+Aranha interplanar 
+3 
+– 
+Basilisco 
+3 
+– 
+Behir 
+11 
+– 
+Bulette 
+5 
+– 
+Cão da morte 
+1 
+– 
+Centauro 
+2 
+– 
+Cocatriz 
+1/2 
+– 
+Drider 
+6 
+– 
+Duplo 
+3 
+– 
+Estrangulador 
+5 
+– 
+Ettercap 
+2 
+– 
+Ginoesfinge 
+11 
+– 
+Gorgon 
+5 
+– 
+Grick 
+2 
+– 
+Grick alfa 
+7 
+– 
+Grifo 
+2 
+– 
+Harpia 
+1 
+– 
+Hidra 
+8 
+– 
+Hipogrifo 
+1 
+– 
+Horror de gancho 
+3 
+– 
+Kraken 
+23 
+titã 
+Lâmia 
+4 
+– 
+Manticora 
+3 
+– 
+Manto negro 
+1/2 
+– 
+Medusa 
+6 
+– 
+Mímico 
+2 
+metamorfo 
+Minotauro 
+3 
+– 
+Monstro da ferrugem 
+1/2 
+– 
+Naga espiritual 
+8 
+– 
+Naga guardiã 
+10 
+– 
+Lobo invernal 
+3 
+– 
+Pantera deslocadora 
+3 
+– 
+Perfurador 
+1/2 
+– 
+Peryton 
+2 
+– 
+Quimera 
+6 
+– 
+Remorhaz 
+11 
+– 
+Remorhaz jovem 
+5 
+– 
+Roca 
+11 
+– 
+Sirenídeo 
+2 
+– 
+Tarrasque 
+30 
+titã 
+Tríbulo brutal 
+5 
+– 
+Worg 
+1/2 
+– 
+Urso-coruja 
+3 
+– 
+Verme da carniça 
+2 
+– 
+Verme púrpura 
+15 
+– 
+Yeti 
+3 
+– 
+Yeti abominável 
+9 
+– 
+Yuan-ti abominação 
+7 
+metamorfo, yuan-ti 
+Yuan-ti mestiço 
+3 
+metamorfo, yuan-ti 
+ 
+ 
+ 
+ 
+MORTO-VIVO 
+Monstro 
+ND 
+Descritor 
+Aparição 
+5 
+– 
+Banshee 
+4 
+– 
+Carniçal 
+1 
+– 
+Cavaleiro da morte 
+17 
+– 
+Caveira flamejante 
+4 
+– 
+Cria vampírica 
+5 
+– 
+Demilich (no covil) 
+20 
+– 
+Demilich (fora do covil) 
+18 
+– 
+Dracolich azul adulto 
+17 
+– 
+Espectro 
+1 
+– 
+Esqueleto 
+1/4 
+– 
+Esqueleto de cavalo de guerra 
+1/2 
+– 
+Esqueleto de minotauro 
+2 
+– 
+Fantasma 
+4 
+– 
+Fogo-fátuo 
+2 
+– 
+Garra rastejante 
+0 
+– 
+Inumano 
+3 
+– 
+Lich (no covil) 
+22 
+– 
+Lich (fora do covil) 
+21 
+– 
+Lívido 
+2 
+– 
+Múmia 
+3 
+– 
+Naga dos ossos 
+4 
+– 
+Observador zumbi 
+5 
+– 
+Ogro zumbi 
+2 
+– 
+Poltergeist (espectro) 
+2 
+– 
+Ressurgido 
+5 
+– 
+Senhor das múmias (no covil) 
+16 
+– 
+Senhor das múmias (fora do covil) 
+15 
+– 
+Sombra 
+1/2 
+– 
+Tirano da morte (no covil) 
+15 
+– 
+Tirano da morte (fora do covil) 
+14 
+– 
+Vampiro 
+13 
+metamorfo 
+Vampiro (conjurador) 
+15 
+metamorfo 
+Vampiro (guerreiro) 
+15 
+metamorfo 
+Zumbi 
+1/4 
+– 
+ 
+PLANTA 
+Monstro 
+ND 
+Descritor 
+Arbusto desperto 
+0 
+– 
+Arbusto errante 
+5 
+– 
+Árvore desperta 
+2 
+– 
+Ente 
+9 
+– 
+Espeto infectado 
+1/4 
+– 
+Esporo de gás 
+1/2 
+– 
+Fungo violeta 
+1/4 
+– 
+Galho infectado 
+1/8 
+– 
+Guinchador 
+0 
+– 
+Miconide adulto 
+1/2 
+– 
+Miconide broto 
+0 
+– 
+Miconide soberano 
+2 
+– 
+Servo espero quaggoth 
+1 
+– 
+Vinha infectada 
+1/2 
+– 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+

@@ -1,0 +1,757 @@
+Title: Criando Novas Opções de Personagem....................
+Pages: 286-290
+
+286 
+ 
+cargas ao item é legal, especialmente se ele tiver diversas 
+habilidades diferentes, mas simplesmente decidir que um 
+item está sempre ativo ou pode ser usado um número fixo 
+de vezes por dia é mais fácil de gerenciar. 
+ 
+NÍVEL DE PODER 
+Se você fizer um item que permite que um personagem 
+mate o que quer que ele atinja com ele, esse item 
+provavelmente irá desequilibrar seu jogo. Por outro lado, 
+um item cujo benefício raramente acontece não é 
+suficiente para uma recompensa e provavelmente não 
+vale a pena ser dado como uma. 
+Use a tabela Poder de Item Mágico por Raridade como 
+guia para ajudar você a determinar quão poderoso um 
+item deveria ser, baseado em sua raridade. 
+ 
+PODER DE ITEM MÁGICO POR RARIDADE 
+Raridade 
+Nível Máximo de Magia 
+Bônus Máximo 
+Comum 
+1° 
+– 
+Incomum 
+3° 
++1 
+Raro 
+6° 
++2 
+Muito raro 
+8° 
++3 
+Lendário 
+9° 
++4 
+ 
+Nível Máximo de Magia. Essa coluna da tabela 
+indica o efeito de nível de magia mais elevado que o item 
+deveria fornecer, na forma de uma propriedade de um uso 
+diário ou similarmente limitada. Por exemplo, um item 
+comum poderia fornecer o benefício de uma magia de 1° 
+nível uma vez por dia (ou apenas uma vez, se for 
+consumível). Um item raro, muito raro ou lendário 
+poderia permitir que seu dono conjure uma magia de 
+nível baixo mais frequentemente. 
+Bônus Máximo. Se um item fornece um bônus 
+estático na CA, jogadas de ataque, testes de resistência ou 
+testes de habilidade, essa coluna sugere o bônus 
+apropriado baseado em sua raridade. 
+ 
+SINTONIZAÇÃO 
+Decida se o item precisará que um personagem se 
+sintonize com ele para usar suas propriedades. Use essas 
+regras gerais para ajudar você a decidir: 
+ Se ter todos os personagens de um grupo passando o 
+item de mão em mão para ganhar seus benefícios 
+duradouros seria perturbador, o item deveria requerer 
+sintonização. 
+ Se o item fornece um bônus que outros itens também 
+fornecem, é uma boa ideia requerer sintonização para 
+que os personagens não tentem colecionar muitos 
+desses itens. 
+ 
+CRIANDO NOVAS  
+OPÇÕES DE PERSONAGEM 
+Se as opções para os personagens de jogador do Livro do 
+Jogador não atenderem todas as necessidades da sua 
+campanha, consulte as seções a seguir para obter 
+conselhos sobre a criação de uma nova raça, classe e 
+opções de antecedente. 
+ 
+CRIANDO UMA RAÇA OU SUB-RAÇA 
+Essa seção ensina você como modificar raças existentes, 
+assim como a criar novas. O passo mais importante na 
+personalização ou criação de raças para sua campanha é 
+começar com a história por trás da raça ou sub-raça que 
+você deseja criar. Ter uma ideia concreta da história de 
+uma raça na sua campanha irá ajudar você a tomar 
+decisões durante o processo de criação. Faça a si mesmo 
+diversas perguntas: 
+ Por que minha campanha precisa dessa raça para ser 
+jogável? 
+ Como essa raça se parece? 
+ Como eu poderia descrever a cultura da raça? 
+ Onde os membros dessa raça vivem? 
+ Existem conflitos interessantes criados durante a 
+história e cultura da raça que fazem dela interessante 
+no ponto de vista narrativo? 
+ Como é o relacionamento da raça com as outras raças 
+jogáveis? 
+ Quais classes e antecedentes se encaixam bem para os 
+membros da raça? 
+ Quais são os traços mais marcantes da raça? 
+ No caso de uma nova sub-raça, o que a diferencia das 
+outras sub-raças da raça familiar? 
+Compare a raça que você tem em mente com outras 
+opções de raça disponíveis aos jogadores, para garantir 
+que a nova raça não se apague em comparação com as 
+opções existentes (o que poderia resultar na raça ser 
+impopular) ou as ofusque completamente (fazendo com 
+que os jogadores não sintam que as outras opções são 
+inferiores). 
+Quando a hora de criar os elementos de jogo da raça 
+chegar, tais como seus traços, dê uma olhada nas raças de 
+jogo existentes e deixe que elas inspirem você. 
+ 
+ALTERAÇÕES DE APARÊNCIA 
+Uma forma simples de modificar uma raça existente é 
+mudar sua aparência. Mudanças na aparência de uma 
+raça não precisam afetar os elementos do jogo. Por 
+exemplo, você poderia transformar os halflings em 
+camundongos antropomórficos sem alterar nenhum dos 
+seus traços raciais. 
+ 
+ALTERAÇÕES CULTURAIS 
+No seu mundo, elfos podem ser nômades do deserto ao 
+invés de habitantes de florestas, halflings poderiam viver 
+em cidades das nuvens e anões poderiam ser marinheiros 
+ao invés de mineiros. Quando você muda a cultura de 
+uma raça, você também pode fazer pequenas alterações 
+nas proficiências e traços da raça para refletir essa 
+cultura. 
+Por exemplo, imagine que os anões do seu mundo são 
+marinheiros e inventores da pólvora. Você poderia 
+adicionar a pistola e o mosquete à lista de armas com as 
+quais os anões são proficientes e dar proficiência em 
+veículos aquáticos para eles, ao invés de ferramentas de 
+artesão. Essas duas pequenas mudanças contam uma 
+história diferente das suposições padrão sobre os anões do 
+Livro do Jogador, sem mudar o nível de poder da raça. 
+ 
+CRIANDO UMA NOVA SUB-RAÇA 
+Criar uma nova sub-raça envolve mais que fazer algumas 
+pequenas substituições em características raciais 
+existentes, mas tem a vantagem de ampliar a diversidade 
+de opções para uma raça em particular, ao invés de 
+substituir algumas opções com outras. 
+O exemplo a seguir passeia pela criação de uma sub-
+raça de elfo: o eladrin. Essa sub-raça tem história no 
+multiverso de D&D, então você já tem algumas histórias 
+para recorrer quando estiver construindo seus traços. 
+ 
+
+287 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+EXEMPLO DE SUB-RAÇA: ELADRIN 
+Criaturas mágicas com uma forte ligação com a natureza, 
+os eladrin vivem no reino crepuscular de Faéria. Suas 
+cidades, às vezes, cruzam para o Plano Material, 
+aparecendo momentaneamente em vales montanhosos ou 
+clareiras floresta adentro antes de sumirem de volta para 
+Faéria. 
+As sub-raças de elfo do Livro do Jogador incluem um 
+aumento de valor de habilidade, uma característica de 
+treino com arma e dois ou três traços adicionais. Dada a 
+história dos eladrin e sua natureza mágica, um aumento 
+no valor de Inteligência de um personagem eladrin é 
+apropriado. Não existe necessidade para alterar o 
+treinamento de arma básico partilhado com os altos elfos 
+e elfos da floresta. 
+Uma habilidade que diferencia o eladrin dos outros 
+elfos é sua capacidade de atravessar a fronteira entre os 
+planos, desaparecendo por um momento antes de 
+reaparecer em outro lugar. No jogo, isso é refletido em um 
+uso limitado da magia passo nebuloso.  Já que passo 
+nebuloso é uma magia de 2° nível, essa habilidade é forte 
+o suficiente para que a sub-raça não precise de traços 
+adicionais. Isso nos deixa com as seguintes características 
+para a sub-raça eladrin: 
+Aumento no Valor de Habilidade. Seu valor de 
+Inteligência aumenta em 1. 
+Treinamento Élfico com Armas. Você tem 
+proficiência em arco curto, arco longo, espada curta e 
+espada longa. 
+Passo Feérico. Você pode conjurar a magia passo 
+nebuloso uma vez usando esse traço. Você recupera essa 
+habilidade quando terminar um descanso curto ou longo. 
+ 
+CRIANDO UMA RAÇA 
+Quando estiver criando uma raça do zero, comece com a 
+história e proceda daí. Compra sua criação com as outras 
+raças do seu mundo e copie os traços das outras raças 
+livremente. Como um exemplo, considere o aasimar, uma 
+raça similar ao tiefling, mas com um ancestral celestial. 
+ 
+EXEMPLO DE RAÇA: AASIMAR 
+Enquanto os tieflings tem sangue de corruptor em suas 
+veias, os aasimar são descendentes de seres celestiais. 
+Esse povo geralmente se parecem com humanos gloriosos 
+com cabelo sedoso, pele impecável e olhos penetrantes. Os 
+aasimar frequentemente tentam se passar por humanos a 
+fim de corrigir erros e defender a bondade no Plano 
+Material sem chamar a atenção para sua herança 
+celestial. Eles se esforçam para se encaixar na sociedade, 
+apesar de geralmente ascenderem ao topo, tornando-se 
+lideres venerados e heróis honrados. 
+Você pode decidir usar o aasimar como uma 
+contraparte da raça tiefling. As duas raças poderiam até 
+ter desavenças, refletindo um pouco do conflito maior 
+entre as forças do bem e do mal na sua campanha. 
+Aqui estão nossos objetivos básicos para o aasimar:  
+ Os aasimar deveriam ser clérigos e paladinos 
+eficientes. 
+ Os aasimar deveriam ser para os celestiais e humanos 
+o que os tieflings são para os corruptores e humanos. 
+ 
+Dado ao fato de os aasimar e os tieflins são dois lados 
+da mesma moeda, o tiefling torna-se um bom ponto de 
+partida para trazer os traços da nova raça. Já que 
+queremos que os aasimar sejam paladinos e clérigos 
+eficientes, faz sentido aumentar sua Sabedoria e Carisma, 
+ao invés de Inteligência e Carisma. 
+Como os tieflings, os aasimar tem visão no escuro. Ao 
+invés de resistência a dano de fogo, daremos resistência a 
+dano radiante para refletir sua natureza celestial. Porém, 
+dano radiante não é tão comum quanto dano de fogo, 
+então daremos resistência a dano necrótico também, 
+tornando-os bons contra mortos-vivos. 
+A traço Legado Infernal do tiefling é um bom modelo 
+para um traço que reflita uma herança celestial mágica, 
+substituindo as magias do tiefling com magias de níveis 
+similares que combinem mais com a ancestralidade 
+celestial do aasimar. Porém, a resistência expandida do 
+aasimar pode requerer a limitação desse traço a magias 
+de utilidade básica. 
+Preenchendo os detalhes restantes, nós terminamos 
+com os seguintes traços raciais para o aasimar: 
+Aumento no Valor de Habilidade. Seu valor de 
+Sabedoria aumenta em 1 e seu valor de Carisma aumenta 
+em 2. 
+Idade. Os aasimar amadurecem ao mesmo tempo que 
+os humanos, mas vivem alguns anos a mais. 
+
+288 
+ 
+Tendência. Devido a sua herança celestial, os 
+aasimar frequentemente são bons. Porém, alguns aasimar 
+sucumbem ao mal, rejeitando sua herança. 
+Tamanho.  Os aasimar possuem o mesmo tamanho e 
+compleição dos humanos. Seu tamanho é Médio. 
+Deslocamento. Seu deslocamento base de caminhada 
+é 9 metros. 
+Visão no Escuro. Graças a sua herança celestial, 
+você tem uma visão superior no escuro e na penumbra. 
+Você enxerga na penumbra a até 18 metros como se fosse 
+luz plena, e no escuro como se fosse na penumbra. Você 
+não pode discernir cores no escuro, apenas tons de cinza. 
+Resistência Celestial. Você possui resistência a dano 
+necrótico e a dano radiante. 
+ Legado Celestial. Você conhece o truque luz. 
+Quando você atingir o 3° nível, você poderá conjurar a 
+magia restauração menor uma vez com esse traço e 
+recupera essa habilidade ao terminar um descanso longo. 
+Quando você atingir o 5° nível, você poderá conjurar a 
+magia luz do dia uma vez por com esse traço, e recupera 
+essa habilidade quando terminar um descanso longo. Sua 
+habilidade de conjuração para essas magias é Carisma. 
+Idiomas. Você sabe falar, ler e escrever Comum e 
+Celestial. 
+ 
+MODIFICANDO UMA CLASSE 
+As classes do Livro do Jogador captam uma grande 
+variedade de arquétipos de personagem, mas seu mundo 
+de campanha pode precisar de algo mais. A seção a seguir 
+discute as formas de modificar classes existentes para 
+melhor atenderem as necessidades do seu jogo. 
+ 
+ALTERANDO PROFICIÊNCIAS 
+Mudar as proficiências de uma classe é uma forma segura 
+e simples de modificar uma classe para refletir melhor o 
+seu mundo. Trocar a proficiência em uma perícia ou 
+ferramenta por outra não torna um personagem mais 
+forte ou fraco, mas fazer isso pode mudar a essência de 
+uma classe de formas sutis. 
+Por exemplo, uma guilda proeminente de ladinos no 
+seu mundo poderia adorar uma divindade patrona, 
+realizando missões secretas em nome dessa divindade. 
+Para refletir esse detalhe cultural, você poderia adicionar 
+Religião à lista de perícias que um personagem ladino 
+pode escolher ter proficiência. Você poderia até mesmo 
+tornar essa perícia uma escolha obrigatória para os 
+ladinos que pertençam a essa guilda. 
+Você também pode mudar proficiências em armadura 
+e arma para refletir aspectos do seu mundo. Por exemplo, 
+você poderia decidir que os clérigos de uma divindade em 
+particular pertencem a uma ordem de proíbe o acumulo 
+de bens materiais, além de itens mágicos úteis em sua 
+missão divina. Tais clérigos carregam um cajado, mas 
+eles são proibidos de vestir armadura ou usar armas além 
+do cajado. Para refletir isso, você poderia remover as 
+proficiências com armadura e arma para os clérigos dessa 
+crença, tornando-os proficientes com um bordão e nada 
+mais. Você poderia dar a eles um benefício para 
+compensar as proficiências perdidas – algo como a 
+característica de classe do monge Defesa sem Armadura, 
+mas representada como uma bênção divina. 
+ 
+ALTERANDO LISTAS DE MAGIAS 
+Modificar a lista de magias de uma classe geralmente tem 
+pouco efeito no poder de um personagem, mas pode 
+mudar a essência de uma classe significativamente. Em 
+seu mundo, os paladinos poderiam não fazer seus 
+juramentos para ideias, mas, ao invés, jurar fidelidade a 
+feiticeiros poderosos. Para capturar esse conceito de 
+história, você poderia criar uma nova lista de magias de 
+paladino com magias feitas para proteger seus mestres, 
+selecionadas das listas de feiticeiro ou mago. De repente, 
+o paladino se parece com uma classe diferente. 
+Tome cuidado quando mudar a lista de magias do 
+bruxo. Já que os bruxos recuperam seus espaços de magia 
+após um descanso curto, eles tem potencial para usar 
+certas magias mais vezes por dia que outras classes. 
+ 
+RESTRINGINDO ACESSO A CLASSE 
+Sem alterar a forma como uma classe funciona, você pode 
+enraíza-la mais firmemente no mundo ao associar a 
+classe com uma raça ou cultura em particular. 
+Por exemplo, você poderia decidir que os bardos, 
+feiticeiros, bruxos e magos representam tradições mágicas 
+de quatro raças ou culturas diferentes. Os colégios de 
+bardo poderiam ser limitados a todos exceto elfos, os 
+draconatos poderiam ser as únicas criaturas capazes de 
+se tornarem feiticeiros e todos os bruxos do mundo seriam 
+humanos. Você poderia restringir isso ainda mais: bardos 
+do Colégio do Conhecimento seriam altos elfos e bardos do 
+Colégio da Bravura seriam elfos da floresta. Os gnomos 
+descobriram a escola de ilusão, então, todos os magos que 
+se especializarem nessa escola são gnomos. Culturas 
+humanas diferentes produzem bruxos com pactos 
+diferentes, e assim por diante. Similarmente, domínios de 
+clérigo diferentes podem refletir religiões completamente 
+separadas associadas a raças ou culturas distintas. 
+Você decide o quão flexível você quer ser ao permitir 
+que um personagem de jogador exceda essas restrições. 
+Um meio-elfo poderia viver entre os elfos e estudar suas 
+tradições de bardo? Um anão poderia cair em um pacto de 
+bruxo mesmo não tenho conexões com uma cultura que 
+normalmente produza bruxos? Como sempre, é melhor 
+dizer sim e usar os desejos do jogador como uma 
+oportunidade de desenvolver a história do personagem e a 
+do seu mundo, ao invés de ignorar as possibilidades. 
+ 
+SUBSTITUINDO CARACTERÍSTICAS DE CLASSE 
+Se uma ou mais características de uma determinada 
+classe não se encaixarem exatamente no tema ou tom da 
+sua campanha, você pode retira-las da classe e substitui-
+las por novas. Ao fazer isso, você deveria tentar garantir 
+que as novas opções sejam tão atraentes quanto as que 
+foram removidas, e que as características substitutas da 
+classe contribuam para a eficiência dela em interação 
+social, exploração ou combate assim como as que ela está 
+substituindo. 
+Por fim, uma classe existe para ajudar um jogador a 
+expressar um conceito de personagem em particular, e 
+qualquer característica de classe que você substitui 
+também remove um aspecto desse personagem. Substituir 
+uma característica de classe deveria ser feito apenas para 
+se ajustar a uma necessidade específica da sua 
+campanha, ou para atrair um jogador que esteja tentando 
+criar um tipo específico de personagem (talvez um 
+inspirado em um personagem de um romance, série de 
+TV, quadrinho ou filme). 
+O primeiro passo é resolver qual característica ou 
+grupo de características de classe que você irá substituir. 
+Depois, você precisa avaliar o que cada característica 
+oferece para a classe, assim a característica que você está 
+adicionando não tornará a classe muito ou pouco 
+poderosa. Faça a si mesmo as seguintes perguntas sobre 
+uma característica que você está substituindo: 
+ 
+
+289 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Qual impacto a substituição da característica traria 
+para a exploração, interação social e combate? 
+ Substituir a característica afeta a forma como o grupo 
+pode continuar se aventurando em um dia? 
+ A característica consome recursos fornecidos de 
+alguma outra forma pela classe? 
+ A característica funciona o tempo todo ou ela é 
+recuperada após um descanso curto, um descanso 
+longo ou algum outro período de tempo? 
+Armado com as respostas para essas perguntas, você 
+pode começar a projetar as novas características que 
+substituirão as que você removeu. Não tem problema se 
+as novas características de classe se aproximarem mais 
+de exploração, interação social ou combate que as que 
+foram substituídas, mas fique atendo para não ir muito 
+longe. Por exemplo, se você substituir uma característica 
+focada em exploração por algo totalmente focado em 
+combate, isso poderia ofuscar as outras classe de uma 
+forma que você não pretendia. 
+Não existe fórmula que possa dizer a você como criar 
+novas características de classe. O melhor lugar para 
+começar é observando as características de outras classes, 
+ou magias, talentos ou quaisquer outras regras para se 
+inspirar. Você provavelmente irá cometer alguns erros, 
+como características que aparentemente parecem boas, 
+mas que não funcionam bem em jogo. Está tudo bem. 
+Tudo que você criar irá precisar ser testado em jogo. 
+Quando introduzir novas características de classe, 
+garanta que os jogadores usando-as sintam-se 
+confortáveis com o fato de você precisar voltar e fazer 
+algumas mudanças antes de vê-las em jogo. 
+ 
+CRIANDO UMA NOVA OPÇÃO DE CLASSE 
+Cada classe tem, pelo menos, um ponto de escolha 
+primordial. Os clérigos escolhem um domínio divino, 
+guerreiros escolhem um arquétipo marcial, magos 
+escolher uma tradição arcana e assim por diante. Criar 
+uma nova opção não requer que você remova nada da 
+classe, mas qualquer nova opção que você adicionar 
+deveria ser comparada com as opções existentes para 
+garantir que elas não sejam nem mais nem menos 
+poderosas, mas ainda assim, distintas em essência. Como 
+tudo no projeto de uma classe, esteja preparado para 
+testar em jogo suas ideias e fazer mudanças se as coisas 
+não estiverem funcionando da forma que você esperava. 
+Quando você tiver o conceito para a opção de classe em 
+mente, é hora de planejar as especificações. Se você não 
+estiver certo de por onde começar, procure pelas opções 
+existentes e veja o que as características da classe 
+fornecem. É totalmente aceitável que duas opções de 
+classe tenham características similares, e também é legal 
+olhar para outras classes para exemplos de mecânicas as 
+quais você possa obter inspiração. Conforme você cria 
+cada característica de classe, faça as seguintes perguntas: 
+ Como a característica de classe reforça a história e 
+temática da opção de classe? 
+ Existe uma característica que pode ser usada como 
+modelo? 
+ Como a nova característica de classe se compara a 
+outras características de mesmo nível? 
+ 
+VARIAÇÃO: PONTOS DE MAGIA 
+Uma forma de modificar como uma classe se parece é 
+mudar como ela usa suas magias. Com essa variação de 
+sistema, um personagem que tenha a característica 
+Conjuração usa pontos de magia, ao invés de espaços de 
+magia, para abastecer suas magias. Pontos de magia dão 
+a um conjurador mais flexibilidade, ao custo de uma 
+maior complexidade. 
+Nessa variação, cada magia tem um custo de pontos 
+baseado no seu nível. A tabela Custo de Pontos de Magia 
+resume os custos de pontos de magia de 1° a 9° nível. 
+Truques não precisam de espaços e, portanto, não 
+precisam de pontos de magia. 
+Ao invés de ganhar um número de espaços de magia 
+para conjurar suas magias da sua característica de 
+Conjuração, você ganha uma fonte de pontos de magia. 
+Você gasta uma quantidade de pontos de magia para criar 
+um espaço de magia de um dado nível e então usa o 
+espaço para conjurar uma magia. Você não pode reduzir 
+seu total de pontos de magia para menos de 0, e você 
+recupera todos os pontos de magia gastos quando termina 
+um descanso longo. 
+Magias de 6° nível e superior são particularmente 
+dispendiosas para se conjurar. Você pode usar pontos de 
+magia para criar um espaço de cada nível de 6° ou 
+superior. Você não pode criar outro espaço de mesmo 
+nível até terminar um descanso longo. 
+A quantidade de pontos de magia que você tem para 
+gastar é baseada no seu nível de conjurador, como 
+mostrado na tabela Pontos de Magia por Nível. Seu nível 
+também determina o nível máximo do espaço de magia 
+que você pode criar. Mesmo que você tenha pontos de 
+magia suficientes para criar um espaço acima desse 
+máximo, você não pode fazê-lo. 
+A tabela Pontos de Magia por Nível se aplica a bardos, 
+clérigos, druida, feiticeiros e magos. Para um paladino ou 
+patrulheiro, reduza à metade o nível de personagem 
+nessa classe e então consulte a tabela. Para um guerreiro 
+(Cavaleiro Arcano) ou ladino (Trapaceiro Arcano), divida 
+o nível do personagem nessa classe por três.  
+Esse sistema pode se aplicar a monstros que conjuram 
+magias usando espaços de magia, mas não é recomendado 
+fazê-lo. Monitorar os pontos de magia gastos por um 
+monstro pode ser incômodo. 
+ 
+CUSTO DE PONTOS DE MAGIA  
+Nível de 
+Magia 
+Custo de 
+Pontos 
+ 
+Nível de 
+Magia 
+Custo de 
+Pontos 
+1° 
+2 
+ 
+5° 
+7 
+2 
+3 
+ 
+6° 
+9 
+3° 
+5 
+ 
+7° 
+10 
+4° 
+6 
+ 
+8° 
+11 
+ 
+9° 
+13 
+ 
+ 
+ 
+
+290 
+ 
+PONTOS DE MAGIA POR NÍVEL 
+Nível de Classe 
+Pontos de Magia 
+Nível Máximo 
+de Magia 
+1° 
+4 
+1° 
+2° 
+6 
+1° 
+3° 
+14 
+2° 
+4° 
+17 
+2° 
+5° 
+27 
+3° 
+6° 
+32 
+3° 
+7° 
+38 
+4° 
+8° 
+44 
+4° 
+9° 
+57 
+5° 
+10° 
+64 
+5° 
+11° 
+73 
+6° 
+12° 
+73 
+6° 
+13° 
+83 
+7° 
+14° 
+83 
+7° 
+15° 
+94 
+8° 
+16° 
+94 
+8° 
+17° 
+107 
+9° 
+18° 
+114 
+9° 
+19° 
+123 
+9° 
+20° 
+133 
+9° 
+ 
+ 
+CRIANDO UM ANTECEDENTE 
+Um antecedente bem construído pode ajudar um jogador 
+a criar um personagem que pareça ser uma adição 
+excitante para sua campanha. Ele ajuda a definir o lugar 
+do personagem no mundo, ao invés de o que o personagem 
+é em termos de mecânicas de jogo. 
+Ao invés de se focar num antecedente genérico de 
+personagem, como comerciando ou andarilho, pense sobre 
+as facções, organizações e culturas da sua campanha e 
+como elas podem alavancar a criação de antecedentes 
+interessantes para os personagens de jogador. Por 
+exemplo, você poderia criar o antecedente acólito do Forte 
+da Vela que funciona de forma similar ao antecedente 
+sábio, mas que liga o personagem mais firmemente a um 
+local e organização no seu mundo. 
+Um personagem com o antecedente acólito do Forte da 
+Vela provavelmente terá amigos entre os Confessos – 
+monges que mantem a grande biblioteca do Forte da Vela. 
+O personagem pode entrar na biblioteca e consultar seu 
+conhecimento livremente, enquanto outros devem doar 
+um tomo de conhecimento raro ou valioso antes de terem 
+permissão para entrar. Os inimigos do Forte da Vela são 
+os inimigos do personagem, e seus aliados, são amigos do 
+personagem. Os acólitos do Forte da Vela geralmente são 
+reconhecidos como sábios estudados e protetores do 
+conhecimento. É possível visionar diversas interações 
+interessantes quando os PdMs descobrem o antecedente 
+do personagem e buscam o personagem procurando por 
+ajuda. 
+Para criar seu próprio antecedente, siga os passos a 
+seguir. 
+ 
+PASSO 1. ENCAIXANDO-O NO SEU MUNDO 
+Para consolidar um novo antecedente ao seu cenário de 
+campanha, determina a qual elemento da sua campanha 
+o antecedente está ligado: uma facção, organização, 
+comércio, pessoa, evento ou local. 
+ 
+PASSO 2. SUGERINDO CARACTERÍSTICAS PESSOAIS 
+Crie tabelas de características sugeridas – traços de 
+personalidade, ideais, vínculos e defeitos – que se 
+encaixem no antecedente ou escolha descrições das 
+ 
+ 
+tabelas apresentadas no Livro do Jogador. Mesmo que 
+seus jogadores não utilizem as tabelas, esse passo ajuda 
+você a fazer um retrato do lugar do antecedente no seu 
+mundo. As tabelas não precisam ser extensas; duas ou 
+três descrições por tabela são suficientes. 
+ 
+PASSO 3. ATRIBUINDO PROFICIÊNCIAS OU IDIOMAS 
+Escolha duas proficiências em perícia e duas proficiências 
+em ferramentas para o antecedente. Você pode substituir 
+proficiências em ferramentas por idiomas na base de um 
+pra um. 
+ 
+PASSO 4. INCLUINDO EQUIPAMENTO INICIAL 
+Garanta que o seu antecedente ofereça um pacote de 
+equipamento inicial. Além de uma pequena quantidade 
+de dinheiro que um personagem pode usar para comprar 
+equipamentos de aventura, o equipamento inicial deveria 
+incluir itens que um personagem teria adquirido antes de 
+se tornar um aventureiro, assim como um ou dois itens 
+únicos do antecedente. 
+Por exemplo, o equipamento inicial para um 
+personagem com o antecedente acólito do Forte da Vela 
+poderia incluir um conjunto de roupas de viajante, um 
+robes de estudioso, cinco velas, uma caixa de fogo, um 
+porta pergaminhos e uma algibeira contendo 10 po. O 
+porta pergaminho poderia ser um presente dado por um 
+acólito do Forte da Vela que embarcou na vida de 
+aventura. Ao seu critério, ele também poderia conter um 
+mapa útil. 
+ 
+PASSO 5. DECIDINDO AS CARACTERÍSTICAS DO 
+ANTECEDENTE 
+Escolha uma característica de antecedente ou crie uma 
+nova, como preferir. Se você escolher uma característica 
+existente, adicione ou copie alguns detalhes para torna-la 
+única. 
+Por exemplo, o antecedente acólito do Forte da Vela 
+poderia ter a característica Pesquisador do sábio (como 
+apresentado no Livro do Jogador), com o benefício 
+adicional do personagem ter permissão para entrar no 
+Forte da Vela sem pagar o custo normal. 
+Uma característica de antecedente deveria evitar 
+benefícios estritos de jogo, como um bônus em um teste de 
+habilidade ou jogada de ataque. Ao invés, a característica 
+deveria abrir novas opções de interpretação, exploração e, 
+no mais, interação com o mundo. 
+Por exemplo, a característica Pesquisador do sábio é 
+projetada para enviar o personagem para aventuras. Ela 
+não fornece informação ou um sucesso automático em um 
+teste. Ao invés, se o personagem com o antecedente sábio 
+falhar em se lembrar de uma informação, ele saberá onde 
+pode aprender isso. Isso pode apontar para outro sábio ou 
+biblioteca há muito perdida dentro de uma tumba antiga. 
+As melhores características de antecedente dão aos 
+personagens um motivo para se empenhar em missões, 
+para fazer contato com PdMs e para desenvolver vínculos 
+com o cenário que você idealizou. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+

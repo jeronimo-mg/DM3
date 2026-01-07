@@ -1,0 +1,201 @@
+Title: Mapeando um Assentamento...................................
+Pages: 114-114
+
+114 
+ 
+LOJA 
+d20 Tipo 
+ 
+d20 Tipo 
+1 
+Loja de penhores 
+ 
+11 
+Ferreiro  
+2 
+Ervas/incensos 
+ 
+12 
+Carpinteiro 
+3 
+Frutas/vegetais 
+ 
+13 
+Tecelão 
+4 
+Carnes secas 
+ 
+14 
+Joalheiro 
+5 
+Cerâmica 
+ 
+15 
+Padeiro 
+6 
+Funerária 
+ 
+16 
+Cartógrafo 
+7 
+Livros 
+ 
+17 
+Alfaiate 
+8 
+Agiota 
+ 
+18 
+Cordoeiro 
+9 
+Armas/armaduras 
+ 
+19 
+Pedreiro 
+10 
+Mercearia 
+ 
+20 
+Escriba 
+ 
+MAPEANDO UM ASSENTAMENTO 
+Quando você desenha um mapa para um assentamento 
+no seu jogo, não se preocupe com a localização de cada 
+construção e se concentre, ao invés, nas características 
+mais importantes. 
+Para uma vila, rascunhe as estradas, incluindo rotas 
+comerciais que levem além da vila e estradas que 
+conectem fazendas afastadas ao centro da vila. Anote o 
+local do centro da vila. Se os aventureiros visitarem locais 
+específicos na vila, marque esses locais no seu mapa. 
+Para cidades e metrópoles, anote estradas principais e 
+canais, assim como terrenos nas redondezas. Delineie os 
+muros e marque os locais de características que você sabe 
+que serão importantes: o forte do lorde, templos 
+significantes e assim por diante. Para metrópoles, 
+adicione muralhas internas e pense na personalidade de 
+cada guarda. Batize as guardas com nomes que reflitam 
+suas personalidades, também identifique os tipos de 
+comércios predominantes nas vizinhanças (Praça de 
+Curtume, Ala dos Templos), uma característica geográfica 
+(Topo da Colina, Margem do Rio) ou local dominante (O 
+Quarteirão do Lorde). 
+ 
+ENCONTROS URBANOS 
+Apesar de ostentarem a promessa de segurança, cidades e 
+metrópoles podem ser tão perigosas quanto masmorras 
+sombrias. O mal se esconde a olhos vistos ou em cantos 
+escuros. Esgotos, becos sombrios, pardieiros, tavernas 
+cheias de fumaça, cortiços dilapidados e mercados 
+tumultuados podem rapidamente se tornar campos de 
+batalha. Ainda por cima, os aventureiros devem aprender 
+a se comportar, para que não atraiam atenção indesejada 
+das autoridades locais. 
+Dito isso, os personagens que não forem atrás de 
+confusão podem ter vantagem de todos os benefícios que 
+um assentamento tem a oferecer. 
+ 
+LEI E ORDEM 
+Se um assentamento tiver uma força policial, depende do 
+seu tamanho e natureza. Uma cidade leal e ordeira 
+poderia ter uma vigília da cidade para manter a ordem e 
+uma milícia treinada para defender os muros, e uma 
+cidade fronteiriça poderia contar com aventureiros ou 
+seus cidadãos para apreender criminosos e afastar 
+atacantes. 
+ 
+JULGAMENTOS 
+Na maioria dos assentamento, julgamentos são 
+supervisionados por magistrados ou lordes locais. Alguns 
+julgamentos são argumentados, com as partes 
+conflitantes ou seus advogados apresentando precedentes 
+e evidências até que o juiz tome sua decisão, com ou sem 
+auxílio de magias ou interrogatório. Outros são decididos 
+com um julgamento de calvário ou julgamento por 
+combate. Se as evidência contra o acusado forem 
+avassaladoras, um magistrado ou lorde local pode abrir 
+mão de um julgamento e ir direto para a sentença. 
+ 
+PENAS 
+Um assentamento pode ter uma cadeia para manter 
+criminosos acusados aguardando julgamento, mas poucos 
+assentamentos terão prisões para encarcerar criminosos 
+convictos. Uma pessoa condenada por um crime 
+geralmente é multada, condenada a trabalhos forçados 
+por um período de diversos meses ou anos, exilado ou 
+executado, a depender da magnitude do crime. 
+ 
+ENCONTROS ALEATÓRIOS URBANOS 
+A tabela Encontros Aleatórios Urbanos é útil para 
+aventuras baseadas em cidades e metrópoles. Verifique 
+para um encontro aleatório pelo menos uma vez por dia e 
+uma vez por noite, caso os personagens estejam fora. Role 
+novamente se o resultado não fizer sentido devido à hora 
+do dia. 
+ 
+ENCONTROS ALEATÓRIOS URBANOS 
+d12 + d8 Encontro 
+2 
+Animais à solta 
+3 
+Anúncio 
+4 
+Briga 
+5 
+Valentões 
+6 
+Acompanhante 
+7 
+Disputa 
+8 
+Cadáver 
+9 
+Convocados 
+10 
+Bêbado 
+11 
+Incêndio 
+12 
+Encontra uma bugiganga 
+13 
+Assédio da guarda 
+14 
+Batedor de carteira 
+15 
+Procissão 
+16 
+Protesto 
+17 
+Carroça em fuga 
+18 
+Transação suspeita 
+19 
+Espetáculo 
+20 
+Garoto de rua 
+ 
+Acompanhante. Um ou mais personagens são 
+abordados por uma pessoa do lugar que tem um interesse 
+amigável nas atividades do grupo. Como uma reviravolta, 
+o suposto companheiro poderia ser um espião enviado 
+para coletar informações sobre os aventureiros. 
+Assédio da Guarda. Os aventureiros são 
+encurralados por 1d4 + 1 guardas ansiosos para 
+confronta-los. Se forem ameaçados, os guardas chamarão 
+ajuda e podem atrair a atenção de outros guardas ou 
+cidadãos próximos. 
+Animais à Solta. Os personagens avistam um ou 
+mais animais inesperados à solta na rua. Esse desafio 
+pode ser qualquer coisa, desde um bando de babuínos até 
+um urso, tigre ou elefante que escapou do circo. 
+Anúncio. Um arauto, pregador da cidade, pessoa 
+louca ou outro indivíduo faz um anúncio em um canto da 
+rua para todos ouvirem. O anúncio pode pressagiar algum 
+evento vindouro (como uma execução pública), comunicar 
+uma informação importante para as massas em geral 
+(como um novo decreto real) ou transmitir um augúrio ou 
+aviso terrível.  
+Batedor de Carteira. Um ladrão (use as 
+características do espião no Manual dos Monstros) tenta 
+roubar de um personagem aleatório. Os personagens 
+

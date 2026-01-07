@@ -1,0 +1,700 @@
+Title: Itens Mágicos Inteligentes
+Pages: 215-219
+
+215 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ITENS MÁGICOS INTELIGENTES 
+Alguns itens mágicos possuem inteligência e 
+personalidade. Tal item pode estar possuído, assombrado 
+pelo espírito do dono anterior, ou autoconsciente graças a 
+mágica usada para cria-lo. De qualquer forma, o item age 
+como um personagem, possuindo sofismas de 
+personalidade, ideias, vínculos e alguns defeitos. Um item 
+inteligente pode ser um aliado caridoso com seu portador 
+ou um estorvo constante ao seu lado. 
+A maioria dos itens inteligentes são armas. Outros 
+tipos de itens podem manifestar inteligência, mas itens 
+consumíveis, como poções e pergaminhos nunca serão 
+inteligentes. 
+Itens mágicos inteligentes funcionam como PdMs sob 
+controle do Mestre. Qualquer propriedade ativável do 
+item está sob controle do item, não do usuário. Enquanto 
+o usuário mantiver um bom relacionamento com o item, 
+ele poderá acessar estas propriedades normalmente. Caso 
+o relacionamento fique tenso, o item pode suprimir suas 
+propriedades ativáveis ou mesmo usa-las contra seu 
+portador. 
+ 
+CRIANDO ITENS MÁGICOS INTELIGENTES 
+Quando você decidir dar inteligência a um item mágico, 
+você cria a persona do item da mesma forma que criaria 
+um PdM, com algumas exceções descritas aqui. 
+ 
+HABILIDADES 
+Um item mágico inteligente tem valores de Inteligência, 
+Sabedoria e Carisma. Você pode escolher as habilidades 
+do item ou determina-las aleatoriamente. Para 
+determina-las aleatoriamente, role 4d6 para cada uma, 
+ignorando a pior rolagem e somando o resto. 
+ 
+COMUNICAÇÃO 
+Um item inteligente tem algumas habilidades para se 
+comunicar, tanto ao partilhar suas emoções, transmitir 
+seus pensamentos telepaticamente ou falar em voz alta. 
+Você pode escolher como ele se comunica ou rolar na 
+tabela a seguir. 
+ 
+d100 
+Comunicação 
+01–60 
+O item se comunica ao transmitir emoções à criatura 
+que está carregando ou empunhando-o. 
+61–90 
+O item pode falar, ler e compreender um ou mais 
+idiomas. 
+91–00 
+O item pode falar, ler e compreender um ou mais 
+idiomas. Além disso, ele pode se comunicar 
+telepaticamente com qualquer personagem que esteja 
+carregando ou empunhando-o. 
+ 
+SENTIDOS 
+Com inteligência vem consciência. Um item inteligente 
+pode perceber o que está a sua volta a um alcance 
+limitado. Você pode escolher os sentidos ou rolar na 
+tabela a seguir. 
+ 
+d4 
+Sentidos 
+1 
+Audição e visão normal com alcance de 9 metros. 
+2 
+Audição e visão normal com alcance de 18 metros. 
+3 
+Audição e visão normal com alcance de 36 metros. 
+4 
+Audição e visão no escuro com alcance de 36 metros. 
+ 
+ 
+ 
+
+216 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+217 
+ 
+TENDÊNCIA 
+Um item mágico inteligente possui uma tendência. Seu 
+criador ou natureza pode sugerir uma tendência. Caso 
+contrário, você pode escolher uma tendência ou rolar na 
+tabela a seguir. 
+ 
+d100 
+Tendência 
+ 
+d100 
+Tendência 
+01–15 
+Leal e bom 
+ 
+74–85 
+Caótico e neutro 
+16–35 
+Neutro e bom 
+ 
+86–89 
+Leal e mau 
+36–50 
+Caótico e bom 
+ 
+90–96 
+Neutro e mau 
+51–63 
+Leal e neutro 
+ 
+97–00 
+Caótico e mau 
+64–73 
+Neutro 
+ 
+ 
+ 
+ 
+CARACTERÍSTICAS 
+Use as informações de criação de PdMs no capítulo 4 para 
+desenvolver os maneirismos, traços de personalidade, 
+ideias, vínculos e defeitos de um item inteligente. Você 
+também pode se basear na seção “Características 
+Especiais” mostrada anteriormente neste capítulo. 
+Se você determinar essas características 
+aleatoriamente, ignore ou adapte qualquer resultado que 
+não faça sentido para um objeto inanimado. Você pode 
+rolar novamente até ter um resultado satisfatório. 
+ 
+PROPÓSITO ESPECIAL 
+Você pode dar a um item inteligente um objetivo que ele 
+persegue, talvez em detrimento de todos os outros. 
+Contanto que o uso do item pelo portador esteja de acordo 
+com o propósito especial do item, o item continuará a 
+cooperar. Desviar do curso dele pode causar um conflito 
+entre o portador e o item e pode, até mesmo, fazer com 
+que o item impeça o uso de suas propriedades ativáveis. 
+Você pode escolher um propósito ou rolar na tabela a 
+seguir. 
+ 
+d10 
+Propósito 
+1 
+Tendencioso. O item busca derrotar ou destruir aqueles 
+de uma tendência diametralmente oposta. (Tal item 
+nunca será neutro.) 
+2 
+Caçador. O item busca derrotar ou destruir criaturas de 
+um tipo em particular, como corruptores, 
+metamorfose, trolls ou magos. 
+3 
+Protetor. O item busca defender uma raça ou espécie 
+de criatura em particular, como elfos ou druidas. 
+4 
+Cruzado. O item busca derrotar, enfraquecer ou 
+destruir os servos de uma divindade em particular. 
+5 
+Templário. O item busca defender os servos e 
+interesses de uma divindade em particular. 
+6 
+Destruidor. O item almeja destruição e usa seu portador 
+para lutar arbitrariamente. 
+7 
+Busca de Glória. O item busca renome como o maior 
+item mágico do mundo, estabelecendo seu usuário 
+como uma figura famosa ou notória. 
+8 
+Busca de Conhecimento. O item almeja conhecimento 
+ou está determinado a resolver um mistério, aprender 
+um segredo ou desvendar uma profecia oculta. 
+9 
+Busca do Destino. O item está convencido que ele e seu 
+portador têm papeis importantes em eventos futuros. 
+10 
+Busca do Criador. O item busca seu criador e deseja 
+compreender porque foi criado. 
+ 
+ 
+ 
+ 
+ 
+CONFLITO 
+Um item inteligente possui vontade própria, moldada por 
+sua personalidade e tendência. Caso seu portador aja de 
+uma maneira oposta a tendência ou propósito do item, um 
+conflito pode surgir. Quando tal conflito ocorrer, o item 
+realiza um teste de Carisma resistido por um teste de 
+Carisma do portador. Se o item vender a disputa, ele fará 
+uma ou mais das exigências seguintes: 
+ O item insiste em ser carregado ou vestido o tempo 
+todo. 
+ O item exige que seu portador se desfaça de algo que o 
+item considere repugnante. 
+ O item exige que seu portador persiga os objetivos do 
+item em detrimento de todos os outros objetivos. 
+ O item exige que seja dado para outra pessoa. 
+Se o portador se recusar a obedecer os desejos do item, ele 
+pode fazer algo ou tudo a seguir: 
+ Tornar impossível para seu portador se sintonizar a 
+ele. 
+ Suprimir uma ou mais de suas propriedades ativáveis. 
+ Tentar tomar controle do seu portador. 
+Se um item inteligente tentar tomar controle de seu 
+portador, o portador deve realizar um teste de resistência 
+de Carisma, com CD igual a 12 + o modificador de 
+Carisma do item. Se falhar na resistência, o portador fica 
+enfeitiçado pelo item por 1d12 horas. Enquanto estiver 
+enfeitiçado, o portador deve tentar seguir os comandos do 
+item. Se o portador sofrer dano, ele pode repetir o teste de 
+resistência, terminado o efeito se obtiver sucesso. 
+Independentemente da tentativa de controlar seu usuário 
+ser bem ou mal sucedida, o item não pode usar este poder 
+novamente até o próximo amanhecer. 
+ 
+EXEMPLOS DE ITENS INTELIGENTES 
+As armas inteligentes descritas aqui possuem histórias 
+lendárias. 
+ 
+ESMAGADOR 
+Arma (martelo de guerra), lendário (requer sintonização 
+com um anão) 
+Esmagador é um poderoso martelo de guerra forjado 
+pelos anões e perdido na masmorra da Montanha da 
+Pluma Branca. 
+Você recebe +3 de bônus nas jogadas de ataque e dano 
+feitas com esta arma mágica. No raiar do dia, após você 
+realizar sua primeira jogada de ataque com Esmagador, 
+você desenvolve um medo de sair ao ar livre que persiste 
+enquanto você permanecer sintonizado com a arma. Isso 
+faz você ter desvantagem nas jogadas de ataque, testes de 
+resistência e testes de habilidade enquanto você puder 
+ver o céu durante o dia. 
+Arma de Arremesso. Esmagador possui a 
+propriedade arremesso com uma distância normal de 6 
+metros e distância longa de 18 metros. Quando você 
+atinge com um ataque à distância com aram usando-o, o 
+alvo sofre 1d8 de dano de concussão extra, ou 2d8 de dano 
+de concussão extra se o alvo for um gigante. Cada vez que 
+você arremessa a arma, ela volta para a sua mão após o 
+ataque. Se você não tiver uma mão livre, a arma aterrissa 
+aos seus pés. 
+
+218 
+ 
+Onda de Choque. Você pode usar uma ação para 
+golpear o solo com Esmagador e enviar uma onda de 
+choque a partir do ponto de impacto. Cada criatura, à sua 
+escolha, no solo a até 18 metros desse ponto, deve ser bem 
+sucedida num teste de resistência de Constituição CD 15 
+ou ficará atordoada por 1 minuto. Uma criatura pode 
+repetir o teste de resistência no final de cada um dos 
+turnos dela, terminado o efeito sobre si caso obtenha 
+sucesso. Uma vez usada, esta propriedade não poderá ser 
+usada novamente até o próximo amanhecer. 
+Percepção Sobrenatural. Enquanto estiver 
+empunhando a arma, ela aleta você da localização de 
+qualquer porta secreta ou escondida a até 9 metros de 
+você. Além disso, você pode usar uma ação para conjurar 
+detectar o mal e bem ou localizar objeto através da arma. 
+Uma vez que tenha conjurado qualquer das magias, você 
+não poderá conjura-las através da arma novamente até o 
+próximo amanhecer.  
+Consciência. Esmagador é uma arma consciente leal 
+e neutra com Inteligência 15, Sabedoria 12 e Carisma 15. 
+Ela tem audição e visão no escuro com alcance de 36 
+metros. 
+A arma se comunica telepaticamente com seu portador 
+e pode falar, ler e compreender Anão, Gigante e Goblin. 
+Ela berra gritos de guerra em Anão quando usada em 
+combate. 
+Personalidade. O propósito de Esmagador é dizimar 
+gigantes e goblins. Ele também busca proteger os anões 
+contra todos os seus inimigos. Um conflito surge se seu 
+portador fracassar em destruir goblins e gigantes ou em 
+proteger anões. 
+Esmagador tem laços com o clã anão que o criou, 
+chamado diversamente de Dankil ou clã do Martelo 
+Poderoso, ele deseja ser devolvido ao clã. Ele varia 
+qualquer coisa para proteges esses anos das mazelas. 
+O martelo também carrega uma vergonha secreta. 
+Séculos atrás, um anão chamado Ctenmiir empunhou ele 
+valentemente por um tempo. Porem, Ctenmiir foi 
+transformado em um vampiro. Sua vontade era forte o 
+suficiente para curvar Esmagador em seus propósitos 
+malignos, chegando até a matar membros do seu próprio 
+clã. 
+ 
+LÂMINA DA LUA 
+Arma (espada longa), lendária (requer sintonização com 
+um elfo ou meio-elfo de tendência neutra e boa) 
+De todos os itens mágicos criados pelos elfos, um dos mais 
+desejados e zelosamente guardados é a lâmina da lua. 
+Em tempos antigos, praticamente todas as casas nobres 
+élficas reivindicavam tal lâmina. Com o passar dos 
+séculos, algumas lâminas desapareceram do mundo, sua 
+mágica se perdeu quando linhagens familiares se 
+extinguiram. Outras lâminas sumiram com seus 
+portadores durante grandes missões. Então, apenas 
+algumas dessas armas restaram. 
+Uma lâmina da lua passa de pai para filho. A espada 
+escolhe seu portador e permanece vinculada a essa pessoa 
+pelo resto da vida. Se o portador morrer, outro herdeiro 
+pode reivindicar a lâmina. Se nenhum herdeiro digno 
+existir, a espada permanecerá dormente. Ela funciona 
+como uma espada longa normal até uma alma digna 
+encontra-la e reivindicar seu poder. 
+ 
+Uma lâmina da lua serve apenas um mestre por vez. 
+O processo de sintonização requer um ritual especial na 
+sala do trono de um regente élfico ou em um templo 
+dedicado aos deuses élficos. 
+Uma lâmina da lua não servirá a ninguém que ela 
+considere covarde, errático, corrupto ou que não concorde 
+em preservar e proteger os elfos. Se a lâmina rejeitar 
+você, você realiza testes de habilidade, jogadas de ataque 
+e testes de resistência com desvantagem por 24 horas. Se 
+a lâmina te aceitar, você se sintoniza com ela e uma nova 
+runa aparece na lâmina. Você permanece sintonizado com 
+a arma até morrer ou a arma ser destruída. 
+Uma lâmina da lua tem uma runa em sua lâmina 
+para cada mestre que ela serviu (geralmente 1d6 + 1). A 
+primeira runa sempre concede +1 de bônus nas jogadas 
+de ataque e dano feitas com esta arma mágica. Cada runa 
+além da primeira concede à lâmina da lua uma 
+propriedade adicional. O Mestre escolhe cada propriedade 
+ou as determina aleatoriamente na tabela Propriedades 
+da Lâmina da Lua. 
+ 
+PROPRIEDADES DA LÂMINA DA LUA 
+d100 
+Propriedade 
+01–40 
+Aumenta o bônus nas jogadas de ataque e dano em 
+1, até o máximo de +3. Role novamente se a lâmina 
+da lua já tiver +3 de bônus. 
+41–80 
+A lâmina da lua ganha uma propriedade menor 
+determinada aleatoriamente (veja “Características 
+Especiais” previamente neste capítulo). 
+81–82 
+A lâmina da lua ganha a propriedade acuidade. 
+83–84 
+A lâmina da lua ganha a propriedade arremesso 
+(distância 6/18 metros). 
+85–86 
+A lâmina da lua funciona como uma defensora. 
+87–90 
+A lâmina da lua atinge um acerto crítico numa 
+rolagem 19 ou 20. 
+91–92 
+Quando você atingir um ataque usando a lâmina da 
+lua, o ataque causa 1d6 de dano cortante extra. 
+93–94 
+Quando você atingir uma criatura de um tipo 
+específico (como dragão, corruptor ou morto-vivo) 
+com a lâmina da lua, o alvo sofre 1d6 de dano extra 
+de um dos seguintes tipos: ácido, frio, fogo, elétrico 
+ou trovejante. 
+95–96 
+Você pode usar uma ação bônus para fazer a lâmina 
+da lua liberar um clarão luminoso. Cada criatura que 
+puder ver você e estiver a até 9 metros de você deve 
+ser bem sucedida num teste de resistência de 
+Constituição CD 15 ou ficará cega por 1 minuto. Uma 
+criatura pode repetir o teste de resistência em cada 
+um dos turnos dela, terminando o efeito sobre si, 
+caso obtenha sucesso. Esta propriedade não pode ser 
+usada novamente até você terminar um descanso 
+curto enquanto está sintonizado com esta arma. 
+97–98 
+A lâmina da lua funciona como um anel de 
+armazenar magia. 
+99 
+Você pode usar uma ação para convocar uma sombra 
+élfica, considerando que você já não tenha uma 
+servindo você. A sombra élfica aparece num espaço 
+desocupado a até 36 metros de você. Ela usa as 
+estatísticas de uma sombra do Manual dos Monstros, 
+exceto por ser neutra, imune a efeitos de expulsar 
+mortos-vivos e não criar novas sombras. Você 
+controla esta criatura, decidindo como ela age e se 
+move. Ela permanece até cair a 0 pontos de vida ou 
+você dispensa-la com uma ação. 
+00 
+A lâmina da lua funciona como uma espada vorpal. 
+
+219 
+ 
+Consciência. Uma lâmina da lua é uma arma 
+consciente neutra e boa com Inteligência 12, Sabedoria 10 
+e Carisma 12. Ela tem audição e visão no escuro com 
+alcance de 36 metros. 
+A arma se comunica ao transmitir suas emoções, 
+enviando uma sensação de formigamento pela mão do 
+portador quando deseja comunicar algo que ela sentiu. 
+Ela pode se comunicar mais explicitamente através de 
+visões e sonhos, quando o portador está ou em transe ou 
+dormindo. 
+Personalidade. Cada lâmina da lua busca o avanço 
+da raça élfica e dos ideias élficos. Coragem, lealdade, 
+beleza, música e vida são todos parte deste propósito. 
+A arma é vinculada a linhagem familiar a qual ela era 
+destinada a servir. Enquanto ela estiver vinculada com 
+um dono que partilhe dos seus ideias, sua lealdade será 
+absoluta.  
+Se a lâmina da lua tiver um defeito, é o excesso de 
+confiança. Uma vez que tenha decidido por um dono, ela 
+acredita que apenas essa pessoa deveria empunha-la, 
+mesmo que esse dono não anseie pelos ideias élficos. 
+ 
+NAVALHA NEGRA 
+Arma (espada grande), lendária (requer sintonização com 
+uma criatura de tendência não-leal) 
+Escondida na masmorra da Montanha da Pluma Branca, 
+Navalha Negra brilha como um pedaço de céu noturno 
+cheio de estrelas. Sua bainha negra é decorada com peças 
+de obsidiana cortadas. 
+Você recebe +3 de bônus nas jogadas de ataque e dano 
+feitas com esta arma mágica. Ela tem as seguintes 
+propriedades adicionais. 
+Devorar Alma. Sempre que você usa-la para reduzir 
+uma criatura a 0 pontos de vida, a espada mata a criatura 
+e devora sua alma, a não ser que ela seja um constructo 
+ou morto-vivo. Uma criatura cuja alma seja devorada pela 
+Navalha Negra pode ser trazida de volta a vida apenas 
+pela magia desejo. 
+Quando ela devora uma alma, Navalha Negra concede 
+a você pontos de vida temporários iguais ao máximo de 
+pontos de vida da criatura morta. Este pontos de vida 
+somem após 24 horas. Enquanto estes pontos de vida 
+permanecerem e você mantiver Navalha Negra em mãos, 
+você tem vantagem nas jogadas de ataque, testes de 
+resistência e testes de habilidade. 
+Se você atingir um morto-vivo com esta arma, você 
+sofre 1d10 de dano necrótico e o alvo recupera 1d10 
+pontos de vida. Se este dano necrótico reduzir seu pontos 
+de vida a 0, Navalha Negra devorará sua alma. 
+Caçador de Almas. Enquanto você empunhar a 
+arma, você está ciente da presença de criaturas Miúdas 
+ou maiores a até 18 metros de você que não sejam 
+constructos ou mortos-vivos. Você também não pode ser 
+enfeitiçado ou amedrontado. 
+Navalha Negra pode conjurar a magia velocidade em 
+você uma vez por dia. Ela decide quando conjura a magia 
+e mantem concentração nisso, portanto, você não precisa 
+fazê-lo. 
+Consciência. Navalha Negra é uma arma caótica e 
+neutra consciente com Inteligência 17, Sabedoria 10 e 
+Carisma 19. Ela tem audição e visão no escuro com 
+alcance de 36 metros. 
+A arma pode falar, ler e compreender Comum e pode 
+se comunicar telepaticamente com seu portador. Sua voz 
+é profunda e ecoante. Enquanto você estiver sintonizado 
+com ela, Navalha Negra também compreende todos os 
+idiomas que você conhece. 
+Personalidade. Navalha Negra fala com um tom 
+imperioso, já que está acostumada a ser obedecida. 
+O propósito da espada é consumir almas. Ela não se 
+importa de onde vem a alma que ela devora, incluindo seu 
+portador. A espada acredita que toda matéria e energia 
+surgiu de um vácuo de energia negativa e irá, um dia, 
+voltar para ele. Navalha Negra está destinada a acelerar 
+esse processo. 
+Apesar do seu niilismo, Navalha Negra sente uma 
+estranha afinidade com Onda e Esmagador, outras duas 
+armas trancafiadas na Montanha da Pluma Branca.  Ela 
+deseja que as três armas se reúnam novamente e sejam 
+empunhadas em combate juntas, mesmo que ela discorde 
+violentamente de Esmagador e ache Onda tediosa. 
+A fome de Navalha Negra por almas deve ser 
+alimentada regularmente. Se a espada passar três dias ou 
+mais sem consumir uma alma, um conflito entre ela e seu 
+portador ocorre no próximo pôr do sol. 
+ 
+ONDA 
+Arma (tridente), lendário (requer sintonização com uma 
+criatura que venere um deus do mar) 
+Guardado na masmorra na Montanha da Pluma Branca, 
+este tridente é uma arma exótica gravada com ondas, 
+corais e criaturas marinhas. Apesar de você precisar 
+venerar um deus do mar para se sintonizar com esta 
+arma, Onda aceita alegremente novos convertidos. 
+Você recebe +3 de bônus nas jogadas de ataque e dano 
+feitas com esta arma mágica. Se você atingir um acerto 
+crítico com ela, o alvo sofre dano necrótico extra igual a 
+metade do máximo de pontos de vida dele. 
+A arma também funciona como um tridente de 
+comandar peixes e uma arma de alerta. Ela pode conferir 
+os benefícios de uma capa de respirar na água enquanto 
+você a empunhar, e você pode usa-la como um cubo de 
+força escolhendo o efeito ao invés de pressionar os lados 
+do cubo para seleciona-lo. 
+Consciência. Onda é uma arma consciente de 
+tendência neutra com Inteligência 14, Sabedoria 10 e 
+Carisma 18. Ela tem audição e visão no escuro com 
+alcance de 36 metros. 
+A arma se comunica telepaticamente com seu portador 
+e pode falar, ler e compreender Aquan. Ela também pode 
+falar com animais aquáticos como se estivesse usando a 
+magia falar com animais, usando telepatia para envolver 
+seu portador na conversa. 
+Personalidade. Quando fica agitada, Onda tem o 
+hábito de sussurrar melodias que variam de coros 
+marinhos a hinos sagrados para os deuses do mar. 
+Onda deseja zelosamente converter os mortais a 
+adoração de um ou mais deuses do mar, ou condenar os 
+infiéis à morte. Um conflito pode surgir se o portador 
+falhar em dar seguimento aos objetivos da arma no 
+mundo. 
+O tridente tem um afeto nostálgico pelo lugar onde ele 
+foi forjado, uma ilha desolada chamada Forja do Trovão. 
+Um deus do mar aprisionou uma família de gigantes da 
+tempestade lá, e os gigantes forjaram Onda em um ato de 
+devoção a – ou rebelião contra – esse deus. 
+Onda nutre uma dúvida secreta sobre sua própria 
+natureza e propósito. Por toda sua devoção aos deuses do 
+mar, Onda teme ter sido criado para trazer a morte de 
+um deus do mar em particular. Este destino é algo que 
+Onda não deveria ser capaz de evitar. 
+ 
+ 
+

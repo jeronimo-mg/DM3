@@ -1,0 +1,429 @@
+Title: Opções de Combate
+Pages: 271-273
+
+271 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Para que essa abordagem funcione, é uma boa ideia 
+estabelecer algumas hipóteses compartilhadas sobre a 
+campanha, assim os Mestres não estarão duplicando 
+esforços ou atropelando os planos uns dos outros. 
+ 
+OPÇÕES DE COMBATE 
+As opções dessa seção conferem formas alternativas de 
+lidar com o combate. O risco principal de adicionar 
+algumas dessas regras é deixar o jogo mais lento. 
+ 
+VARIAÇÕES DE INICIATIVA 
+Essa seção oferece formas diferentes de lidar com a 
+iniciativa. 
+ 
+VALOR DE INICIATIVA 
+Nessa regra opcional, uma criatura não joga iniciativa no 
+início do combate. Ao invés, cada criatura tem um valor 
+de iniciativa, que é um teste de Destreza passivo: 10 + 
+modificador de Destreza. 
+Ao remover as rolagens de dados, a matemática toma 
+lugar e remove o processo de pedir e registrar os 
+resultados, permitindo que você acelere o jogo 
+consideravelmente – ao custo de uma ordem de iniciativa 
+que é, frequentemente, previsível. 
+ 
+INICIATIVA DE GRUPO 
+Anotar a iniciativa de cada PJ e monstro, arrumar cada 
+um na ordem correta e lembrar onde você está na lista 
+pode atolar o jogo. Se você quer combates mais rápidos, 
+correndo o risco desses combates ficarem desequilibrados, 
+tente usar a regra de iniciativa de grupo. 
+Dentro dessa variação, os jogadores rolam um d20 
+para sua iniciativa como um grupo, ou lado. Você também 
+rola um d20. Nenhuma das rolagens recebe quaisquer 
+modificadores. A maior jogada vence a iniciativa. Em caso 
+de empate, continue rolando até desempatar. 
+No turno do seu lado, os membros desse lado podem 
+agir na ordem que desejarem. Quando todos do lado 
+tiverem usado um turno, o outro lado age. Uma rodada 
+acaba quando ambos os lados tiverem completado seus 
+turnos. 
+Se mais de dois lados tomarem parte numa batalha, 
+cada lado rola a iniciativa. Os lados agem da maior jogada 
+para a menor. O combate continua na ordem de iniciativa 
+até a batalha se completar. 
+Essa variação encoraja o trabalho em equipe e torna 
+sua vida como Mestre mais fácil, já que você pode 
+coordenar mais facilmente os monstros. Por outro lado, o 
+grupo que vence a iniciativa podem se juntar contra os 
+inimigos e derrota-los antes que eles tenham chance de 
+agir. 
+ 
+FATOR DE VELOCIDADE 
+Alguns Mestres consideram a progressão regular de 
+iniciativa muito previsível e propensa ao abuso. Os 
+jogadores podem usar seu conhecimento da ordem de 
+iniciativa para influenciar suas decisões. Por exemplo, um 
+guerreiro gravemente ferido pode investir num troll pois 
+ele sabe que o clérigo age antes do monstro e pode cura-lo. 
+O fator de velocidade é uma opção para a iniciativa 
+que introduz mais incerteza no combate, ao custo da 
+velocidade do jogo. Nessa variação, os participantes em 
+uma batalha jogam a iniciativa a cada rodada. Antes de 
+jogarem, cada personagem ou monstro deve escolher uma 
+ação. 
+
+272 
+ 
+Modificadores de Iniciativa. Os modificadores se 
+aplicariam à iniciativa de uma criatura dependendo do 
+seu tamanho e da ação realizada. Por exemplo, uma 
+criatura que lute com uma arma leve ou conjure uma 
+magia simples tem mais probabilidade de agir antes de 
+uma criatura armada com uma arma pesada ou lenta. 
+Veja a tabela Modificador de Fator de Velocidade de 
+Iniciativa para detalhes. Se uma ação não tiver 
+modificador listado, a ação não afeta a iniciativa. Se mais 
+de um modificador se aplicar (como empunhar uma arma 
+de duas mãos e pesada corpo-a-corpo), aplique todos a 
+jogada de iniciativa. 
+ 
+MODIFICADOR DE FATOR DE VELOCIDADE DE INICIATIVA  
+Fator 
+Modificador de Iniciativa 
+Conjuração 
+Subtraia o nível da magia 
+Corpo-a-corpo, arma pesada 
+–2 
+Corpo-a-corpo, arma leve ou acuidade +2 
+Corpo-a-corpo, duas mãos 
+–2 
+Distância, arma de recarga 
+–5 
+Tamanho de Criatura 
+Modificador de Iniciativa 
+Miúdo 
++5 
+Pequeno 
++2 
+Médio 
++0 
+Grande 
+–2 
+Enorme 
+–5 
+Imenso 
+–8 
+ 
+Não aplique o mesmo modificador mais de uma vez no 
+turno de uma criatura. Por exemplo, um ladino lutando 
+com duas adagas ganha +2 de bônus por usar uma arma 
+leve ou de acuidade apenas uma vez. No caso da 
+conjuração, aplique apenas o modificador para a magia de 
+nível mais alto. 
+Aplique quaisquer modificadores para ações bônus no 
+turno da criatura, lembrando de nunca aplicar o mesmo 
+modificador duas vezes. Por exemplo, um paladino 
+conjurando uma magia de 2° nível com uma ação bônus e 
+então atacando com uma espada curta. O paladino sofre  
+–2 de penalidade pela magia e ganha +2 de bônus por 
+estar usando uma arma leve, para um modificador total 
+de +0. 
+A tabela é apenas um ponto de partida. Você pode se 
+referir a ela quando adjudicar quaisquer ações que um 
+personagem realize que você pense que poderia ser mais 
+rápida ou mais lenta. Ações rápidas e fáceis deveriam 
+fornecer um bônus, enquanto que as lentas e difíceis 
+deveriam aplicar uma penalidade. Como uma regra geral, 
+aplique um bônus ou penalidade de 2 ou 5 para uma ação. 
+Por exemplo, um guerreiro deseja girar uma manivela 
+para erguer uma ponte levadiça. Isso é uma tarefa 
+complexa e difícil. Você poderia dizer que isso incorre 
+numa penalidade de –5 na iniciativa. 
+Jogando a Iniciativa. Após decidirem suas ações, 
+todos jogam a iniciativa e aplicam os modificadores, 
+mantendo o resultado em segredo. Você então anuncia o 
+número de iniciativa, começando em 30 e indo para baixo 
+(isso ajuda a chamar a gama de números do começo). 
+Rompendo quaisquer ligações que fazem o combatente 
+com o valor de Destreza mais alto agir primeiro. Do 
+contrário, jogue para determinar quem vai primeiro. 
+Turnos. Em seu turno, uma criatura se move como 
+normal, mas deve realizar a ação que escolher ou não 
+fazer nada.  
+Depois que todos tiverem agido, o processo se repete. 
+Todos na batalha escolhem uma ação, jogam a iniciativa e 
+realizam seus turnos em ordem. 
+ 
+OPÇÕES DE AÇÃO 
+Essa seção fornece novas opções de ação para combate. 
+Elas podem ser adicionadas em grupo ou individualmente 
+no seu jogo. 
+ 
+ESCALAR UMA CRIATURA MAIOR 
+Se uma criatura quiser saltar sobre outra criatura, ela 
+pode fazê-lo agarrando-a. Uma criatura Pequena ou 
+Média tem pouca chance de obter um sucesso agarrando 
+uma criatura Enorme ou Imensa, a não ser que magia 
+tenha conferido uma força sobrenatural ao agarrador. 
+Como uma alternativa, um oponente apropriadamente 
+grande pode ser tratado como um terreno com o propósito 
+de saltar em suas costas ou escalar por um membro. Após 
+realizar quaisquer testes de habilidade necessários para 
+chegar à posição sobre a criatura maior, a criatura menor 
+usa sua ação para realizar um teste de Força (Atletismo) 
+ou Destreza (Acrobacia) resistido por um teste de 
+Destreza (Acrobacia) do alvo. Se vencer a disputa, a 
+criatura menor se move com sucesso pelo espaço da 
+criatura alvo e escala seu corpo. Enquanto estiver na área 
+do alvo, a criatura menor se move com o alvo e tem 
+vantagem nas jogadas de ataque contra ele.  
+A criatura menor pode se mover pelo espaço da 
+criatura maior, considerando o espaço como terreno 
+difícil. A habilidade da criatura maior de atacar a 
+criatura menor depende da localização da criatura menor 
+e é definida a seu critério. A criatura maior pode expelir a 
+criatura menor com uma ação – derrubando-a, roçando-a 
+contra uma parede ou agarrando e arremessando-a – ao 
+realizar um teste de Força (Atletismo) resistido por um 
+teste de Força (Atletismo) ou Destreza (Acrobacia) da 
+criatura menor. A criatura menor escolhe qual habilidade 
+usar. 
+ 
+DESARMAR 
+Uma criatura pode usar um ataque com arma para 
+derrubar uma arma ou outro item empunhado pelo alvo. 
+O atacante realiza uma jogada de ataque resistida por um 
+teste de Força (Acrobacia) ou Destreza (Acrobacia) do 
+alvo. Se o atacante vencer a disputa, o ataque não causa 
+dano ou outro efeito nocivo, mas o defensor derruba o 
+item. 
+O atacante tem desvantagem na sua jogada de ataque 
+se o alvo estiver segurando um item com duas ou mais 
+mãos. O alvo tem vantagem no teste de habilidade se for 
+maior que a criatura atacante, ou desvantagem se for 
+menor. 
+ 
+MARCAR 
+Essa opção deixa mais fácil para os combatentes corpo-a-
+corpo forçarem ataques de oportunidades uns nos outros. 
+Quando uma criatura realiza um ataque corpo-a-corpo, 
+ela também pode marcar o alvo. Até o final do seu 
+próximo turno, qualquer ataque de oportunidade que ela 
+fizer contra o alvo marcado tem vantagem. O ataque de 
+oportunidade não gasta a reação do atacante, mas o 
+atacante não pode fazer o ataque se qualquer coisa, como 
+a condição incapacitado ou a magia toque chocante, 
+estiver impedindo-a de realizar reações. O atacante é 
+limitado a um ataque de oportunidade por turno. 
+ 
+ATROPELAR 
+Quando uma criatura tenta se mover através do espaço de 
+uma criatura hostil, a criatura em movimento pode tentar 
+forçar seu caminho ao atropelar a criatura hostil. Com 
+uma ação ou ação bônus, a criatura em movimento faz um 
+
+273 
+ 
+teste de Força (Atletismo) resistido por um teste de Força 
+(Atletismo) da criatura hostil. A criatura tentando 
+atropelar tem vantagem no teste se for maior que a 
+criatura hostil, ou desvantagem caso seja menor. Se a 
+criatura se movimentando vencer a disputa, ela pode se 
+mover pelo espaço da criatura hostil nesse turno. 
+ 
+EMPURRAR PARA O LADO 
+Com essa opção, uma criatura usa o ataque especial de 
+encontrão do Livro do Jogador para forçar o alvo para o 
+lado, ao invés de para trás. O atacante tem desvantagem 
+no teste de Força (Atletismo) mando faz isso. Se o teste 
+for bem sucedido, o atacante move o alvo 1,5 metro para 
+um espaço diferente ao seu alcance. 
+ 
+CAMBALHOTA 
+Uma criatura pode tentar fazer uma cambalhota através 
+do espaço de uma criatura hostil, esquivando-se e fazendo 
+piruetas no espaço do oponente. Com uma ação ou ação 
+bônus, a criatura fazendo a cambalhota realiza um teste 
+de Destreza (Acrobacia) resistido por um teste de 
+Destreza (Acrobacia) da criatura hostil. Se a criatura 
+fazendo a cambalhota vencer a disputa, ela pode se mover 
+pelo espaço da criatura hostil nesse turno.   
+ 
+ATINGINDO A COBERTURA 
+Quando um ataque à distância erra um alvo que tem 
+cobertura, você pode usar essa regra opcional para 
+determinar se a cobertura é atingida pelo ataque. 
+Primeiro, determine se a jogada de ataque teria 
+atingido o alvo protegido sem a cobertura. Se a jogada de 
+ataque estiver dentro de uma margem baixa o suficiente 
+para errar o alvo mas alta o suficiente para atingi-lo se 
+não houvesse cobertura, o objeto usado para cobertura é 
+atingido. Se uma criatura estiver fornecendo cobertura 
+para a criatura que foi errada e a jogada de ataque 
+exceder a CA da criatura cobrindo, a criatura cobrindo é 
+atingida. 
+ 
+TRESPASSANDO CRIATURAS 
+Caso os personagens dos seus jogadores lutam com 
+hordas de monstros de baixo nível regularmente, 
+considere usar essa regra opcional para ajudar a acelerar 
+tais lutas. 
+Quando um ataque corpo-a-corpo reduzir uma criatura 
+ilesa a 0 pontos de vida, qualquer dano excedente do 
+ataque pode passar para outra criatura próxima. O 
+atacante escolhe outra criatura como alvo dentro do 
+alcance e, se a jogada de ataque original atingi-la, aplique 
+qualquer dano restante a ela. Se essa criatura estava 
+ilesa e é igualmente reduzida a 0 pontos de vida, repita o 
+processo, repassando o dano restante até que não haja 
+mais alvos válidos, ou até o dano repassado fracassar em 
+reduzir uma criatura ilesa a 0 pontos de vida. 
+ 
+FERIMENTOS 
+O dano normalmente não deixa qualquer efeito 
+persistente. Essa opção introduz o potencial para 
+ferimentos de longo prazo. 
+Cabe a você decidir quando verificar um ferimento 
+persistente. Uma criatura poderia adquirir um ferimento 
+persistente sobre as seguintes circunstâncias: 
+ Quando sofrer um acerto crítico 
+ Quando cair a 0 pontos de vida, mas não morrer de 
+imediato 
+ Quando falhar num teste de resistência contra a morte 
+por 5 ou mais 
+Para determinar a natureza do ferimento, role na 
+tabela Ferimentos Persistentes. A tabela considera uma 
+fisiologia de um humanoide típico, mas você pode adaptar 
+os resultados para criaturas com tipos de corpos 
+diferentes. 
+Ao invés de usar o efeito descrito na tabela, você pode 
+colocar a responsabilidade de representar o ferimento 
+persistente de um personagem nas mãos do jogador. Role 
+na tabela Ferimentos Persistentes como de costume, mas, 
+ao invés de sofrer os efeitos descritos no resultado, o 
+personagem ganha um novo defeito com o mesmo nome. 
+Cabe ao jogador representar o ferimento persistente 
+durante o jogo, assim como qualquer outro defeito, com o 
+potencial de ganhar inspiração quando o ferimento afetar 
+o personagem de formas significativas. 
+ 
+FERIMENTOS PERSISTENTES  
+d20 
+Ferimento 
+1 
+Perde um Olho. Você tem desvantagem em testes de 
+Sabedoria (Percepção) relacionados à visão e nas jogadas 
+de ataque à distância. Mágica como da magia 
+regeneração pode restaurar o olho perdido. Se você não 
+tiver nenhum olho restante após sofrer esse ferimento, 
+você está cego. 
+2 
+Perde um Braço ou Mão. Você não pode mais segurar 
+nada com duas mãos e você pode segurar apenas um 
+objeto por vez. Mágica como da magia regeneração 
+pode restaurar o membro perdido. 
+3 
+Perde um Pé ou Perna. Seu deslocamento de caminhada  
+é reduzido à metade e você deve usar uma bengala ou 
+muleta para se mover, a não ser que você tenha uma 
+perna de pau ou outra prótese. Você cai no chão após  
+usar a ação de Disparada. Você tem desvantagem em 
+testes de Destreza feitos para se equilibrar. Mágica como 
+da magia regeneração pode restaurar o membro perdido. 
+4 
+Manco. Seu deslocamento de caminhada é reduzido em 
+1,5 metro. Você deve realizar um teste de resistência de 
+Destreza CD 10 após usar a ação de Disparada. Se falhar 
+na resistência, você cai no chão. Cura mágica remove a 
+deficiência. 
+5–7 
+Ferimento Interno. Sempre que você tentar fazer uma 
+ação de combate, você deve realizar um teste de 
+resistência de Constituição CD 15. Se fracassar na 
+resistência, você perde sua ação e não pode usar reações 
+até o início do seu próximo turno. O ferimento é curado 
+se você receber cura mágica ou passar dez dias não 
+fazendo nada além de descansar. 
+8–10 Costela Quebrada. Tem os mesmos efeitos do Ferimento 
+Interno acima, exceto pela CD de resistência ser 10. 
+11–13 Cicatriz Horrenda. Você fica desfigurado pela extensão 
+da ferida não poder ser facilmente ocultada. Você tem 
+desvantagem em testes de Carisma (Persuasão) e 
+vantagem em testes de Carisma (Intimidação). Cura 
+mágica de 6° nível ou maior, como cura completa e 
+regeneração, removem a cicatriz. 
+14–16 Ferida Infeccionada. Seu máximo de pontos de vida é 
+reduzido em 1 a cada 24 horas que a ferida persistir. Se 
+seu máximo de pontos de vida cair para 0, você morre. A 
+ferida se cura se você receber cura mágica. 
+Alternativamente, alguém pode tratar a ferida realizando 
+um teste de Sabedoria (Medicina) CD 15 uma vez a cada 
+24 horas. Após dez sucessos, a ferida é curada. 
+17–20 Cicatriz Menor. A cicatriz não produz nenhum efeito 
+adverso. Cura mágica de 6° nível ou maior, como cura 
+completa e regeneração, removem a cicatriz. 
+

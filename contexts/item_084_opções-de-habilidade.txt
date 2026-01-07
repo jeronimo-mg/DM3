@@ -1,0 +1,424 @@
+Title: Opções de Habilidade
+Pages: 264-266
+
+264 
+ 
+CAPÍTULO 9: OFICINA DO MESTRE 
+OMO O MESTRE, VOCÊ NÃO É LIMITADO PELAS 
+regras do Livro do Jogador, pelas orientações 
+deste livro ou pela seleção de monstros do 
+Manual dos Monstros. Você pode deixar sua 
+imaginação viajar. Este capítulo contem regras 
+opcionais que você pode usar para personalizar  
+sua campanha, assim como orientações sobre a criação do 
+seu próprio material, como monstros e itens mágicos. 
+As opções neste capítulo se referem a muitas partes 
+diferentes do jogo. Algumas delas são variações de regras 
+e outras são regras completamente novas. Cada opção 
+representa um gênero diferente, estilo de jogo ou ambos. 
+Considere testar não mais de uma ou duas dessas opções 
+por vezes, assim você poderá avaliar mais claramente os 
+efeitos delas na sua campanha antes de adicionar outras 
+opções. 
+Antes de você adicionar uma nova regra na sua 
+campanha, faça a si mesmo duas perguntas: 
+ A regra irá melhorar o jogo? 
+ Meus jogadores irão gostar dela? 
+Se você tiver certeza que as respostas para ambas as 
+perguntas são sim, então você não tem nada a perder 
+fazendo uma tentativa. Instigue seus jogadores a lhe 
+darem um retorno. Se a regra ou elemento de jogo não 
+estiver funcionando como pretendido, ou não estiver 
+adicionando muito ao seu jogo, você pode aperfeiçoa-lo ou 
+descarta-lo. Não importa qual a fonte de uma regra, uma 
+regra ser a você, não o contrário. 
+Tome cuidado ao adicionar algo ao seu jogo que 
+permita que um personagem se concentre em mais de um 
+efeito por vez, use mais de uma reação ou ação bônus por 
+rodada, ou se sintonize a mais de três itens mágicos ao 
+mesmo tempo. As regras e elementos de jogo que 
+sobrepõem as regras de concentração, reações, ações 
+bônus e sintonização com itens mágicos podem 
+desequilibrar ou complicar seriamente seu jogo. 
+ 
+OPÇÕES DE HABILIDADE 
+As regras opcionais nessa seção referem-se ao uso de 
+valores de habilidade. 
+ 
+DADO DE PROFICIÊNCIA 
+Essa regra opcional substitui o bônus de proficiência de 
+um personagem por um dado de proficiência, adicionando 
+mais aleatoriedade ao jogo e tornando a proficiência um 
+indicador de maestria menos confiável. Ao invés de 
+adicionar um bônus de proficiência a um valor de 
+habilidade, jogada de ataque ou teste de resistência, o 
+jogador do personagem rola um dado. A tabela Dado de 
+Proficiência mostra qual dado ou dados rolar, como 
+determinado pelo nível do personagem. 
+Sempre que uma característica, como a Especialização 
+do ladino, permitir que o personagem dobre seu bônus de 
+proficiência, o jogador rolará o dado de proficiência do 
+personagem duas vezes, ao invés de uma. 
+Essa opção é direcionada a personagens de jogador e a 
+personagens do mestre que tenha níveis, ao invés de 
+monstros que não tenham. 
+ 
+ 
+DADO DE PROFICIÊNCIA 
+Nível 
+Bônus de Proficiência 
+Dado de Proficiência 
+1°–4° 
++2 
+1d4 
+5°–8° 
++3 
+1d6 
+9°–12° 
++4 
+1d8 
+13°–16° 
++5 
+1d10 
+17°–20° 
++6 
+1d12 
+ 
+VARIAÇÕES DE PERÍCIA 
+Uma perícia determina as circunstâncias sob as quais um 
+personagem pode adicionar seu bônus de proficiência a 
+um teste de habilidade. As perícias definem essas 
+circunstâncias ao se referir a aspectos diferentes dos seis 
+valores de habilidade. Por exemplo, Acrobacia e 
+Furtividade são dois aspectos diferentes de Destreza e um 
+personagem pode se especializar em um deles ou ambos. 
+Você pode dispensar as perícias e usar uma das 
+seguintes variações. Escolha a que melhor se adequar a 
+sua campanha. 
+ 
+PROFICIÊNCIA EM TESTE DE HABILIDADE 
+Com essa variação de regra, os personagens não tem 
+proficiência em perícia. Ao invés, cada personagem tem 
+proficiência em duas habilidades: uma ligada à classe do 
+personagem e a outra ligada ao seu antecedente. A tabela 
+Proficiência em Teste de Habilidade por Classe sugere 
+uma proficiência para cada classe e você escolhe qual 
+habilidade está ligada a um determinado antecedente. A 
+partir do 1° nível, um personagem adiciona seu bônus de 
+proficiência a qualquer teste de habilidade ligado a uma 
+ou outra dessas duas habilidades. 
+ 
+PROFICIÊNCIA EM TESTE DE HABILIDADE POR CLASSE  
+Classe 
+Teste de Habilidade 
+Bárbaro 
+Força, Destreza ou Sabedoria 
+Bardo 
+Qualquer um 
+Bruxo 
+Inteligência ou Carisma 
+Clérigo 
+Inteligência, Sabedoria ou Carisma 
+Druida 
+Inteligência ou Sabedoria 
+Feiticeiro 
+Inteligência ou Carisma 
+Guerreiro 
+Força, Destreza ou Inteligência 
+Ladino 
+Destreza, Inteligência, Sabedoria ou Carisma 
+Mago 
+Inteligência ou Sabedoria 
+Monge 
+Força, Destreza ou Sabedoria 
+Paladino 
+Força, Sabedoria ou Carisma 
+Patrulheiro 
+Força, Destreza ou Sabedoria 
+ 
+A característica Especialização funciona de forma 
+diferente do normal dentro dessa regra. No 1° nível, ao 
+invés de escolher duas proficiências em perícia, um 
+personagem com a característica de classe Especialização 
+escolhe uma das habilidades em que tenha proficiência. 
+Selecionar uma habilidade conta como duas das escolhas 
+de Especialização do personagem. Se o personagem iria 
+ganhar uma proficiência em perícia adicional, esse 
+personagem seleciona, ao invés, outro teste de habilidade 
+para ganhar proficiência. 
+Essa opção remove as perícias do jogo e não permite 
+muita distinção entre os personagens. Por exemplo, um 
+personagem não pode escolher se enfatizar em persuasão 
+ou intimidação; ele é igualmente adepto em ambas. 
+ 
+ 
+
+265 
+ 
+PROFICIÊNCIA EM ANTECEDENTE 
+Com essa variação de regra, os personagens não tem 
+proficiências em perícia ou ferramenta. Qualquer coisa 
+que garantiria ao personagens proficiência em uma 
+perícia ou ferramenta não fornece qualquer benefício. Ao 
+invés, um personagem pode adicionar seu bônus de 
+proficiência a qualquer teste de habilidade ao qual o 
+treinamento primário e experiência (refletida pelo 
+antecedente do personagem) do personagem varia 
+sentido. O Mestre dá a palavra final sobre se o 
+antecedente do personagem se aplica. 
+Por exemplo, o jogador de um personagem com o 
+antecedente nobre poderia argumentar razoavelmente 
+que o bônus de proficiência deveria se aplicar a um teste 
+de Carisma que o personagem fez para assegurar uma 
+audiência com o rei. O jogador deveria ser encorajado a 
+explicar em termos específicos como o antecedente do 
+personagem se aplicaria. Não simplesmente “Eu sou um 
+nobre” mas “Eu passei três anos antes de começar a 
+carreira de aventureiro servindo como embaixador da 
+minha família na corte e esse tipo de coisa é moleza pra 
+mim agora.” 
+Esse sistema simples depende fortemente dos 
+jogadores desenvolverem as histórias dos seus 
+personagens. Não deixe ele resultar em um debate 
+interminável sobre se o bônus de proficiência de um 
+personagem se aplica em uma determinada situação. A 
+não ser que um jogador tente explicar a relevância do 
+antecedente do seu personagem, faça com que todos os 
+demais na mesa façam vista grossa para os absurdos dele, 
+vá em frente e recompense o jogador por se esforçar. 
+Se um personagem tiver a característica 
+Especialização, ao invés de escolher perícias e 
+ferramentas para ganhar o benefício dessa característica, 
+o jogador define aspectos do seu antecedente aos quais o 
+benefício se aplicará. Continuando com o exemplo do 
+nobre, o jogador poderia decidir que a Especialização se 
+aplicaria a “situações onde bons modos e etiqueta são 
+proeminentes” e “descobrir as tramas secretas que os 
+membros da corte criam uns contra os outros.” 
+ 
+PROFICIÊNCIA EM TRAÇO DE PERSONALIDADE 
+Com essa variação de regra, os personagens não tem 
+proficiências em perícia. Ao invés, um personagem pode 
+adicionar seu bônus de proficiência a qualquer teste de 
+habilidade diretamente relacionada com os traços de 
+personalidade positivos do personagem. Por exemplo, um 
+personagem com um traço de personalidade positivo de 
+“Eu nunca tenho um plano, mas eu sou ótimo em fazer as 
+coisas acontecerem” poderia aplicar o bônus quando 
+engajado em uma enganação improvisada para sair de 
+uma enrascada. Um jogador deveria chegar com pelo 
+menos quatro traços de personalidade positivos quando 
+criasse um personagem. 
+Quando um traço de personalidade negativo tiver um 
+impacto direto em um teste de habilidade, o personagem 
+tem desvantagem nesse teste. Por exemplo, um eremita 
+cujo traço negativo seja “Eu, muitas vezes, me perco em 
+meus pensamentos e contemplação me tornando alheio ao 
+meu redor” deveria ter desvantagem em testes feitos para 
+perceber criaturas espreitando. 
+Se um personagem tiver a características 
+Especialização, o jogador pode aplicar seu benefício a 
+traços de personalidade relacionados a testes de 
+habilidade, ao invés de a perícias ou ferramentas. Se um 
+personagem iria ganhar proficiência em uma nova perícia 
+ou ferramenta, ele ganha, ao invés, um novo traço de 
+personalidade positivo. 
+Esse sistema depende fortemente dos jogadores 
+desenvolverem as personalidades dos seus personagens. 
+Garanta que traços de personagens diferentes – positivos 
+ou negativos – apareçam no jogo com a mesma 
+frequência. Não deixe um jogador chegar com um traço 
+positivo que parece sempre se aplicar e um traço negativo 
+que nunca aparece. 
+Ao seu critério, você também pode ligar os ideais, 
+vínculos e defeitos a esse sistema. 
+ 
+PONTOS HEROICOS 
+Os pontos heroicos funcionam bem em campanhas de 
+fantasia épica e mítica onde os personagens são feitos 
+para serem mais como super-heróis do que como 
+aventureiros padrão. 
+Com essa opção, um personagem começa com 5 pontos 
+heroicos no 1° nível. Cada vez que ele ganha um nível, ele 
+perde quaisquer pontos heroicos não gastos e ganha um 
+novo total igual a 5 + metade do nível do personagem. 
+Um jogador pode gastar um ponto heroico sempre que 
+realizar uma jogada de ataque, teste de habilidade ou 
+teste de resistência. O jogador pode gastar o ponto heroico 
+depois da jogada ser feita, mas antes de quaisquer 
+resultados serem aplicados. Gastar os pontos heroicos 
+permite que o personagem role um d6 e adicione ao d20, 
+possivelmente transformando um fracasso num sucesso. 
+Um jogador pode gastar apenas 1 ponto heroico por 
+jogada. 
+Além disso, sempre que um personagem fracassar 
+num teste de resistência contra a morte, ele pode gastar 
+um ponto heroico para transformar uma fracasso num 
+sucesso. 
+ 
+NOVOS VALORES DE HABILIDADE:  
+HONRA E SANIDADE 
+Se você estiver conduzindo uma campanha moldada por 
+um código de conduta estrito ou pelo risco constante de 
+insanidade, considere adicionar um ou ambos desses 
+novos valores de habilidade: Honra e Sanidade. Essas 
+habilidades funcionam como as seis habilidades padrão, 
+com exceções especificadas em cada habilidade abaixo. 
+Aqui está como incorporar essas habilidades opcionais 
+na criação de personagens: 
+ Se seus jogadores usam a distribuição de valores de 
+habilidade padrão, adicione um 11 à distribuição para 
+cada habilidade opcional que você adotar. 
+ Se seus jogadores usam o sistema opcional de compra 
+de pontos, adicione 3 pontos ao número de pontos para 
+cada habilidade opcional que você adotar. 
+ Se seus jogadores rolam seus valores de habilidade, 
+deixe que eles rolem para os valores de habilidade 
+adotados. 
+Se você precisar realizar um teste ou teste de 
+resistência de Honra ou Sanidade para um monstro que 
+não possui esse valor, você pode usar Carisma para 
+Honra e Sabedoria para Sanidade. 
+ 
+VALOR DE HONRA 
+Caso sua campanha envolva culturas onde um rígido 
+código de honra é parte da vida diária, considere usar o 
+valor de Honra como uma forma de medir a devoção de 
+um personagem ao seu código. Essa habilidade se encaixa 
+bem em um cenário inspirado em culturas asiáticas, como 
+Kara-Tur nos Reinos Esquecidos. O valor de Honra 
+também é útil em campanhas que envolvem ordens de 
+cavaleiros. 
+
+266 
+ 
+A honra mede não apenas a devoção de um 
+personagem a um código mas, também, a compreensão do 
+personagem sobre ele. O valor de Honra também pode 
+refletir como outros percebem a honra de um personagem. 
+Um personagem com um valor de Honra elevado, 
+geralmente tem uma reputação que os outros conhecem, 
+especialmente aqueles que tem valores de Honra altos 
+também. 
+Diferente de outras habilidades, a Honra não pode ser 
+aumentada com aumentos de valor de habilidade 
+normais. Ao invés, você pode conceder aumentos de 
+Honra – ou impor reduções – baseado nas ações de um 
+personagem. No final de uma aventura, se você achar que 
+as ações de um personagem refletiram bem ou mal a 
+compreensão dele do código, você pode aumentar ou 
+reduzir a Honra do personagem em 1. Como os outros 
+valores de habilidade, a Honra de um personagem não 
+pode exceder 20 ou cair abaixo de 1. 
+Testes de Honra. Testes de Honra podem ser usados 
+em situações sociais, assim como Carisma seria, quando a 
+compreensão do personagem sobre um código de conduta 
+é o fator mais definidor da forma que uma interação 
+social será realizada. 
+Você também pode pedir um teste de Honra quando 
+um personagem estiver em uma das seguintes situações: 
+ Em dúvida de como agir com honra 
+ Se rendendo enquanto tenta manter as aparências 
+ Tentando determinar o valor de Honra de outro 
+personagem 
+ Tentando usar a etiqueta apropriada em uma situação 
+social delicada 
+ Usando seu reputação honorável ou desonrosa para 
+influenciar alguém 
+Testes de Resistência de Honra. Um teste de 
+resistência de Honra entra em jogo quando você deseja 
+determinar se um personagem deve, inadvertidamente, 
+fazer algo desonroso. Você deve pedir um teste de 
+resistência de Honra nas seguintes situações: 
+ Evitar uma quebra acidental de honra ou etiqueta 
+ Resistir à tentação de responder a provocação ou 
+insultos de um inimigo 
+ Reconhecer quando um inimigo tenta iludir um 
+personagem a quebrar sua honra 
+ 
+VALOR DE SANIDADE 
+Considere usar o valor de Sanidade se sua campanha gira 
+em torno de entidades profundamente alienígenas e de 
+natureza inefável, como o Grande Cthulhu, cujos poderes 
+e lacaios podem despedaçar a mente de um personagem. 
+Um personagem com um valor de Sanidade alto 
+mantem-se equilibrado mesmo ao confrontar 
+circunstâncias insanas, enquanto que um personagem 
+com Sanidade baixa é inseguro, facilmente se 
+desesperando ao ser confrontado por horrores 
+sobrenaturais que estão além da razão normal. 
+Testes de Sanidade. Você deveria pedir para os 
+personagens fazerem um teste de Sanidade no lugar de 
+um teste de Inteligência para lembrar de conhecimento 
+sobre criaturas alienígenas de loucura existentes na sua 
+campanha, para decifrar as escritas de lunáticos 
+delirantes ou para aprender magias de tomos de 
+conhecimento proibido. Você também pode pedir um teste 
+de Sanidade quando um personagem tentar realizar uma 
+das seguintes atividades: 
+ Decifrar um texto escrito em um idioma tão alienígena 
+que ameace partir a mente de um personagem 
+ Superar os efeitos persistentes de loucura 
+ Compreender uma mágica alienígena alheia a todos os 
+entendimentos mágicos normais 
+Testes de Resistência de Sanidade. Você poderia 
+pedir um teste de resistência de Sanidade quando um 
+personagem corresse o risco de sucumbir à loucura, como 
+nas seguintes situações: 
+ Ver uma criatura do Reino Distante ou de outros 
+reinos alienígenas pela primeira vez 
+ Fazer contato direto com a mente de uma criatura 
+alienígena 
+ Ser alvo de magias que afetem a estabilidade mental, 
+como a opção de insanidade da magia símbolo 
+ Passar por um semiplano construído com física 
+alienígena 
+ Resistir um efeito conferido de um ataque ou magia 
+que cause dano psíquico 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+

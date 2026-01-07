@@ -1,0 +1,701 @@
+Title: Usando Valores de Habilidade
+Pages: 238-242
+
+238 
+ 
+Lembre-se que os dados não conduzem o seu jogo – 
+você sim. Os dados são como as regras. Eles são 
+ferramentas para ajudar a manter a ação em movimento. 
+A qualquer momento, você pode decidir que a ação de um 
+jogador é um sucesso automático. Você também pode 
+conceder vantagem a um jogador em qualquer teste de 
+habilidade, reduzindo a chance de uma rolagem de dados 
+ruim arruinar os planos do personagem. Da mesma 
+forma, um plano ruim ou circunstâncias infelizes podem 
+transformar a mais fácil das tarefas em algo impossível, 
+ou pelo menos impor desvantagem. 
+ 
+USANDO VALORES DE HABILIDADE 
+Quando um jogador deseja fazer algo, frequentemente é 
+apropriado deixar que ele tente ser bem sucedido sem 
+uma jogada ou uma referência aos valores de habilidade 
+do personagem. Por exemplo, um personagem 
+normalmente não precisa fazer um teste de Destreza para 
+antar por uma sala vazia ou um teste de Carisma para 
+pedir uma caneca de cerveja. Peça por uma jogada apenas 
+se houver uma consequência significativa no caso de 
+fracasso. 
+Quando estiver decidindo se usará uma jogada, faça a 
+si mesmo duas perguntas: 
+ A tarefa é fácil e tão livre de conflito e pressão que não 
+haveria chance de fracasso? 
+ A tarefa é tão inapropriada ou impossível – como 
+atingir a lua com uma flecha – que ela não pode 
+funcionar? 
+Se a resposta para ambas as perguntas for não, algum 
+tipo de jogada seria apropriada. As seções a seguir 
+fornecem orientações para determinar quando pedir um 
+teste de habilidade, jogada de ataque ou teste de 
+resistência; como definir CDs; quando usar vantagem e 
+desvantagem; e outros tópicos relacionados. 
+ 
+TESTES DE HABILIDADE 
+Um teste de habilidade é um teste para ver se um 
+personagem obtém sucesso em uma tarefa que ele decidiu 
+realizar. O Livro do Jogador inclui exemplos de quando 
+cada valor de habilidade deve ser usado. A tabela Testes 
+de Habilidade resume esse material para uma referência 
+rápida. 
+ 
+MÚLTIPLOS TESTES DE HABILIDADE 
+Às vezes, um personagem fracassa em um teste de 
+habilidade e deseja tentar novamente. Em alguns casos, 
+um personagem é livre para fazê-lo; o único custo real é o 
+tempo necessário. Com tentativas suficientes e tempo 
+suficiente, um personagem poderia eventualmente ter  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+êxito na tarefa. Para acelerar as coisas, considere que um 
+personagem passa dez vezes a quantidade de tempo 
+normal necessário para completar uma tarefa obtendo 
+sucesso automaticamente nela. Porém, nenhuma 
+quantidade de repetição de testes permitirá que um 
+personagem realize uma tarefa impossível com sucesso. 
+Em outros casos, fracassar em um teste de habilidade 
+torna impossível de fazer o mesmo teste com a mesma 
+coisa novamente. Por exemplo, um ladino poderia tentar 
+enganar um guarda da cidade a pensar que os 
+aventureiros são agentes secretos do rei. Se o ladino 
+perder um teste resistido de Carisma (Enganação) contra 
+um de Sabedoria (Intuição) do guarda, a mesma mentira 
+contada novamente não funcionaria. O personagem pode 
+procurar uma forma diferente de passar pelo guarda ou 
+tentar o teste contra outro guarda num portão diferente. 
+Mas você deve decidir que o fracasso inicial tornam esses 
+testes mais difíceis de funcionar. 
+ 
+TESTES DE HABILIDADE 
+Habilidade 
+Usada para... 
+Exemplos de Usos 
+Força 
+Força física e atletismo 
+Derrubar uma porta, mover um pedregulho, usar uma cavilha para calçar uma porta 
+fechada 
+Destreza 
+Agilidade, reflexos e equilíbrio 
+Passar despercebido por um guarda, andar por uma borda estreita, se libertar de 
+correntes  
+Constituição 
+Vigor e saúde 
+Aguentar uma maratona, segurar metal quente sem vacilar, vencer uma disputa de 
+bebida 
+Inteligência 
+Memória e razão 
+Lembrar um pouco de conhecimento, reconhecer a significância de uma pista, 
+decifrar uma mensagem criptografada 
+Sabedoria 
+Percepção e força de vontade 
+Ver uma criatura escondida, perceber que alguém está mentindo 
+Carisma 
+Influência social e confiança 
+Persuadir uma criatura de algo, intimidar uma multidão, mentir convincentemente 
+para alguém 
+
+239 
+ 
+TESTES RESISTIDOS 
+Um teste resistido é um tipo de teste de habilidade que 
+coloca duas criaturas uma contra a outra. Use um teste 
+resistido se um personagem tentar algo que ou frustre 
+diretamente ou seja diretamente oposto aos esforços de 
+outra criatura. Em um teste resistido, os testes de 
+habilidade são comparados entre si, ao invés de a um 
+número alvo. 
+Quando você pede um teste resistido, você escolhe a 
+habilidade que cada lado irá usar, decide se ambos os 
+lados usam a mesma habilidade ou se usam habilidades 
+diferentes deveriam se opor entre si. Por exemplo, quando 
+uma criatura tenta se esconder, ela se engaja em um teste 
+resistido de Destreza contra Sabedoria. Mas se duas 
+criaturas fazem uma disputa de braço, ou se uma criatura 
+está segurando uma porta fechada contra a tentativa de 
+abri-la de outra criatura, ambos usam Força. 
+ 
+JOGADAS DE ATAQUE 
+Peça uma jogada de ataque quando um jogador tentar 
+atingir uma criatura ou objeto com um ataque, 
+especialmente quando o ataque poderia ser frustrado pela 
+armadura ou escudo do alvo ou por outro objeto 
+fornecendo cobertura. Você também pode usar jogadas de 
+ataque para resolver atividades não-combativas como 
+uma disputa de arquearia ou um jogo de dardos. 
+ 
+TESTES DE RESISTÊNCIA 
+Um teste de resistência é uma resposta instantânea a um 
+efeito nocivo e, geralmente, nunca é feito por escolha. 
+Uma resistência faz mais sentido quando algo ruim 
+acontece a um personagem e o personagem não tem 
+chance de evitar esse efeito. Um teste de habilidade é algo 
+que um personagem tenta ativamente completar, já um 
+teste de resistência é uma resposta em uma fração de 
+segundo a uma atividade de alguém ou algo. 
+A maior parte do tempo, um teste de resistência entra 
+em jogo quando um efeito – como uma magia, habilidade 
+de monstro ou armadilha – pede por ele, dizendo a você 
+que tipo de teste de resistência está envolvido e 
+fornecendo a CD para ele. 
+Outras vezes, uma situação acontece que claramente 
+pede por um teste de resistência, especialmente quando 
+um personagem é alvo de um efeito nocivo que não pode 
+ser evitado por uma armadura ou um escudo. Cabe a você 
+decidir qual valor de habilidade está envolvida. A tabela 
+Testes de Resistência oferece sugestões.  
+ 
+TESTE DE INTELIGÊNCIA X TESTE DE SABEDORIA 
+Se você estiver em dúvida entre pedir por um teste de 
+Inteligência ou de Sabedoria para determinar se um personagem 
+percebe algo, pense nisso em termos de o que um valor muito 
+alto ou muito baixo nessas duas habilidades significaria. 
+Um personagem com Sabedoria alta, mas Inteligência baixa 
+está ciente do que o rodeia, mas tem dificuldade em interpretar 
+o que elas significam. O personagem pode perceber que uma 
+seção da parede é limpa e empoeirada comparada com as 
+outras, mas ele não faria necessariamente a dedução que existe 
+uma porta secreta ali. 
+Em contraste, um personagem com Inteligência alta e 
+Sabedoria baixa provavelmente é esquecido mas astuto. O 
+personagem poderia não perceber a seção limpa da parede mas, 
+se perguntado sobre, ele imediatamente deduziria o porquê de 
+estar limpa. 
+Testes de Sabedoria permitem que os personagens percebam 
+o que está a sua volta (a parede está limpa), enquanto que testes 
+de Inteligência respondem o porquê das coisas estarem do jeito 
+que estão (provavelmente existe uma porta secreta ali). 
+TESTES DE RESISTÊNCIA 
+Habilidade 
+Usado para... 
+Força 
+Opor-se a uma força que poderia mover ou 
+prender você fisicamente 
+Destreza 
+Esquivar-se do caminho do perigo 
+Constituição 
+Resistir uma doença, veneno ou perigo que 
+esgote a vitalidade 
+Inteligência 
+Desacreditar de certas ilusões e resistir 
+ataques mentais que possam ser refutados 
+com lógica, memória aguçada ou ambos 
+Sabedoria 
+Resistir efeitos que enfeitiçam, amedrontam 
+ou, no mais, atacam sua força de vontade 
+Carisma 
+Resistir efeitos, como possessão, que poderiam 
+subordinar sua personalidade ou jogar você em 
+outro plano de existência 
+ 
+CLASSE DE DIFICULDADE 
+É seu trabalho estabelecer a Classe de Dificuldade para 
+um teste de habilidade ou teste de resistência quando 
+uma regra ou uma aventura não lhe confere uma. Às 
+vezes, você irá até querer mudar as CDs estabelecidas. 
+Quando o fizer, pense no quão difícil a tarefa é e então 
+escolha a CD associada com a tabela CDs Típicas. 
+ 
+CDS TÍPICAS 
+Tarefa 
+CD 
+ 
+Tarefa 
+CD 
+Muito fácil 
+5 
+ 
+Difícil 
+20 
+Fácil 
+10 
+ 
+Muito difícil 
+25 
+Moderada 
+15 
+ 
+Quase impossível 
+30 
+ 
+O valor associado com essas categorias de dificuldade 
+são fáceis de guardar na cabeça, assim você não precisa 
+buscar a referência no livro cada vez que decidir por uma 
+CD. Aqui estão algumas dicas para usar as categorias de 
+CD na mesa de jogo. 
+Se você decidir que um teste de habilidade é 
+necessário, então, provavelmente a tarefa em questão não 
+é uma muito fácil. A maioria das pessoas consegue 
+completar uma tarefa de CD 5 com pouca chance de 
+fracasso. A não ser que as circunstâncias sejam incomuns, 
+deixe os personagens obterem êxito em tal tarefa sem 
+fazer um teste. 
+Então, pergunte a si mesmo, “A dificuldade dessa 
+tarefa é fácil, moderada ou difícil?” Caso as únicas CDs 
+que você sempre use sejam 10, 15 e 20, seu jogo correrá 
+bem. Tenha em mente que um personagem com um 10 em 
+um teste associado e sem nenhuma proficiência irá obter 
+sucesso em uma tarefa fácil por volta de 50 por cento das 
+vezes. Uma tarefa moderada requer um valor maior ou 
+proficiência para obter sucesso, já uma tarefa difícil 
+geralmente exigirá ambos. Uma alta dose de sorte no d20 
+também não machuca. 
+Se você se pegar pensando, “Essa tarefa é 
+excepcionalmente difícil”, você poderá usar uma CD 
+maior, mas faça isso com cuidado e considere o nível dos 
+personagens. Uma tarefa com CD 25 é muito difícil para 
+personagens de nível baixo completar, mas ela se torna 
+mais razoável do 10° nível em diante. Um teste com CD 
+30 é quase impossível para a maioria dos personagens 
+de baixo nível. Um personagem de 20° nível com 
+proficiência e um valor de habilidade relevante de 20, 
+ainda precisa de um 19 ou 20 na rolagem de dado para 
+obter êxito em uma tarefa com essa dificuldade. 
+ 
+ 
+ 
+
+240 
+ 
+VARIAÇÃO: SUCESSO AUTOMÁTICO 
+Às vezes, a aleatoriedade de uma jogada de d20 leva a 
+resultados ridículos. Digamos que uma porta requer um 
+sucesso num teste de Força CD 15 para ser derrubada. 
+Um guerreiro de Força 20 poderia se chocar impotente 
+contra a porta devido a rolagens de dados ruins. 
+Enquanto isso, um ladino com Força 10 rola um 20 e 
+arranca a porta de suas dobradiças. 
+Se tais resultados incomodarem você, considere 
+permitir sucessos automáticos em certos testes. Sob essa 
+regra opcional, um personagem obtém sucesso automático 
+em qualquer teste com CD menor que ou igual ao valor de 
+habilidade relevante menos 5. Então, no exemplo acima, o 
+guerreiro derrubaria automaticamente a porta. Essa 
+regra não se aplica a testes resistidos, testes de 
+resistência ou jogadas de ataque. 
+Ter proficiência em uma perícia ou ferramenta 
+também poderia conceder sucesso automático. Se o bônus 
+de proficiência de um personagem se aplicar ao seu teste 
+de habilidade, o personagem obtém sucesso 
+automaticamente caso a CD seja 10 ou menor. Caso esse 
+personagem seja de 11° nível ou superior, o teste é bem 
+sucedido se a CD for 15 ou menor. 
+O lado negativo de toda essa abordagem é a 
+previsibilidade. Por exemplo, quando o valor de 
+habilidade de um personagem chegar a 20, testes com CD 
+15 ou menos usando essa habilidade tornam-se sucessos 
+automáticos. Jogadores espertos irão, então, sempre 
+combinar o personagem com o valor de habilidade mais 
+alto com esses testes. Se você deseja que haja algum risco 
+de falha, você precisa definir CDs maiores. Fazer isso, no 
+entanto, pode agravar o problema que você está tentando 
+resolver: maiores CDs requerem maiores rolagens de 
+dados e, portanto, contam ainda mais com a sorte. 
+ 
+PROFICIÊNCIA 
+Quando você solicita que um jogador faça um teste de 
+habilidade, considere se uma proficiência em perícia ou 
+ferramenta deveria se aplicar a ele. O jogador também 
+pode perguntar a você se uma proficiência em particular 
+se aplica. 
+Uma forma de pensar nessa questão é considerar se 
+um personagem poderia se tornar melhor em uma tarefa 
+em particular através de treinamento e prática. Se a 
+resposta for não, não há problema em dizer que nenhuma 
+proficiência se aplica. Mas se a resposta for sim, atribua 
+uma proficiência em perícia ou ferramenta apropriada 
+que reflita esse treinamento e prática. 
+ 
+PERÍCIAS 
+Como descrito no Livro do Jogador, uma proficiência em 
+perícia representa o foco de um personagem em um 
+aspecto de uma habilidade. Entre todas as coisas que o 
+valor de Destreza de um personagem descreve, o 
+personagem poderia ser particularmente especializado em 
+se esgueirar, refletido na proficiência na perícia 
+Furtividade. Quando essa perícia é usada para um teste 
+de habilidade, ela geralmente é usada com Destreza. 
+Sob certas circunstâncias, você pode decidir que a 
+proficiência do personagem em uma perícia se aplique a 
+um teste de habilidade diferente. Por exemplo, você 
+poderia decidir que um personagem forçado a nadar de 
+uma ilha para o continente deveria ser bem sucedido em 
+um teste de Constituição (ao invés de um teste de Força) 
+devido à distância envolvida. O personagem é proficiente 
+na perícia Atletismo, que envolve natação, então, você 
+poderia permitir que o bônus de proficiência do 
+personagem se aplique nesse teste de habilidade. De fato, 
+você está pedindo um teste de Constituição (Atletismo), 
+ao invés de um teste de Força (Atletismo). 
+Frequentemente, os jogadores perguntarão se podem 
+aplicar a proficiência em uma perícia a um teste de 
+habilidade. Se um jogador puder dar uma boa 
+justificativa do motivo do treinamento e aptidão do 
+personagem em uma perícia deveria se aplicar ao teste, 
+vá em frente e permita, recompensando o pensamento 
+criativo do jogador. 
+ 
+FERRAMENTAS 
+Ter proficiência com uma ferramenta permite que você 
+aplique seu bônus de proficiência em testes de habilidade 
+que você fizer usando essa ferramenta. Por exemplo, um 
+personagem proficiente em ferramentas de carpinteiro 
+pode aplicar seu bônus de proficiência em testes de 
+Destreza para construir uma flauta de madeira, um teste 
+de Inteligência para construir uma porta secreta de 
+madeira ou um teste de Força para construir um trabuco 
+funcional. Porém, o bônus de proficiência não se aplicaria 
+a um teste de habilidade feito para identificar construções 
+de madeira inseguras ou para discernir a origem de um 
+item construído, já que nenhum desses testes requer o 
+uso de ferramentas. 
+ 
+TESTES DE RESISTÊNCIA E JOGADAS DE ATAQUE 
+Os personagens ou são proficientes em um teste de 
+resistência ou ataque, ou não são. O bônus sempre se 
+aplica se um personagem for proficiente. 
+ 
+VANTAGEM E DESVANTAGEM 
+Vantagem e desvantagem estão entre as ferramentas 
+mais úteis da sua caixa de ferramentas de Mestre. Elas 
+refletem circunstâncias temporárias que podem afetar as 
+chances de um personagem obter sucesso ou fracasso em 
+uma tarefa. Vantagem também é uma ótima forma de 
+recompensar um jogador que se mostre criatividade 
+excepcional em jogo. 
+Os personagens, frequentemente, ganham vantagem 
+ou desvantagem através do uso de habilidades especiais, 
+ações, magias ou outras características de suas classes ou 
+antecedentes. Em outros casos, você decide se uma 
+circunstância influencia uma jogada em um direção ou 
+outra, e você concede vantagem ou impõe desvantagem, 
+como resultado. 
+Considere conceder vantagem quando... 
+ Circunstância não relacionadas com as capacidades 
+inerentes de uma criatura forneçam a ela uma brecha. 
+ Algum aspecto do ambiente contribui para as chances 
+de sucesso do personagem. 
+ Um jogador mostra criatividade excepcional ou astúcia 
+na tentativa de descrever uma tarefa. 
+ Ações anteriores (realizadas pelo personagem 
+realizando a tentativa ou por outra criatura) 
+aumentam as chances de sucesso. 
+Considere impor desvantagem quando... 
+ Circunstâncias impedem o sucesso de alguma forma. 
+ Algum aspecto do ambiente torna o sucesso menos 
+provável (considerando que o aspecto já não tenha 
+imposto uma penalidade à jogada sendo feita). 
+ Um elemento do plano ou descrição de uma ação torna 
+o sucesso menos provável. 
+
+241 
+ 
+Devido a vantagem e desvantagem se anularem, não é 
+necessário monitorar quantas circunstâncias pesam para 
+ambos os lados. 
+Por exemplo, imagine que um mago está correndo pelo 
+corredor de uma masmorra para escapar de um 
+observador. Na esquina a frente, dois ogros estão 
+esperando. O mago ouvi os ogros preparados para 
+embosca-lo? Você olha para o valor de Sabedoria 
+(Percepção) passivo do mago e considera todos os fatores 
+que ponderam nisso. 
+O mago está correndo, não está prestando atenção ao 
+que está à frente. Isso impõe desvantagem no teste de 
+habilidade do mago. Porém, os ogros estão preparando 
+uma armadilha levadiça e fazendo muito barulho com a 
+corrente, que poderia conceder vantagem ao teste do 
+mago. Como resultado, o personagem não tem nem 
+vantagem nem desvantagem no teste de Sabedoria e você 
+não precisa considerar quaisquer fatores adicionais. 
+Encontros passados com uma emboscada de ogros, o fato 
+dos ouvidos do mago ainda estarem zumbindo devido a 
+magia onda trovejante conjurada no observador, o nível de 
+ruído geral da masmorra – nenhum desses importa mais. 
+Todos se cancelam. 
+ 
+INSPIRAÇÃO 
+Conceder inspiração é uma forma eficiente de encorajar a 
+interpretação e tomada de riscos. Como explicado no 
+Livro do Jogador, ter inspiração dá a um personagem um 
+benefício óbvio: ser capaz de ganhar vantagem em um 
+teste de habilidade, jogada de ataque ou teste de 
+resistência. Lembre-se que um personagem não pode ter 
+mais de uma inspiração por vez. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CONCEDENDO INSPIRAÇÃO 
+Pense na inspiração como um tempero que você pode usar 
+para aprimorar sua campanha. Alguns Mestres abstém-se 
+de usar inspiração, enquanto outros adotam-na como uma 
+parte essencial do jogo. Se você tirou algo dessa seção, 
+lembre-se dessa regra de ouro: inspiração poderia deixar o 
+jogo mais divertido para todos. Conceda inspiração 
+quando os jogadores fizerem ações que deixem o jogo mais 
+excitante, divertido e memorável. 
+Como uma regra geral, tente conceder inspiração para 
+cada jogador aproximadamente uma vez por sessão de 
+jogo. Com o tempo, você pode querer conceder inspiração 
+com mais ou menos frequência, a um ritmo que funcione 
+melhor na sua mesa. Você poderia usar o mesmo ritmo 
+por toda sua carreira mestrando, ou deveria mudar isso 
+em cada campanha. 
+Oferecer inspiração como recompensa encoraja certos 
+tipos de comportamento nos seus jogadores. Pense no seu 
+estilo como Mestre e as preferências do seu grupo. O que 
+ajuda a deixar o jogo mais divertido para seu grupo? 
+Quais tipos de ações encaixam-se no seu estilo ou gênero 
+de campanha? Suas respostas a essas perguntas ajudam 
+a determinar quando você concede inspiração. 
+Interpretação. Use inspiração para recompensar 
+interpretação é uma boa forma de começar para a maioria 
+dos grupos. Recompense um jogador com inspiração 
+quando esse jogador fizer seu personagem fazer algo que 
+seja coerente com o traços de personalidade, fraqueza e 
+vínculo do personagem. A ação do personagem deveria ser 
+notável de alguma forma. Ela deve levar a história 
+adiante, impulsionar os aventureiros para o perigo ou 
+fazer todos na mesa rirem. Na essência, você recompensa 
+o jogador por interpretar de um jeito que deixe o jogo 
+mais divertido para todos. 
+Leve em conta o estilo de interpretação de cada 
+jogador e tente não favorecer um estilo em detrimento dos 
+outros. Por exemplo, Allison pode ficar à vontade falando 
+com sotaque e adotando os maneirismos do seu 
+personagem, mas Paul sente-se constrangido quando 
+tenta atuar e prefere descrever as atitudes e ações do seu 
+personagem. Nenhum estilo é melhor que o outro. 
+Inspiração encoraja os jogadores a tomar parte e se 
+esforçar e, recompensa-la de forma justa torna o jogo 
+melhor para todos. 
+Heroísmo. Você pode usar inspiração para encorajar 
+os personagens do jogadores a se arriscarem. Um 
+guerreiro normalmente talvez não se jogasse de uma 
+sacada para aterrissar no meio de um bando de carniçais 
+famintos, mas você pode recompensar a manobra corajosa 
+do personagem com inspiração. Tal recompensa diz aos 
+jogadores que você quer que eles adotem ações 
+audaciosas. 
+Essa abordagem é ótima para campanhas que 
+enfatizam ações cheias de heroísmo. Para tais 
+campanhas, considere permitir que a inspiração seja 
+gasta após uma rolagem de d20, ao invés de antes. Essa 
+abordagem torna a inspiração em um amortecedor contra 
+o fracasso – e uma garantia que ela aparecerá em jogo 
+apenas quando um jogador confrontar um fracasso 
+diretamente. Tal garantia deixa táticas arriscadas menos 
+ousadas. 
+Uma Recompensa pela Vitória. Alguns Mestres 
+preferem ter um papel imparcial em suas campanhas. A 
+inspiração normalmente requer que o julgamento do 
+Mestre para concede-la, o que pode ir contra seu estilo 
+caso prefira uma campanha onde você deixa os dados 
+determinarem a maioria dos resultados. Se esse é seu 
+
+242 
+ 
+estilo, considere usar inspiração como uma recompensa 
+quando os personagens completam um objetivo ou vitória 
+importante, representando o surto de confiança e energia. 
+Sob esse modelo, conceda a todo o grupo inspiração se 
+os personagens conseguirem derrotar um oponente 
+poderoso, executar um plano astuto para alcançar um 
+objetivo ou, de alguma forma, transpor um obstáculo 
+complicado na campanha. 
+Emulação de Gênero. Inspiração é uma ferramenta 
+útil para reforçar as convenções de um gênero específico. 
+Sob essa abordagem, pense nos temas de um gênero como 
+traços de personalidade, defeitos e vínculos que podem se 
+aplicar a qualquer das aventuras. Por exemplo, em uma 
+campanha inspirada em filmes noir, os personagens 
+poderiam ter um defeito adicional: “Eu não resisto a 
+ajudar uma pessoa que eu ache atraente, independente 
+dos alertas sobre ela não ser nada além de problemas.” Se 
+os personagens concordarem em ajudar uma nobre 
+suspeita mas sedutora e por isso se meterem em uma 
+rede de intrigas e traição, recompense-os com inspiração. 
+Da mesma forma, personagens em uma história de 
+terror geralmente não conseguem ajudar ao passar uma 
+noite em uma casa assombrada para aprender seus 
+segredos. Eles provavelmente também irão sair sozinhos 
+quando não deveriam. Se o grupo se dividir, considere dar 
+a cada personagem inspiração. 
+Uma pessoa sensível deveria evitar as intrigas da 
+nobre e a casa assombrada, mas em filmes noir ou de 
+terror não estaremos lidando com pessoas sensíveis; 
+estamos lidando com protagonistas em um tipo de 
+história específico. Para que essa abordagem funcione, 
+crie uma lista das principais convenções do seu gênero e 
+compartilhe com os jogadores. Antes da campanha 
+começar, fala sobre a lista para garantir que seu grupo 
+está de acordo para aderir a essas convenções. 
+Jogadores e Inspiração. Lembre-se que um jogador 
+com inspiração pode concede-la para outro jogador. 
+Alguns grupos até gostam de tratar a inspiração como um 
+recurso do grupo, decidindo coletivamente quando gasta-
+la em uma jogada. É melhor deixar os jogadores 
+concederem sua inspiração quando acharem apropriado, 
+mas sinta-se à vontade para dizer a eles para seguirem 
+determinadas orientações, especialmente se você estiver 
+tentando reforçar convenções de um certo gênero. 
+ 
+QUANDO CONCEDER INSPIRAÇÃO? 
+Considere a distribuição de suas recompensas de 
+inspiração. Alguns Mestres gostam de conceder 
+inspiração em resposta a uma ação. Outros Mestres 
+gostam de encorajar ações específicas ao oferecer 
+inspiração enquanto um jogador está considerando as 
+opções. Ambas abordagens tem seus pontos fortes e 
+fracos. 
+Esperar até depois da ação ser escolhida preserva o 
+fluxo de jogo, mas também significa que os jogadores não 
+saberão se suas decisões irão conceder inspiração a eles. 
+Isso também significa que o jogador não pode gastar a 
+inspiração na ação em que a ganhou, a não ser que você 
+permita que o jogador gaste-a retroativamente, ou seja 
+rápido o suficiente para concede-la antes de qualquer 
+jogada ser feita. Essa abordagem funciona melhor para 
+grupos que querem se focar na imersão e atuação do 
+jogador, onde o Mestre volta atrás e dá aos jogadores mais 
+liberdade de fazerem o que quiserem. 
+Dizer a um jogador que uma ação irá conceder 
+inspiração fornece clareza, mas isso pode fazer com que 
+ele sinta que você está manipulando os jogadores ou 
+fazendo escolhas por eles. Oferecer inspiração antes de 
+uma ação funcionar funciona perfeitamente em grupos 
+que sentem-se confortáveis com um ênfase na emulação 
+de gênero e narrativa em grupo, onde a liberdade do 
+personagem não é mais importante que criar uma conto 
+convincente juntos. 
+Comece concedendo inspiração após uma ação, 
+especialmente para sua primeira campanha ou quando 
+estiver jogando com um grupo novo. Essa abordagem é, no 
+mínimo, interruptora para o fluxo de jogo e evita que os 
+jogadores sentam que você está manipulando-os. 
+ 
+MONITORANDO INSPIRAÇÃO 
+Um jogador geralmente anota na ficha de personagem se 
+ele tem inspiração, ou você pode usar fichas de pôquer ou 
+alguma outra ficha. Alternativamente, você pode 
+distribuir d20s especiais para representar inspiração. 
+Quando um jogador gasta inspiração, ele rola o dado e 
+então o devolve. Se o jogador, ao invés, der a inspiração 
+para outra pessoa, o d20 pode ir para essa pessoa. 
+ 
+IGNORANDO INSPIRAÇÃO 
+Inspiração pode não funcionar para sua campanha. 
+Alguns Mestres sentem que ela adiciona uma camada de 
+pensamento de metajogo e outros que o heroísmo, 
+interpretação e outras partes do jogo são a recompensa 
+em si, não precisando de incentivos como inspiração. 
+Se você escolher ignorar inspiração, diga aos jogadores 
+que sua campanha é uma onde você deixa o dado ficar 
+onde deve. É uma boa opção para campanhas de valentia 
+ou para as que o Mestre se foca em fazer um papel 
+imparcial como árbitro de regras. 
+ 
+VARIAÇÃO: APENAS JOGADORES CONCEDEM 
+INSPIRAÇÃO 
+Como Mestre, você tem muito para monitorar durante o 
+jogo. Às vezes, você pode perder o rastro de inspiração e 
+esquecer de concede-la. Como uma variação de regra, você 
+pode permitir que seus jogadores lidem com a premiação 
+de inspiração sozinhos. Durante cada sessão, cada jogador 
+pode conceder inspiração a outro jogador. Um jogador 
+segue quaisquer orientações que o grupo decida para 
+conceder inspiração. 
+Essa abordagem deixa a sua vida mais fácil e também 
+dá aos jogadores a chance de saudar uns aos outros pelo 
+bom jogo. Você ainda precisa se certificar de que a 
+inspiração está sendo concedida justamente. 
+Essa abordagem funciona melhor com grupos que 
+sejam focados em história. Ela cai por terra se os 
+jogadores apenas manipularem-na para ganhar vantagem 
+em situações decisivas, sem ganhar inspiração através de 
+boa interpretação ou qualquer outro critério que o grupo 
+tenha estabelecido. 
+Nessa variação, você também pode permitir que cada 
+jogador conceda inspiração mais de uma vez por sessão. 
+Se o fizer, a primeira vez que um jogador conceder 
+inspiração em uma sessão é de graça. Quando esse 
+jogador concede-la posteriormente na mesma sessão, você 
+ganha inspiração que você pode gastar para dar 
+vantagem a qualquer inimigo dos personagens dos 
+jogadores. Não existe limite para o número de inspirações 
+que você pode ganhar dessa forma, e a inspiração não 
+gasta é levada de uma sessão para a seguinte. 
+ 
+ 
+ 
+

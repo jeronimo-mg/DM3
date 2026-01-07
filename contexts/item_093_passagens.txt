@@ -1,0 +1,159 @@
+Title: Passagens....................................................................
+Pages: 291-291
+
+291 
+ 
+APÊNDICE A: MASMORRAS ALEATÓRIAS 
+STE APÊNDICE AJUDA VOCÊ A CRIAR UMA 
+masmorra rapidamente. As tabelas funcionam 
+de forma interativa. Primeiro, role uma área 
+inicial, então role para determinar as 
+passagens e portas encontradas na área. Uma  
+vez tendo as passagens e portas iniciais, determine o local 
+e natureza das passagens, câmaras e escadas 
+subsequentes, assim por diante – cada uma gerada por 
+rolagens em tabelas diferentes. 
+Seguir essas instruções pode levar a extensos 
+complexos que preenchem mais de uma única folha de 
+papel quadriculado. Se uma característica exceder as 
+margens de uma página, reduza-a. Um corredor pode 
+fazer uma curva ou chegar a um beco sem saída na borda 
+do mapa, ou você pode fazer uma câmara menor para 
+encaixar no espaço vazio. 
+Alternativamente, você pode decidir que as passagens 
+que levam para fora da borda do mapa são entradas 
+adicionais da masmorra. Escadas, veios e outras 
+características que normalmente poderiam levar a níveis 
+que você não planejou no mapa podem servir a um 
+propósito similar. 
+ 
+ÁREA INICIAL 
+A tabela Área Inicial produz uma câmara ou um conjunto 
+de corredores na entrada da sua masmorra. Quando rolar 
+para uma área inicial aleatória, escolha uma das portas 
+ou passagens levando para a área inicial como a entrada 
+da masmorra como um todo. 
+Quando tiver escolhido a entrada, role na tabela 
+apropriada para cada passagem ou porta levando para 
+fora da área inicial. Cada passagem se estende 3 metros 
+além da área inicial. Após esse ponto, verifique na tabela 
+Passagem para cada passagem para determinar o que 
+existe além. Use a tabela Atrás de uma Porta para 
+determinar o que existe atrás de portas e portas secretas. 
+ 
+ÁREA INICIAL  
+d10 Configuração 
+1 
+Quadrada, 6 x 6 m; passagem em cada parede 
+2 
+Quadrada, 6 x 6 m; porta em duas paredes, passagem na 
+terceira parede 
+3 
+Quadrada, 12 x 12 m; porta em três paredes 
+4 
+Retangular, 24 x 6 m, com fileiras de colunas no meio; 
+duas passagens levando para cada parede longa, portas 
+em cada parede curta 
+5 
+Retangular, 6 x 12 m; passagem em cada parede 
+6 
+Circular, 12 m de diâmetro; uma passagem em cada 
+direção cardinal 
+7 
+Circular, 12 m de diâmetro; uma passagem em cada 
+direção cardinal; poço no meio da sala (pode levar para o 
+nível inferior) 
+8 
+Quadrada, 6 x 6 m; porta em duas paredes, passagem na 
+terceira parede, porta secreta na quarta parede 
+9 
+Passagem, 3 m de largura; interseção em T 
+10 
+Passagem, 3 m de largura; interseção de quatro vias 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PASSAGENS 
+Quando estiver gerando passagens e corredores, role na 
+tabela Passagem diversas vezes, estendendo o 
+comprimento e ramificações de qualquer passagem aberta 
+no mapa até você chegar a uma porta ou câmara. 
+Sempre que você criar uma nova passagem, role para 
+determinar seu comprimento. Se a passagem se ramificar 
+em outra passagem, role um d12 na tabela Largura da 
+Passagem. Se ela chegar a uma câmara, role um d20 
+nessa tabela, mas a largura da passagem deve ser pelo 
+menos 1,5 metros menor que a dimensão mais longa da 
+câmara. 
+ 
+PASSAGEM  
+d20 
+Detalhe 
+1–2 
+Linha reta de 9 m, sem portas ou passagens laterais 
+3 
+Linha reta de 6 m, porta à direita, então 3 m adicionais 
+à frente 
+4 
+Linha reta de 6 m, porta à esquerda, então 3 m 
+adicionais à frente 
+5 
+Linha reta de 6 m; passagem termina em uma porta 
+6–7 
+Linha reta de 6 m, passagem lateral à direita, então 3 m 
+adicionais à frente 
+8–9 
+Linha reta de 6 m, passagem lateral à esquerda, então   
+3 m adicionais à frente 
+10 
+Linha reta de 6 m, chega a um beco sem saída, 10 por 
+cento de chance de ter uma porta secreta 
+11–12 Linha reta de 6 m, então a passagem vira à direita e 
+continua por 3 m 
+13–14 Linha reta de 6 m, então a passagem vira à esquerda e 
+continua por 3 m 
+15–19 Câmara (role na tabela Câmara) 
+20 
+Escadas* (role na tabela Escadas) 
+* A existência de escadas pressupõe uma masmorra com mais de 
+um nível. Se você não quer uma masmorra multinível, role 
+novamente esse resultado, use as escadas como uma entrada 
+alternativa, ou substitua-a com outra característica, à sua escolha. 
+ 
+LARGURA DA PASSAGEM  
+d12/d20 Largura 
+1–2 
+1,5 m 
+3–12 
+3 m 
+13–14 
+6 m 
+15–16 
+9 m 
+17 
+12 m, com fileira de colunas embaixo do meio 
+18 
+12 m, com fileira dupla de colunas 
+19 
+12 m de largura, 6 m de altura 
+20 
+12 m de largura, 6 m de altura, galeria de 3 m acima 
+do solo dá acesso ao nível acima 
+ 
+PORTAS 
+Sempre que uma tabela rolada indicar uma porta, role na 
+tabela Tipo de Porta para determinar sua natureza, 
+depois role na tabela Atrás da Porta para ver o que existe 
+do outro lado dela. Se uma porta estiver barrada, você 
+decide qual lado da porta está barrado. Portas 
+destrancadas também podem estar emperradas, ao seu 
+critério. Veja o capítulo 5, “Ambientes de Aventura”, para 
+informações sobre portas e portas levadiças. 
+ 
+ 
+ 
+

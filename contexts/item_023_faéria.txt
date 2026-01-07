@@ -1,0 +1,302 @@
+Title: Faéria...........................................................................
+Pages: 49-50
+
+ 
+49 
+ 
+CORTINAS ETÉREAS 
+d8 
+Plano 
+Cor da Cortina 
+1 
+Plano Material 
+Turquesa brilhante 
+2 
+Umbra 
+Cinza escuro 
+3 
+Faéria 
+Branco opalescente 
+4 
+Plano do Ar 
+Azul claro 
+5 
+Plano da Terra 
+Marrom avermelhado 
+6 
+Plano do Fogo 
+Laranja 
+7 
+Plano da Água 
+Verde 
+8 
+Caos Elemental 
+Redemoinho de cores misturadas  
+ 
+Viajar através da Profundeza Etérea para ir de um 
+plano para outro é diferente de uma viagem física. A 
+distância é insignificante, no entanto, os viajantes sentem 
+como se eles pudessem se mover por um simples ato de 
+vontade, é impossível medir a velocidade e é difícil medir 
+a passagem de tempo. Uma viagem entre planos através 
+da Profundeza Etérea leva 1d10 x 10 horas, 
+independentemente da origem e do destino. Em combate, 
+no entanto, considere que as criaturas se movem com seu 
+deslocamento normal. 
+ 
+CICLONES DE ÉTER 
+Um ciclone de éter é uma coluna serpentina que gira 
+através do plano. O ciclone aparece abruptamente, 
+distorcendo e arrancando formas etéreas no seu caminho 
+e carregando os detritos por quilômetros. Os viajantes 
+com um valor de Sabedoria (Percepção) passiva 15 ou 
+maior recebem 1d4 rodada de aviso através de um 
+zumbido profundo na matéria etérea. Os viajantes que 
+não conseguirem alcançarem uma cortina ou portal que 
+leve para outro lugar sofrem o efeito do ciclone. Role um 
+d20 e consulte a tabela Ciclone de Éter para determinar o 
+efeito em todas as criaturas próximas. 
+ 
+CICLONE DE ÉTER 
+d20 
+Efeito 
+1–12 
+Jornada estendida 
+13–19 
+Soprado para a Fronteira Etérea de um plano aleatório 
+(role na tabela Cortinas Etéreas) 
+20 
+Enviado para o Plano Astral 
+ 
+O efeito mais comum de um ciclone de éter é estender 
+a duração de uma jornada. Cada personagem em um 
+grupo viajando juntos deve realizar um teste de 
+resistência de Carisma CD 15. Se pelo menos metade do 
+grupo passar, a viagem é atrasada em 1d10 horas. Do 
+contrário, o tempo de jornada dobra. Com menos 
+frequência, um grupo é soprado para a Fronteira Etérea 
+de um plano aleatório. Raramente, o ciclone rasga um 
+buraco no tecido do plano e arremessa o grupo no Plano 
+Astral.  
+ 
+ENCONTROS NO PLANO ETÉREO 
+A maioria dos encontros na Fronteira Etérea são com 
+criaturas no Plano Material que sentem ou cujas 
+habilidades se estendem para o Plano Etéreo (aranhas 
+interplanares, por exemplo). Os fantasmas também se 
+movem livremente entre os Planos Etéreo e Material. 
+Na Profundeza Etérea, a maioria dos encontros são 
+com outros viajantes, especialmente os dos Planos 
+Interiores (como elementais, génios e salamandras), 
+assim como celestiais, corruptores e fadas ocasionais. 
+ 
+FAÉRIA 
+Entrar no portal é como entrar em um banho morno, 
+apesar do frio não desaparecer do ar. No começo, tudo está 
+abafado – o rugido do rio em torno das rochas abaixo, o 
+coaxar de sapos e o canto de grilos nas margens, o 
+alvoroço noturno da cidade atrás dele.... Um tempo depois, 
+o mundo irrompe em vida vibrante. Sapos e pássaros 
+noturnos cantam em coro; o ar é lavado com cheiro de 
+outono; a luz da lua pinta as flores de azul, prata e violeta 
+iridescentes; e o correr do rio torna-se uma complexa 
+sinfonia. 
+–James Wyatt, Juramento de Vigilância 
+ 
+Faéria, também chamada de Plano das Fadas, é uma 
+terra de luz tênue e maravilhas, um local de música e 
+morte. É um reino de crepúsculo eterno, com luzes 
+feéricas cintilantes balançando na brisa gentil e de vaga-
+lumes gordos zumbindo através de bosques e campos. O 
+céu é aceso com cores desbotadas de um sol sempre 
+poente, que nunca se põe realmente (ou nasce com esse 
+propósito); ele permanece parado, sombrio e baixo no céu. 
+Longe das áreas colonizadas governadas pelas fadas 
+luminosas que compõem a Corte do Verão, a terra é um 
+emaranhado de ganhos com espinhos afiados e pântanos 
+xaroposos – território perfeito para as fadas sombrias 
+caçarem suas presas. 
+Faéria existe em paralelo ao Plano Material, uma 
+dimensão alternativa que ocupa o mesmo espaço 
+cosmológico. A paisagem de Faéria imita o mundo natural 
+mas transforma suas características em formas 
+espetaculares. Onde existe um vulcão no Plano Material, 
+uma montanha coberta por cristais imensos que brilham 
+com torres de fogo interno estarão em Faéria. Um rio 
+longo e lamacento no Plano Material poderia ser ecoado 
+como um límpido e sinuoso riacho de grande beleza. Um 
+brejo poderia ser refletido como um vasto pântano negro 
+de caráter sinistro. E entrar em Faéria através de ruínas 
+antigas no Plano Material poderia colocar um viajante às 
+portas do castelo de uma arquifada. 
+Faéria é habitada por criaturas silvestres, como elfos, 
+dríades, sátiros, pixies e sprites, assim como por 
+centauros e criaturas mágicas como cães teleportadores, 
+dragões-fada, entes e unicórnios. As regiões mais 
+sombrias desse plano são lar de criaturas malévolas como 
+bruxas, infectados, goblins, ogros e gigantes. 
+ 
+AS FADAS LUMINOSAS E SOMBRIAS 
+Duas rainhas detém a corte em Faéria e a maioria das fadas 
+devem fidelidade a uma ou a outra. Rainha Titania e sua Corte do 
+Verão governam as fadas luminosas, e a Rainha do Ar e das 
+Trevas, governante da Corte Crepuscular, governa as fadas 
+sombrias.  
+Luminosas e Sombrias não estão diretamente relacionadas 
+com bem e mal, apesar de muitos mortais pensarem assim. 
+Muitas fadas luminosas são boas e muitas fadas sombrias são 
+más, mas a oposição de umas contra as outras decorre da 
+rivalidade invejosa de suas rainhas, não de conceitos morais 
+abstratos. Habitantes horrendos de Faéria, como os fomoris e as 
+bruxas, quase nunca são membro de qualquer das cortes e fadas 
+de espírito independente rejeitam as cortas inteiramente. As 
+cortes batalha às vezes, mas elas também competem em disputas 
+mais ou menos amigáveis e, até mesmo se aliam de formas 
+rápidas e secretas. 
+ 
+
+50 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ENCRUZILHADAS FEÉRICAS 
+Encruzilhadas feéricas são locais de mistério e beleza no 
+Plano Material que possuem uma simetria quase perfeita 
+com Faéria, criando um portal onde os dois planos se 
+tocam. Um viajante atravessa uma encruzilhada feérica 
+ao entrar em uma clareira, vadear em uma poça, pisar em 
+um círculo de cogumelos ou rastejar por baixo de um 
+tronco de árvore. Para o viajante, é como se ele tivesse 
+simplesmente caminhado para Faéria com um passo. 
+Para um observador, o viajante em um momento está lá, e 
+no outro se foi. 
+Como outros portais entre planos, a maioria das 
+encruzilhadas feéricas abrem-se com raridade. Uma 
+encruzilhada poderia se abrir apenas durante a lua cheia, 
+no raiar de um dia específico ou para alguém que 
+carregue certo tipo de item. Uma encruzilhada feérica 
+pode ser fechada permanentemente se a terra de 
+qualquer dos lados se alterar drasticamente – por 
+exemplo, se um castelo for construído sobre a clareira no 
+Plano Material. 
+ 
+REGRA OPCIONAL: MÁGICA DE FAÉRIA 
+Contos falam de crianças raptadas por criaturas feéricas 
+e arrebatadas para Faéria, voltando para seus pais 
+apenas anos mais tarde, sem envelhecerem um dia e sem 
+lembranças de seus captores ou do reino de onde vieram. 
+De forma similar, os aventureiros que retornam de uma 
+excursão a Faéria frequentemente se assustam quando 
+voltam e descobrem que o tempo fluiu diferentemente no 
+Plano das Fadas e que suas memórias dessa visita estão 
+bagunçadas. Você pode usar essas regras opcionais para 
+refletir a mágica estranha que inunda o plano. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PERDA DE MEMÓRIA 
+Uma criatura que deixe Faéria deve realizar um teste de 
+resistência de Sabedoria CD 10. Criaturas feéricas 
+passam automaticamente nesse teste de resistência, 
+assim como qualquer criatura, como elfos, que possuam o 
+traço Ancestral Feérico. Uma criatura que falhe no teste 
+de resistência não lembrará de nada do tempo que passou 
+em Faéria. Se obtiver sucesso, as memórias da criatura 
+permanecem intactas, mas estão um pouco 
+embaralhadas. Qualquer magia que possa terminar uma 
+maldição pode restaurar as memórias perdidas de uma 
+criatura. 
+ 
+DISTORÇÃO TEMPORAL 
+Enquanto o tempo parece passar normalmente em Faéria, 
+os personagens poderiam passar um dia lá e perceber, 
+após deixarem o plano, que menos ou mais tempo se 
+passou em todos os outros lugares do multiverso. 
+Sempre que uma criatura ou grupo de criatura deixar 
+Faéria após passar pelo menos 1 dia no plano, você pode 
+escolher uma mudança de tempo que funcione melhor 
+para sua campanha, se aplicável, ou rolar na tabela 
+Distorção Temporal de Faéria. A magia desejo pode ser 
+usada para remover o efeito em até dez criaturas. 
+Algumas fadas poderosas possuem habilidades de 
+conceder tais desejos e poderiam fazê-lo caso os 
+beneficiários concordem em se submeterem a magia 
+missão e completar uma busca após a magia desejo ser 
+conjurada. 
+ 
+DISTORÇÃO TEMPORAL DE FAÉRIA 
+d20 
+Resultado 
+ 
+d20 
+Resultado 
+1–2 
+Dias se tornam 
+minutos 
+ 
+14–17 
+Dias se tornam 
+semanas 
+3–6 
+Dias se tornam 
+horas 
+ 
+18–19 
+Dias se tornam 
+meses 
+7–13 
+Nenhuma mudança 
+ 
+20 
+Dias se tornam anos 
+

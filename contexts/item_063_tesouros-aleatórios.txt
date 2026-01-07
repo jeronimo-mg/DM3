@@ -1,0 +1,335 @@
+Title: Tesouros Aleatórios
+Pages: 133-134
+
+133 
+ 
+CAPÍTULO 7: TESOURO
+VENTUREIROS AMBICIONAM MUITAS COISAS, 
+incluindo glória, conhecimento e justiça. Muitos 
+aventureiros também buscam algo mais 
+tangível: fortuna. Fios de correntes douradas, 
+pilhas de moedas de platina, coroas adornadas 
+com pedras preciosas, cetros esmaltados, peças  
+de tecido de seda e poderosos itens mágicos, todos 
+esperando para serem apanhados ou descobertos por 
+intrépidos aventureiros caçadores de tesouros. 
+Este capítulo detalha os itens mágicos e a fixação de 
+tesouros em uma aventura, assim como recompensas 
+especiais que podem ser concedidas ao invés ou em adição 
+a itens mágicos e tesouro mundano. 
+ 
+TIPOS DE TESOURO 
+Os tesouros aparecem em muitas formas. 
+Moedas. O tipo de tesouro mais básico é o dinheiro, 
+incluindo peças de cobre (pc), peças de prata (pp), peças 
+de electro (pe), peças de ouro (po) e peças de platina (pl). 
+Cem moedas de qualquer tipo pesam 1 quilo. 
+Gemas. As gemas são pequenas, leves e facilmente 
+armazenadas, em comparação ao mesmo valor de moedas. 
+Veja a seção “Gemas” para os tipos de pedras, gemas e 
+joias que podem ser encontradas como tesouro. 
+Objetos de Arte. Ídolos feitos de ouro maciço, 
+gargantilhas cravejadas de pedras preciosas, pinturas de 
+reis antigos, prataria cravejada de joias – objetos de arte 
+inclui tudo isso e muito mais. Veja a seção “Objetos de 
+Arte” para os tipos de objetos de arte decorativos e 
+valiosas que podem ser encontradas como tesouro.  
+Itens Mágicos. Os tipos de itens mágicos abrange 
+armaduras, poções, pergaminhos, anéis, bastões, cajados, 
+varinhas, armas e itens maravilhosos. Os itens mágicos 
+também possuem raridades: comum, incomum, raro, 
+muito raro e lendário. 
+Monstros inteligentes frequentemente usam os itens 
+mágicos em sua posse, enquanto que outros podem 
+esconde-los para garantir que eles não se percam ou 
+sejam roubados. Por exemplo, se uma tribo hobgoblin 
+tiver uma espada longa +1 e um jarro de alquimia em sua 
+pilha de tesouro, o senhor da guerra da tribo poderia 
+empunhar a espada, enquanto que o jarro seria mantido 
+em algum local seguro. 
+ 
+TESOURO ALEATÓRIO 
+As páginas a seguir contém tabelas que você pode usar 
+para gerar tesouros aleatórios carregados por monstros, 
+guardados em seus covis ou escondidos de alguma outra 
+forma. A colocação de tesouros fica a seu critério. A chave 
+é ter certeza que os jogadores sintam-se recompensados 
+por jogar e que seus personagens estão sendo 
+recompensados por sobrepujar desafios perigosos. 
+ 
+TABELAS DE TESOURO 
+O tesouro pode ser alocado aleatoriamente baseado no 
+nível de desafio do monstro. Existem tabelas para nível 
+de desafio 0–4, nível de desafio 5–10, nível de desafio 11–
+16 e nível de desafio 17 ou maior. Use essas tabelas para 
+determinar aleatoriamente quanto dinheiro um monstros 
+individual carrega (o equivalente em D&D de troca de 
+dinheiro) ou a quantidade de riqueza encontrada em uma 
+grande pilha de tesouro. 
+USANDO AS TABELAS DE TESOURO INDIVIDUAL 
+Uma tabela de Tesouro Individual ajuda você a 
+determinar aleatoriamente quanto tesouro uma criatura 
+carrega em sua posse. Se um monstro não tiver interesse 
+em acumular tesouro, você pode usar essa tabela para 
+determinar o tesouro casual deixado pelas vítimas do 
+monstro. 
+Use a tabela de Tesouro Individual que corresponde ao 
+nível de desafio do monstro. Role um d100 e leia o 
+resultado indicado para determinar quantas moedas de 
+cada tipo o monstro carrega. A tabela também inclui o 
+resultado médio entre parênteses, caso você queira evitar 
+outra rolagem para poupar tempo. Para determinar a 
+quantidade total de tesouro individual para um grupo de 
+criaturas similares, você pode poupar tempo ao rolar uma 
+vez e multiplicar o resultado pela quantidade de criaturas 
+no grupo. 
+Caso não faça sentido para um monstro carregar uma 
+grande pilha de moedas, você pode converter as moedas 
+em gemas ou objetos de arte de valor equivalente. 
+ 
+USANDO AS TABELAS DE PILHA DE TESOURO  
+Uma tabela de Pilha de Tesouro ajuda você a determinar 
+aleatoriamente o conteúdo de um grande baú de tesouro, 
+a riqueza acumulada por um grande grupo de criaturas 
+(como uma tribo orc ou exército hobgoblin), os pertences 
+de uma única criatura poderosa que adora esconder 
+tesouros (como um dragão), ou a recompensa outorgada 
+para um grupo após completar uma missão para um 
+benfeitor. Você também pode dividir uma pilha de tesouro 
+para que os aventureiros não encontrem ou recebam ele 
+todo de uma vez. 
+Quando estiver determinando o conteúdo de uma pilha 
+de tesouro pertencente a um monstro, use a tabela que 
+corresponde ao nível de desafio desse monstro. Quando 
+rolar para determinar a pilha de tesouro pertencente a 
+um grupo grande de monstros, use o nível de desafio do 
+monstro que lidera o grupo. Se a pilha de tesouro não for 
+de ninguém, use o nível de desafio do monstro que preside 
+a masmorra ou covil que você está lotando. Se o tesouro 
+for um presente de um benfeitor, use o nível de desafio 
+equivalente ao nível médio do grupo. 
+Cada pilha de tesouro contém uma quantidade 
+aleatória de moedas, como mostrado no topo de cada 
+tabela. Role um d100 e consulte a tabela para determinar 
+quantas gemas ou objetos de arte o tesouro possui, se 
+tiver alguma. Use a mesma rolagem para determinar 
+quando o tesouro tiver itens mágicos. 
+Assim como as tabelas de tesouro individual, valores 
+médios são dados entre parênteses. Você pode usar um 
+valor médio ao invés de rolar o dado para poupar tempo. 
+Se uma pilha de tesouro parecer muito pouco, você 
+pode rolar na tabela diversas vezes. Use essa abordagem 
+para monstros que sejam particularmente afeiçoados por 
+acumular tesouro. Criaturas lendárias que acumulam 
+tesouros são mais ricas que o normal. Sempre role pelo 
+menos duas vezes na tabela apropriada e adicione o 
+resultado somado. 
+Você pode conceder o tanto ou tão pouco tesouro você 
+desejar. Ao longo de uma campanha típica, um grupo 
+encontrará pilhas de tesouro equivalentes a sete rolagens 
+na tabela de Encontro 0–4, dezoito rolagens na tabela de 
+Encontro 5–10, doze rolagens na tabela de Encontro 11–
+16 e oito rolagens na tabela de Encontro 17+.  
+  
+ 
+
+134 
+ 
+GEMAS 
+Se uma pilha de tesouro incluir gemas, você pode usar as 
+tabelas a seguir para determinar aleatoriamente os tipos 
+de gemas encontradas, baseado no valor delas. Você pode 
+rolar uma vez e assumir que todas as gemas são do 
+mesmo tipo, ou rolar diversas vezes para criar coleções 
+variadas de gemas. 
+ 
+GEMAS DE 10 PO 
+d12 
+Descrição da Pedra 
+1 
+Azurita (azul escuro mosqueado opaco) 
+2 
+Ágata malhada (marrom, azul, branca ou vermelho 
+translúcido e listrado) 
+3 
+Quartzo azul (azul claro transparente) 
+4 
+Ágata ocular (círculos translúcidos de cinza, branco, 
+marro, azul ou verde) 
+5 
+Hematita (cinza escuro opaco) 
+6 
+Lápis lazúli (azul claro e escuro opaco com manchas 
+amarelas) 
+7 
+Malaquita (opaco estriado com verde claro e escuro) 
+8 
+Ágata musgo (rosa translúcido ou amarelo claro com 
+cinza musgo ou marcas verdes)  
+9 
+Obsidiana (preto opaco) 
+10 
+Rodocrosita (azul claro opaco) 
+11 
+Olho de tigre (marrom translúcido com centro dourado) 
+12 
+Turquesa (azul esverdeado claro opaco) 
+ 
+GEMAS DE 50 PO 
+d12 
+Descrição da Pedra 
+1 
+Pedra de sangue (cinza escuro opaco com manchas 
+vermelhas) 
+2 
+Cornalina (de laranja a vermelho amarronzado opaco)  
+3 
+Calcedônia (branco opaco) 
+4 
+Crisoprásio (verde translúcido) 
+5 
+Citrina (amarelo claro amarronzado transparente) 
+6 
+Jaspe (azul, preto ou marrom opaco) 
+7 
+Pedra lunar (branco translúcido com azul claro brilhante) 
+8 
+Ônix (faixas opacas de preto e branco, ou preto ou 
+branco puro) 
+9 
+Quartzo (branco transparente, cinza ou amarelo 
+esfumaçado) 
+10 
+Sardônica (faixas opacas de vermelho e branco) 
+11 
+Quartzo rosa estrela (pedra rosa translúcida com centro 
+branco em forma de estrela) 
+12 
+Zircônio (azul esverdeado claro transparente) 
+ 
+GEMAS DE 100 PO 
+d10 
+Descrição da Pedra 
+1 
+Âmbar (transparente entre ouro aquoso e ouro vívido)  
+2 
+Ametista (púrpura profundo transparente) 
+3 
+Crisoberilo (transparente entre amarelo esverdeado e 
+verde claro) 
+4 
+Coral (carmesim opaco) 
+5 
+Granada (vermelho, marrom esverdeado ou branco 
+transparente) 
+6 
+Jade (verde claro, verde escuro ou branco translúcido) 
+7 
+Jato (preto profundo opaco) 
+8 
+Pérola (branco, amarelo ou rosa opaco e lustroso) 
+9 
+Espinela (vermelho, vermelho amarronzado ou verde 
+escuro transparente) 
+10 
+Turmalina (verde, azul, marrom ou vermelho claro 
+transparente) 
+GEMAS DE 500 PO 
+d6 
+Descrição da Pedra 
+1 
+Alexandrita (verde escuro transparente) 
+2 
+Água-marinha (azul esverdeado claro 
+transparente) 
+3 
+Pérola negra (preto puro opaco) 
+4 
+Espinela azul (azul escuro transparente) 
+5 
+Peridoto (verde oliva vívido transparente) 
+6 
+Topázio (amarelo-ouro transparente) 
+ 
+GEMAS DE 1.000 PO 
+d8 
+Descrição da Pedra 
+1 
+Opala negra (verde escuro translúcido com 
+preto mosqueado e manchas douradas) 
+2 
+Safira azul (de azul claro a azul médio 
+transparente) 
+3 
+Esmeralda (verde escuro brilhante 
+transparente) 
+4 
+Opala de fogo (vermelho fogo translúcido) 
+5 
+Opala (azul claro translúcido mosqueado de 
+verde e dourado) 
+6 
+Rubi estrela (rubi translucido com centro 
+branco em forma de estrela) 
+7 
+Safira estrela (safira azul translúcida com 
+centro branco em forma de estrela) 
+8 
+Safira amarela (amarelo fogo ou amarelo 
+esverdeado transparente) 
+ 
+GEMAS DE 5.000 PO 
+d4 
+Descrição da Pedra 
+1 
+Safira negra (preto lustroso transparente com 
+destaques brilhantes) 
+2 
+Diamante (azul claro, canário, rosa, marrom ou 
+azul transparente) 
+3 
+Jacinto (laranja fogo transparente) 
+4 
+Rubi (de vermelho claro a carmesim escuro 
+transparente) 
+ 
+OBJETOS DE ARTE 
+Se uma pilha de tesouro incluir objetos de arte, você pode 
+usar as tabelas a seguir para determinar aleatoriamente 
+que objetos de arte são encontradas, baseado no valor 
+delas. Role em uma tabela quantas vezes tiver objetos de 
+arte na pilha de tesouro. Pode haver mais de uma dada 
+obra de arte. 
+ 
+OBJETOS DE ARTE DE 25 PO 
+d10 
+Objeto 
+1 
+Jarro de prata 
+2 
+Estatueta esculpida em osso 
+3 
+Bracelete de ouro pequeno 
+4 
+Vestimenta de tecido dourado 
+5 
+Máscara de veludo negra costurada com fios 
+de prata 
+6 
+Cálice de cobre com filigrana prateada 
+7 
+Par de dados de osso com gravuras 
+8 
+Pequeno espelho numa moldura de madeira 
+pintada 
+9 
+Lenço de seda bordado 
+10 
+Broche de ouro com um retrato pintado 
+dentro 
+ 
+ 
+ 
+ 
+ 
+

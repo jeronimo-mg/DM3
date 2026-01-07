@@ -1,0 +1,306 @@
+Title: Objetos
+Pages: 246-247
+
+246 
+ 
+uma única interação, quer seja temporariamente ou 
+permanentemente. 
+Determinando Características. Os aventureiros 
+não entra necessariamente em uma interação social com 
+total conhecimento do ideal, vínculo ou defeito de uma 
+criatura. Se eles quiserem mudar a atitude de uma 
+criatura ao tocar nessas características, eles precisam 
+primeiro determinar os interesses da criatura. Eles 
+podem adivinhar, mas fazer isso incorre no risco de 
+mudar a atitude da criatura na direção errada se eles 
+chutarem errado. 
+Após interagir com uma criatura por tempo suficiente 
+para perceber seus traços e características de 
+personalidade através da conversa, um aventureiro pode 
+realizar um teste de Sabedoria (Intuição) para descobrir 
+uma das características da criatura. Você define a CD. 
+Um teste que fracasse por 10 ou mais pode identificar 
+erroneamente uma característica, então, você deveria 
+fornecer uma característica falsa ou inverter uma das 
+características existentes da criatura. Por exemplo, se o 
+defeito de um velho sábio for ser preconceituoso com 
+incultos, um aventureiro que fracasse feio no teste 
+poderia achar que o sábio gosta de ver pessoalmente a 
+educação do povo humilde. 
+Dando-se tempo, os aventureiros também podem 
+descobrir sobre as características de uma criaturas 
+através de outras fontes, incluindo os amigos e aliados 
+dela, cartas pessoais e histórias ditas publicamente. 
+Adquirir tal informação pode ser a base de uma conjunto 
+totalmente diferente de interações sociais.  
+ 
+3. TESTE DE CARISMA 
+Quando os aventureiros chegam ao ponto do seu pedido, 
+exigência ou sugestão – ou se você decidir que a conversa 
+chegou ao fim – peça um teste de Carisma. Qualquer 
+personagem que tenha participado ativamente da 
+conversa pode fazer o teste. Dependendo de como os 
+aventureiros tenha agido na conversa, as perícias 
+Persuasão, Enganação ou Intimidação poderiam se 
+aplicar ao teste. A atitude atual da criatura determina a 
+CD necessária para alcançar uma reação específica, como 
+mostrado na tabela Reação na Conversa.  
+ 
+REAÇÃO NA CONVERSA 
+CD 
+Reação de Criatura Amigável 
+0 
+A criatura faz o que é pedido sem correr riscos ou 
+fazer sacrifícios. 
+10 
+A criatura aceita um risco ou sacrifício pequeno 
+para fazer o que é pedido. 
+20 
+A criatura aceita um risco ou sacrifício significante 
+para fazer o que é pedido. 
+CD 
+Reação de Criatura Indiferente 
+0 
+A criatura não oferece ajuda, mas não faz mal. 
+10 
+A criatura faz o que é pedido, contanto que não 
+haja risco ou sacrifício envolvido. 
+20 
+A criatura aceita um risco ou sacrifício pequeno 
+para fazer o que é pedido. 
+CD 
+Reação de Criatura Hostil 
+0 
+A criatura se opõe às ações dos aventureiros e pode 
+se arriscar para fazer isso. 
+10 
+A criatura não oferece ajuda, mas não faz mal. 
+20 
+A criatura faz o que é pedido, contanto que não 
+haja risco ou sacrifício envolvido. 
+ 
+ 
+Auxiliando no Teste. Outros personagens que 
+tenham feito contribuições substanciais para a conversa 
+podem ajudar o personagem a fazer o teste. Se um 
+personagem ajudante disse ou fez algo que poderia 
+influenciar a interação de forma positiva, o personagem 
+fazendo o teste de Carisma pode fazê-lo com vantagem. Se 
+outro personagem inadvertidamente disser algo 
+contraproducente ou ofensivo, o personagem fazendo o 
+teste de Carisma tem desvantagem no teste. 
+Testes Múltiplos. Certas situações podem exigir mais 
+de um teste, especialmente se os aventureiros chegaram 
+na interação com diversos objetivos. 
+ 
+4. REPETIR? 
+Quando um teste de Carisma tiver sido feito, outras 
+tentativas de influenciar o alvo da interação devem ser 
+infrutíferas ou correm o risco de perturbar ou irritar a 
+criatura alvo, potencialmente mudando sua atitude para 
+hostilidade. Use seu bom senso. Por exemplo, se o ladino 
+do grupo disser algo que empurre a atitude de um nobre 
+de indiferente para hostil, outro personagem pode ser 
+capaz de difundir a hostilidade do nobre com uma 
+interpretação astuta e um teste de Carisma (Persuasão) 
+bem sucedido. 
+ 
+INTERPRETAÇÃO 
+Para alguns Mestres, a interpretação vem naturalmente. 
+Se ela não vier naturalmente pra você, não se preocupe. O 
+mais importante para você é se divertir retratando seus 
+PdMs e monstros e entreter seus jogadores no processo. 
+Você não precisa ser um ator ou comediante experiente 
+para criar drama ou humor. A chave é prestar atenção 
+nos elementos e caracterizações da história que fazem 
+seus jogadores rirem ou se sentirem emocionalmente 
+engajados e incorporar essas coisas a sua interpretação. 
+ 
+SENDO O PDM 
+Imagine como um personagem ou monstro que você deu 
+vida iria reagir aos personagens. Considere o que importa 
+para ele. Ele tem quaisquer ideias, defeitos ou vínculos? 
+Trabalhando essas coisas em sua representação, você não 
+apenas torna o personagem ou monstro mais convincente, 
+como também aprimora o sentimento de que os 
+aventureiros estão em um mundo vivo. 
+Lute por respostas e ações que introduzam 
+reviravoltas no jogo. Por exemplo, uma velha cuja família 
+foi morta pelas mãos de um mago maligno poderia tratar 
+o mago do grupo com grave suspeita. 
+Por mais que você interprete um personagem ou 
+mostro, o conselho clássico para os escritores é 
+verdadeiro: mostre, não fale. Por exemplo, ao invés de 
+descrever um PdM como frívolo e egocêntrico, faça com 
+que o indivíduo aja da forma como você espera que uma 
+pessoa frívola e egocêntrica se comportaria. O PdM 
+poderia ter respostas improvisadas para tudo, um desejo 
+exacerbado de partilhar anedotas pessoais e uma 
+necessidade desesperada de fazer-se o centro das atenções 
+de cada conversa. 
+ 
+USANDO SUA VOZ 
+A maioria das coisas que você diz durante uma sessão 
+estará em um nível consistente. Para efeitos dramáticos, 
+esteja pronto para liberar um grito de guerra ou 
+sussurrar de forma conspiratória.  
+Também, personagens e monstros com vozes distintas 
+são memoráveis. Caso você não seja um mímico ou ator 
+natural, use padrões de fala distintos da vida real, dos 
+
+247 
+ 
+filmes ou da televisão é um bom lugar para começar. 
+Pratique vozes e personificações diferentes de pessoas 
+famosas, então use essas vozes para dar vida aos seus 
+PdMs. 
+Experimente padrões diferentes de fala. Por exemplo, 
+uma garçonete e o magistrado da cidade provavelmente 
+usam suas palavras diferentemente. Da mesma forma, 
+camponeses falariam em dialetos grosseiros, enquanto 
+que o povo rico falam de forma lenta e arrogante. Deixe 
+um PdM pirata dizer, “Rummm, bora!” com a sua melhor 
+voz de Long John Silver. Deixe monstros inteligentes 
+pouco familiarizados com o Comum se atrapalharem 
+juntamente com uma gramática desajeitada. Deixe 
+bêbados e monstros resmungando com uma fala 
+arrastada, enquanto o povo lagarto sibilam suas ameaças.  
+Em qualquer interação com diversos PdMs, garanta 
+que os aventureiros permaneçam focados. Faça os PdMs 
+falarem com eles, não tanto entre si. Se possível, deixe 
+um PdM falar a maior parte do tempo, mas se diversos 
+PdMs precisam falar, dê a eles vozes distintas para que os 
+jogadores saibam quem é quem. 
+ 
+USANDO SEU ROSTO E BRAÇOS 
+Se suas expressões faciais para ajudar a mostrar as 
+emoções de um personagem. Faça careta, sorria, sorria 
+maliciosamente, rosne, faça bico, serre os olhos – faça o 
+que for preciso para tornar o personagem ou monstro 
+memorável para os jogadores. Quando você combina 
+expressões faciais com uma voz incomum, o personagem 
+realmente ganha vida. 
+Apesar de você não precisar se levantar da sua 
+cadeira, você pode usar seus braços para dar ainda mais 
+vida a um PdM. Um nobre poderia cortar o ar com uma 
+mão enquanto fala em uma monotonia inexpressiva, 
+enquanto que um arquimago expressaria seu desgosto 
+desviando os olhos silenciosamente e massageando suas 
+têmporas com seus dedos. 
+ 
+INTERAGINDO COM OS JOGADORES 
+Alguns jogadores gostam de interpretar e interagir mais 
+que outros. Quaisquer que sejam os gostos dos seus 
+jogadores, sua representação vívida dos PdMs e monstros 
+pode inspirar os jogadores a fazer o mesmo investimento 
+em representação para seus personagens. Isso faz das 
+interações sociais uma oportunidade para todos se 
+imergirem mais no jogo, criando uma história cujos 
+protagonistas tem profundidade. 
+Para garantir que todos tenham algo para fazer 
+durante uma sessão de jogo carregada de interpretação, 
+considere uma ou mais das abordagens a seguir.  
+Recorra às Preferências dos Jogadores. Existem 
+atividades dentro de jogo que os jogadores gostam mais 
+que outras, como abordado na introdução deste livro. 
+Jogadores que gostam de atuar prosperam em situações 
+de interação, e está tudo bem deixar esses jogadores 
+tomarem os holofotes. Eles frequentemente inspiram 
+outros jogadores com seu exemplo, mas garanta que os 
+outros jogadores tenham a oportunidade de se juntar a 
+diversão. 
+Jogadores que gostam de exploração e narrativa 
+geralmente serão suscetíveis à interpretação, contanto 
+que ela leva a campanha adiante e revele mais sobre o 
+mundo. Jogadores que gostam de resolver problemas 
+geralmente gostam de descobrir a coisa certa a dizer para 
+mudar a atitude de um PdM. Jogadores que são 
+instigadores gostam de provocar as reações dos PdMs, por 
+isso, eles frequentemente se engajam facilmente – apesar 
+de nem sempre produtivamente. 
+Jogadores que gostam de otimizar seus personagens e 
+matar monstros também gostam de discutir e ter um 
+conflito dentro de uma interação pode ajudar esses 
+jogadores a abraçar a interpretação. Ainda assim, criar 
+conexões de combate com uma interação extensa (como 
+um vizir corrupto enviando assassinos para matar os 
+aventureiros) frequentemente é a melhor forma de 
+manter jogadores focados em ação engajados. 
+Foque em Personagens Específicos. Crie situações 
+onde personagens que, do contrário, não estariam 
+engajados em uma interação social tenham, pelo menos, 
+algo a dizer. Talvez o PdM em questão seja um membro 
+da família ou um contato de um aventureiro em 
+particular e fale apenas com o personagem. Um PdM de 
+determinada raça ou classe poderia ouvir apenas os 
+personagens com quem ele sinta alguma afinidade. Criar 
+um sentimento de importância pode ser uma ótima forma 
+de fazer determinados jogadores se engajarem, mas não 
+cale os jogadores que já estavam interpretando. 
+Se alguns jogadores estiverem dominando a conversa, 
+espero um pouco e então envolva os outros. Você pode 
+fazer isso como personagem se quiser: “E quanto ao seu 
+amigo grandão? Fale, bárbaro! O que você fará em troca 
+do meu favor?” Ou apenas pergunte ao jogador o que seu 
+personagem está fazendo enquanto a conversa está 
+acontecendo. A primeira abordagem é melhor para 
+jogadores que já estejam confortáveis em falar com a voz 
+dos seus personagens. A segunda funciona melhor para 
+jogadores que precisam de encorajamento para se 
+engajarem no cenário de interpretação. 
+ 
+OBJETOS 
+Quando os personagens precisam cortar cordas, quebrar 
+uma janela ou esmagar o caixão de um vampiro, a única 
+regra prática e rápida é essa: dando a eles tempo 
+suficiente e as ferramentas certas, os personagens podem 
+destruir qualquer objeto destruível. Use o bom senso 
+quando determinar o sucesso de um personagem ao 
+danificar um objeto. Um guerreiro consegue cortar uma 
+seção de uma parede de pedra com uma espada? Não, a 
+espada provavelmente quebraria antes da parede. 
+Para os fins dessas regras, um objeto é um item 
+distinto e inanimado, como uma janela, porta, espada, 
+livro, mesa, cadeira ou rocha, não uma construção ou um 
+veículo que é composto por diversos outros objetos. 
+ 
+ESTATÍSTICAS DOS OBJETOS 
+Quando o tempo é um fator, você pode atribuir uma 
+Classe de Armadura e pontos de vida para um objeto 
+destruível. Você também pode dar imunidades, 
+resistências e vulnerabilidades a um tipo de dano 
+específico. 
+Classe de Armadura. A Classe de Armadura de um 
+objeto é uma medida de quão difícil é causar dano ao 
+objeto quando ele é atingido (já que o objeto não tem 
+chance de sair do caminho). A tabela Classe de Armadura 
+de Objeto fornece sugestões de valores de CA para 
+diversas substâncias. 
+ 
+CLASSE DE ARMADURA DE OBJETO 
+Substância 
+CA 
+ 
+Substância 
+CA 
+Tecido, papel, corda 
+11 
+ 
+Ferro, aço 
+19 
+Cristal, vidro, gelo 
+13 
+ 
+Mitral 
+21 
+Madeira, osso 
+15 
+ 
+Adamante 
+23 
+Pedra 
+17 
+ 
+ 
+ 
+

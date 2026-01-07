@@ -1,0 +1,273 @@
+Title: Magia no Seu Mundo...................................................
+Pages: 23-24
+
+ 
+23 
+ 
+um lâmina-ferrão, pelo menos 10° nível para ser um 
+duque de guerra e pelo menos 15° nível para ser um coroa 
+do leão. 
+Você pode definir esses limites de renome em qualquer 
+valor que funcione para seu jogo, criando patentes e 
+títulos apropriados para as organizações em sua 
+campanha. 
+Atitudes dos Membros da Organização. Conforme 
+o renome de um personagem sob dentro de uma 
+organização, aumenta a probabilidade dos membros da 
+organização terem ouvido falar no personagem. Você pode 
+definir limites para quando a atitude padrão de um 
+membro de uma organização em relação ao personagem 
+torna-se indiferente ou amigável. Por exemplo, membros 
+do Conclave Esmeralda – uma facção dedicada a 
+preservação da ordem natural – poderia ser menos 
+amigável em relação a personagens que não tenham 
+atingido pelo menos renome 3 dentro da organização, 
+tornando-se amigável por padrão apenas quando um 
+personagem tenha ganho renome 10 dentro do Conclave 
+Esmeralda. Esses limites aplicam-se apenas a atitude 
+padrão da maioria dos membros de uma organização, e 
+tais atitudes não são automáticas. PdMs membros de 
+facção podem antipatizar com um aventureiro 
+independentemente do renome dele – ou talvez por causa 
+disso. 
+Privilégios. Ganhar patentes dentro de uma 
+organização vem acompanhado de certos benefícios, como 
+definido por você. Um personagem de patente baixa 
+poderia ganhar acesso a um contato confiável e 
+contratantes de aventura, um esconderijo, ou um 
+comerciante disposto a oferecer um desconto em 
+equipamentos de aventura. Um personagem de patente 
+mediana poderia ganhar um seguidor (veja o capítulo 4. 
+“Criando Personagens do Mestre”), acesso a poções e 
+pergaminhos, a capacidade de solicitar um favor ou 
+auxílio em missões perigosas. Um personagem de alta 
+patente poderia ser capaz de chamar um pequeno 
+exército, assumir a custódia de um item mágico raro, 
+ganhar acesso a um conjurador útil ou atribuir missões 
+especiais a membros de patente inferior. 
+Atividades em Tempo Livre. Você pode permitir que 
+os personagens passem seu tempo livre entre aventuras 
+construindo relacionamentos e ganhando renome dentro 
+de uma organização. Para mais informações sobre 
+atividades em tempo livre, veja o capítulo 6, “Entre 
+Aventuras”. 
+ 
+PERDENDO RENOME 
+Desavenças com membros de uma organização não são 
+suficientes para causar uma perda de renome dentro dela. 
+Porém, ofensas sérias cometidas contra a organização ou 
+seus membros pode resultar em perda de renome e de 
+patente dentro dela. A extensão da perda depende da 
+infração e é deixada a seu critério. O renome de um 
+personagem dentro de uma organização nunca poderá ser 
+inferior a 0. 
+ 
+PIEDADE 
+Com algumas alterações, o sistema de renome também 
+pode servir como medida da ligação de um personagem 
+com os deuses. É uma ótima opção para campanhas onde 
+os deuses tem papéis ativos no mundo. 
+EXEMPLO DE FACÇÃO: OS ZHENTARIM 
+Os Zhentarim (também conhecidos como Rede Negra) é uma 
+inescrupulosa rede sombria que busca expandir sua influência e 
+poder pelos Reinos Esquecidos. 
+A imagem pública da Rede Negra parece relativamente 
+benigno, oferecendo os melhores e mais baratos bens e serviços, 
+tanto legais quanto ilícitos, assim destruindo seus competidores e 
+fazendo todos depender deles. 
+Um membro dos Zhentarim pensa em si mesmo como 
+membro de uma enorme família e conta com a Rede Negra para 
+recursos e segurança. Porém, aos membros é garantida a 
+autonomia de perseguir seus próprios interesses e ganhar alguma 
+forma de riqueza e influência pessoal. Como um todo, os 
+Zhentarim prometem “o melhor do melhor”, mas na verdade, a 
+organização está mais interessada em espalhar sua propaganda e 
+influência que investir no melhoramento dos seus membros 
+individualmente. 
+Lema. “Junte-se a nós e prospere. Oponha-se a nós e sofra”. 
+Convicções. As convicções dos Zhentarim podem ser 
+resumidas no seguinte: 
+ Os Zhentarim são sua família. Você toma conta deles e eles 
+tomam conta de você. 
+ Você é o dono do seu próprio destino. Nunca seja menos do 
+que você merece ser. 
+ Tudo e todos tem um preço. 
+Objetivos. Acumular riqueza, poder e influência e assim 
+dominar Faerûn. 
+Missões Típicas. Missões típicas dos Zhentarim incluem pilhar 
+ou roubar tesouros, itens mágicos poderosos ou artefatos; 
+assegurar um contrato de negócio lucrativo ou reforçar um 
+preexistente; e estabelecer uma base em um local onde os 
+Zhentarim tem pouca influência. 
+ 
+Usando esta abordagem, você define o renome baseado 
+em figuras divinas específicas da sua campanha. Cada 
+personagem tem a opção de escolher uma divindade ou 
+panteão patrono com objetivos, doutrinas e tabus que você 
+deve criar. Qualquer renome que ele ganhar é chamado 
+de piedade. Um personagem ganha piedade por honrar 
+seus deuses, cumprir seus comandos e respeitar seus 
+tabus. Um personagem perde piedade por trabalhar 
+contra seus deuses, desonra-los, profanar seus templos e 
+frustrar seus objetivos. 
+Os deuses concedem favores àqueles que provem sua 
+devoção. A cada posição de piedade ganha, um 
+personagem pode orar por favor divino uma vez por dia. 
+Este favor geralmente vem na forma de uma magia de 
+clérigo como bênção. O favor frequentemente vem com um 
+sinal do benfeitor divino; por exemplo, um personagem 
+dedicado a Thor poderia receber uma magia 
+acompanhada de um estrondo de trovão. 
+Um alto nível de piedade pode até levar um 
+personagem a ganhar um benefício mais duradouro, em 
+forma de bênção ou fetiche (veja o capítulo 7, “Tesouro”, 
+para tais dons sobrenaturais). 
+ 
+MAGIA NO SEU MUNDO 
+Na maioria dos mundos de D&D, a magia é natural, mas 
+continua incrível e às vezes assustadora. As pessoas em 
+todos os lugares sabem da existência da magia, e a 
+maioria das pessoas viu evidencias dela em algum 
+momento de suas vidas. Ela permeia o cosmos e é passada 
+através dos pertences ancestrais de heróis lendários, de 
+ruínas misteriosas de impérios caídos, dos tocados pelos 
+deuses, criaturas nascidas com poderes sobrenaturais e 
+indivíduos que estudaram os segredos do multiverso. 
+Histórias e folclores são cheios das proezas daqueles que a 
+empunham. 
+
+24 
+ 
+O que o povo comum sabe de magia depende de onde 
+eles vivem e se eles conhecem personagem que praticam 
+magia. Cidadãos de um lugarejo isolado podem nunca ter 
+visto a magia verdadeira usada por gerações e cochicham 
+sobre os poderes estranhos de um velho eremita que vive 
+na floresta vizinha. Na cidade de Águas Profundas, no 
+cenário dos Reinos Esquecidos, a Ordem Vigilante dos 
+Magistas e Protetores é uma guilda de magos. Estes 
+arcanistas desejam tornar a magia mais acessível, então, 
+os membros da ordem podem lucrar ao vender seus 
+serviços. 
+Alguns cenários de D&D tem mais magia que outros. 
+Em Athas, o áspero mundo do cenário de Dark Sun, a 
+magia arcana é uma prática odiada que pode drenar a 
+vida do mundo. Muito da magia de Athas reside nas mãos 
+de malfeitores. Inversamente, no mundo de Eberron, a 
+magia é tão comum quanto qualquer outra comodidade. 
+Casas de mercadores vendem itens e serviços mágicos a 
+qualquer um que puder pagar por ele. Pessoas compram 
+ingressos para viajar em navios voadores e trens 
+impulsionados por magia elemental. 
+Considere essas questões quando encaixar a magia no 
+seu mundo: 
+ Alguma magia é comum? Ela é de alguma forma 
+inaceitável socialmente? Que magia é rara? 
+ Quão incomuns são membros de cada classe 
+conjuradora? Quão comuns são aqueles capazes de 
+conjurar magias de alto nível? 
+ Quão raro são os itens mágicos, locais mágicos e 
+criaturas que possuem poderes sobrenaturais? A partir 
+de que nível de poder essas coisas mudam de 
+cotidianas para exóticas? 
+ Como as autoridades regulam o uso de magia? Como 
+os povos comuns usam a magia e se protegem dela? 
+As respostas para algumas dessas perguntas sugere 
+respostas para outras. Por exemplo, se conjuradores de 
+magias de nível baixo são comuns, assim como em 
+Eberron, as autoridades e povo comum estão mais 
+suscetíveis a acessar e usar o resultado de tais magias. 
+Comprar magia banal não é apenas possível, mas 
+também mais barato. As pessoas são mais suscetíveis a 
+manter magias bem conhecidas em mente, e de se 
+protegerem contra ela, especialmente em situações de 
+risco.  
+ 
+RESTRIÇÕES DE MAGIA 
+Algumas áreas civilizadas podem restringir ou proibir o 
+uso de magia. A conjuração pode ser proibida sem uma 
+licença ou permissão oficial. Em tais lugares, itens 
+mágicos e efeitos mágicos contínuos são raros, com 
+proteções contra magia sendo a exceção. 
+Algumas localidades podem proibir magias específicas. 
+Poderia ser um crime conjurar qualquer magia usada 
+para roubar ou enganar, como as que produzem 
+invisibilidade ou ilusões. Encanamentos que enfeiticem 
+ou dominem os outros seriam prontamente contra a lei, já 
+que elas roubam seus alvos por sua vontade. Magias 
+destrutivas também seriam proibidas, por razões obvias. 
+Um governante local poderia ter fobia em relação a um 
+efeito ou magia específico (como efeitos de metamorfose 
+caso ele tema ser personificado) e decretar uma lei 
+restringindo esse tipo de magia. 
+ 
+ESCOLAS DE MAGIA 
+As regras do jogo falam sobre as escolhas de magias 
+(abjuração, ilusão, necromancia e assim por diante), mas 
+cabe a você determinar o que essas escolhas significam no 
+seu mundo. Similarmente, algumas opções de classe 
+sugerem a existência de organizações usuárias de magia 
+no mundo – colégios de bardo e círculos druídicos – que 
+cabem a você aprofundar. 
+Você poderia decidir que nenhuma estrutura formal 
+como essas existem no seu mundo. Magos (e bardos e 
+druidas) poderiam ser tão raros que um personagem de 
+jogador aprenderia de um único mentor e nunca 
+encontraria outro personagem da mesma classe, em tais 
+casos magos poderiam aprender sua especialização em 
+escola sem nenhuma forma de treinamento. 
+Porém, caso a magia seja mais comum, academias 
+podem ser personificações de escolas de magia. Essas 
+instituições tem suas próprias hierarquias, tradições, 
+regulamentos e procedimentos. Por exemplo, Materros, o 
+necromante, poderia ser um irmão da Cabala 
+necromântica de Thar-Zad. Como um sinal do seu alto 
+posto dentro da hierarquia, ele tem permissão para vestir 
+os robes vermelho e verde de um mestre. É claro, quando 
+ele veste esses robes, sua ocupação é facilmente 
+identificada por aqueles que conhecem a cabala. Este 
+reconhecimento pode ser uma dádiva ou uma maldição, já 
+que a Cabala de Thar-Zad tem uma reputação temida. 
+Se tomar esse curso, você pode tratar as escolhas de 
+magia, colégios de bardo e círculos druídicos como 
+organizações, usando as diretrizes para as organizações 
+apresentadas anteriormente neste capítulo. Um 
+personagem de jogador necromante poderia cultivar 
+renome dentro da Cabala de Thar-Zad, enquanto que um 
+bardo buscaria aumentar seu renome dentro do Colégio 
+de Mac-Fuirmidh. 
+ 
+CÍRCULOS DE TELETRANSPORTE 
+A presença de círculos de teletransporte permanentes em 
+grandes cidades ajuda a consolida-las como lugares 
+importantes na economia de um mundo fantástico. 
+Magias como viagem planar, teletransporte e círculo de 
+teletransporte conectam-se com esses círculos, que são 
+encontrados em templos, academias e sedes de 
+organizações arcanas e locais cívicos proeminentes. 
+Porém, já que cada círculo de teletransporte é um meio 
+possível de adentrar na cidade, eles são guardados por 
+proteção militar e mágica. 
+Conforme você desenvolve uma cidade fantástica, 
+pense como os círculos de teletransporte que ela pode 
+conter e em quais os aventureiros poderiam conhecer. Se 
+os aventureiros voltam a cidade sede deles normalmente 
+através de círculos de teletransporte, use esse círculo 
+como um gancho para o desenvolvimento de tramas em 
+sua campanha. O que os aventureiros fariam caso 
+chegassem em um círculo de teletransporte e 
+encontrassem todas as proteções familiares desativadas e 
+guardas deitados em poças de sangue? E se a chegada 
+deles interrompesse uma discussão entre dois sacerdotes 
+rivais no templo? Aventuras acontecem! 
+ 
+TRAZENDO OS MORTOS À VIDA 
+Quando uma criatura morre, sua alma deixa seu corpo, 
+partindo do Plano Material, viajando através do Plano 
+Astral e indo habitar no plano onde a divindade da 
+criatura reside. Caso a criatura não venere nenhuma 
+divindade, sua alma parte para o plano correspondente à 
+sua tendência. Trazer alguém de volta dos mortos 
+significa recuperar a alma desse lugar e devolve-la ao seu 
+corpo. 
+

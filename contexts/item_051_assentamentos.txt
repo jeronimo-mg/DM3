@@ -1,0 +1,434 @@
+Title: Assentamentos..........................................................
+Pages: 112-113
+
+112 
+ 
+NAVEGAÇÃO PELO AMBIENTE SELVAGEM 
+Terreno 
+CD 
+Floresta, selva, pântano, montanhas ou mar aberto 
+com céu nublado e nenhuma terra a vista 
+15 
+Ártico, deserto, colinas ou mar aberto com céu claro e 
+nenhuma terra a vista 
+10 
+Pradaria, campina ou campos agrícolas 
+5 
+ 
+ASSENTAMENTOS 
+Uma vila, cidade o metrópole apresenta um cenário 
+excelente para uma aventura. Os aventureiros podem ser 
+chamados para rastrear um criminoso que se escondeu, 
+resolver um homicídio, acabar com uma gangue de 
+homens-rato ou duplos, ou proteger o assentamento de 
+um cerco. 
+Quando criar uma assentamento para sua campanha, 
+foque nos locais que sejam mais relevantes para a 
+aventura. Não se preocupe em batizar cada rua e 
+identificar os habitantes de cada construção; assim você 
+fica louco. 
+ 
+ASSENTAMENTOS ALEATÓRIOS 
+As tabelas a seguir permitem que você crie rapidamente 
+um assentamento. Elas assumem que você já determinou 
+o tamanho e a forma básica de governo. 
+ 
+RELAÇÕES RACIAIS 
+d20 
+Resultado 
+1–10 
+Harmonia 
+11–14 Tensão ou rivalidade 
+15–16 Maioria racial são conquistadores 
+17 
+Minoria racial são governantes 
+18 
+Minoria racial são refugiados 
+19 
+Maioria racial oprime minoria 
+20 
+Minoria racial oprime maioria 
+ 
+POSIÇÃO DO GOVERNANTE 
+d20 
+Governante 
+1–5 
+Respeitado, honesto e justo 
+6–8 
+Tirano temido 
+9 
+Pessoa fraca manipulada por terceiros 
+10 
+Governante ilegítimo, guerra civil iminente 
+11 
+Governado ou controlado por um monstro poderoso 
+12 
+Cabala anônima misteriosa 
+13 
+Líder impugnado, luta aberta 
+14 
+Cabala usurpou poder abertamente 
+15 
+Idiota arruaceiro 
+16 
+Em leito de morte, pretendentes competem pelo poder 
+17–18 Mão de ferro, mas respeitado 
+19–20 Líder religioso 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+TRAÇOS NOTÁVEIS 
+d20 Localização 
+1 
+Canais no lugar de ruas 
+2 
+Estátua ou monumento maciço 
+3 
+Templo imponente 
+4 
+Grande fortaleza 
+5 
+Parques e pomares verdejantes 
+6 
+Rio divide a cidade 
+7 
+Grande centro comercial 
+8 
+Sede de uma família ou guilda poderosa 
+9 
+A maioria da população é rica 
+10 
+Desamparada, degradada 
+11 
+Cheiro terrível (curtumes, esgoto aberto) 
+12 
+Centro comercial de um bem específico 
+13 
+Local de muitas batalhas 
+14 
+Local de um evento mítico ou mágico 
+15 
+Biblioteca ou arquivo importante 
+16 
+Adoração de todos os deuses banidos 
+17 
+Reputação sinistra 
+18 
+Biblioteca ou academia notável 
+19 
+Local de uma tumba ou cemitério importante 
+20 
+Construída em cima de ruínas antigas 
+ 
+CONHECIDO POR... 
+d20 Característica 
+ 
+d20 Característica 
+1 
+Culinária deliciosa 
+ 
+11 
+Piedade 
+2 
+Povo rude 
+ 
+12 
+Apostas 
+3 
+Mercadores gananciosos 
+ 
+13 
+Ateísmo 
+4 
+Artistas e escritores 
+ 
+14 
+Educação 
+5 
+Grande herói/salvador 
+ 
+15 
+Vinhos 
+6 
+Flores 
+ 
+16 
+Alta costura 
+7 
+Hordas de mendigos 
+ 
+17 
+Intrigas políticas 
+8 
+Guerreiros durões 
+ 
+18 
+Guildas poderosas 
+9 
+Magia negra 
+ 
+19 
+Bebida forte 
+10 
+Decadência 
+ 
+20 
+Patriotismo 
+ 
+CALAMIDADE ATUAL 
+d20 Calamidade 
+1 
+Suspeita de infestação de vampiros 
+2 
+Novo culto em busca de neófitos 
+3 
+Figura importante morta (suspeita de homicídio) 
+4 
+Guerra entre guildas de ladrões rivais 
+5–6 Praga ou fome (início de tumultos) 
+7 
+Oficiais corruptos 
+8–9 Monstros saqueadores 
+10 
+Mago poderoso mudou-se para a cidade 
+11 
+Depressão econômica (comércio interrompido) 
+12 
+Inundação 
+13 
+Mortos-vivos erguendo-se em cemitérios 
+14 
+Profecia de condenação 
+15 
+Iminência de uma guerra 
+16 
+Conflito interno (levando à anarquia) 
+17 
+Cercada por inimigos 
+18 
+Escândalo ameaça famílias poderosas 
+19 
+Masmorra descoberta (aventureiros migram para a cidade) 
+20 
+Seitas religiosas brigam pelo poder 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+113 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CONSTRUÇÕES ALEATÓRIAS 
+Perseguições emocionantes e escapadas angustiantes 
+dentro dos confins de uma cidade ou metrópole podem, às 
+vezes, forçar os personagens a correr para dentro de 
+construções. Quando você precisar concretizar uma 
+construção rapidamente, role na tabela Tipo de 
+Construção. Então role na tabela correspondente aquele 
+tipo para adicionar mais detalhe. 
+Se uma rolagem não fizer sentido, considere onde os 
+personagens estão (como uma mansão luxuosa em um 
+parte degradada da cidade), você sempre pode rolar 
+novamente ou simplesmente escolher o resultado. Porém, 
+esses resultados inesperados podem incitar locais 
+criativos e memoráveis que ajudam a formar encontros 
+urbanos distintos. 
+ 
+TIPO DE CONSTRUÇÃO 
+d20 
+Tipo 
+1–10 
+Residência (role uma vez na tabela Residência) 
+11–12 Religiosa (role uma vez na tabela Construção Religiosa) 
+13–15 Taverna (role uma vez na tabela Taverna e duas vezes na 
+tabela Gerador de Nome de Taverna) 
+16–17 Armazém (role uma vez na tabela Armazém) 
+18–20 Loja (role uma vez na tabela Loja) 
+ 
+RESIDÊNCIA 
+d20 
+Tipo 
+1–2 
+Casebre abandonado 
+3–8 
+Casa de classe média 
+9–10 
+Casa de classe alta 
+11–15 
+Cortiço lotado 
+16–17 
+Orfanato 
+18 
+Antro de escravos escondido 
+19 
+Fachada para um culto secreto 
+20 
+Mansão luxuosa bem guardada 
+ 
+CONSTRUÇÃO RELIGIOSA 
+d20 
+Tipo 
+1–10 
+Templo de uma divindade boa ou neutra 
+11–12 Templo de uma divindade falsa (conduzido por 
+sacerdotes charlatões) 
+13 
+Lar de ascetas 
+14–15 Santuário abandonado 
+16–17 Biblioteca dedicada a estudos religiosos 
+18–20 Santuário escondido dedicado a um corruptor ou 
+divindade maligna 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+TAVERNA 
+d20 
+Tipo 
+1–5 
+Quieta, bar discreto 
+6–9 
+Muito barulhenta 
+10 
+Frequentada por guilda de ladrões 
+11 
+Local de encontro de uma sociedade secreta 
+12–13 
+Clube gastronômico de alta classe 
+14–15 
+Antro de apostas 
+16–17 
+Atende uma raça ou guilda específica 
+18 
+Clube exclusivo para membros 
+19–20 
+Bordel 
+ 
+GERADOR DE NOME DE TAVERNA 
+d20 Primeira Parte 
+Segunda Parte 
+1 
+A Enguia 
+Prateado(a) 
+2 
+O Golfinho 
+Dourado(a) 
+3 
+O Anão 
+Cambaleante 
+4 
+O Pégaso 
+Sorridente 
+5 
+O Pónei 
+Empinado(a) 
+6 
+A Rosa 
+Atraente 
+7 
+O Cervo 
+Que Corre 
+8 
+O Lobo 
+Uivante 
+9 
+O Cordeiro 
+Abatido(a) 
+10 
+O Demônio 
+Malicioso(a) 
+11 
+O Bode 
+Bêbado(a) 
+12 
+O Espírito 
+Saltitante 
+13 
+A Horda 
+Rugidor(a) 
+14 
+O Bufão 
+Carrancudo(a) 
+15 
+A Montanha 
+Solitário(a) 
+16 
+A Águia 
+Errante 
+17 
+O Sátiro 
+Misterioso(a) 
+18 
+O Cão 
+Ladrante 
+19 
+A Aranha 
+Negro(a) 
+20 
+A Estrela 
+Reluzente 
+ 
+ARMAZÉM 
+d20 
+Tipo 
+1–4 
+Vazio ou abandonado 
+5–6 
+Bem guardado, mercadorias caras 
+7–10 
+Mercadorias baratas 
+11–14 
+Mercadorias volumosas 
+15 
+Animais vivos 
+16–17 
+Armas/armaduras 
+18–19 
+Mercadorias de uma terra distante 
+20 
+Antro secreto de contrabandistas 
+ 
+ 
+ 
+ 
+

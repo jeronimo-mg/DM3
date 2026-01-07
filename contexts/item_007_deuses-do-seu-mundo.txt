@@ -1,0 +1,588 @@
+Title: Deuses do Seu Mundo
+Pages: 10-13
+
+10 
+ 
+A Magia está em Toda Parte. E se cada cidade for 
+governada por um mago poderoso? E se lojas de itens 
+mágicos forem comuns? O cenário de Eberron torna o uso 
+de magia uma ocorrência do dia-a-dia, assim como navios 
+voadores e trens levam viajantes de uma grande cidade 
+para a outra. 
+Deuses Vivem na Terra ou estão Totalmente 
+Ausentes. E se os deuses andarem regularmente na 
+terra? E se os personagens puderem desafia-los e usurpar 
+o poder deles? Ou então se os deuses forem remotos e, até 
+mesmo os anjos nunca fizerem contato com os mortais? 
+No cenário de Dark Sun, os deuses são extremamente 
+distantes – talvez até nem existam – e os clérigos 
+depende, portanto, de poder elemental para sua magia.  
+ 
+DEUSES DO SEU MUNDO 
+O apêndice B do Livro do Jogador apresenta uma 
+quantidade de panteões (grupos avulsos de divindades 
+que não estão unidas por uma única doutrina ou filosofia) 
+para serem usados em seu jogo, incluindo os deuses de 
+mundos oficiais de D&D e panteões de fantasia histórica. 
+Você pode adotar um desses panteões para a sua 
+campanha ou pode selecionar divindades e ideais deles da 
+forma que desejar. Veja “Um Exemplo de Panteão” nesta 
+sessão para um exemplo. 
+Até onde as regras de jogo abrangem, não importa se 
+seu mundo possui centenas de divindades ou uma igreja 
+devotada a um único deus. Em termo de regras, os 
+clérigos escolhem domínios, não divindades, portanto, seu 
+mundo pode associar domínios com divindades da forma 
+que você quiser. 
+ 
+PANTEÕES AVULSOS 
+A maioria dos mundos de D&D possui panteões de deuses 
+avulsos. Uma multidão de divindades governa os diversos 
+aspectos da existência, diversamente competindo ou 
+cooperando uns contra os outros para administrar os 
+assuntos do universo. As pessoas se agrupam em 
+santuários para venerar deusas da vida e sabedoria, ou se 
+encontram em locais escondidos para venerar deuses da 
+enganação e destruição. 
+Cada divindade em um panteão possui um portfólio e é 
+responsável por evoluir esse portfólio. No cenário de 
+Greyhawk, Heironeous é o deus da bravura que convoca 
+clérigos e paladinos a servi-lo e encoraja-os a espalhar os 
+ideais de honra em batalha, cavalaria e justiça em 
+sociedade. Mesmo no meio de sua batalha interminável 
+com seu irmão Hextor, o deus da guerra e da tirania, 
+Heironeous promove seu próprio portfólio: guerra lutada 
+nobremente e em prol da justiça. 
+As pessoas na maioria dos mundos de D&D são 
+politeístas, honrando suas próprias divindades e 
+reconhecendo panteões de outras culturas. Indivíduos 
+prestam homenagem a vários deuses, independente de 
+tendência. Nos Reinos Esquecidos, uma pessoa deveria 
+apaziguar Umberlee antes de entrar no mar, unir-se a um 
+banquete para celebrar Chauntea durante o período da 
+colheita e orar para Malar antes de ir caçar. 
+Alguns indivíduos ouvem um chamado ao serviço de 
+uma divindade em particular e consideram esse deus 
+como seu patrono. Indivíduos particularmente devotos 
+tornam-se sacerdotes ao erguer um santuário ou ajudar o 
+grupo de um local sagrado. Ainda mais raramente, 
+aqueles que ouvem tal chamado tornam-se clérigos ou 
+paladinos investidos com a responsabilidade de poderes 
+divinos verdadeiros. 
+Santuários e templos servem como pontos de reunião 
+comunitários para ritos e festivais religiosos. Sacerdotes 
+de tais locais relacionam histórias dos deuses, ensinam as 
+éticas de suas divindades patronas, oferecem conselhos e 
+bênçãos, realizam ritos religiosos e concedem treinamento 
+em atividades favorecidas por suas divindades. 
+Metrópoles e grandes cidades podem abrigar diversos 
+templos dedicados a deuses individuas importantes para 
+a comunidade, enquanto que assentamentos menores 
+podem ter um único santuário devotado a quaisquer 
+deuses reverenciados pelos moradores. 
+Para construir rapidamente um panteão para seu 
+mundo, crie um único deus para cada um dos oito 
+dominós disponíveis para os clérigos: Conhecimento,  
+ 
+DIVINDADES DA GUERRA DA ALVORADA 
+Divindade 
+Tendência 
+Domínios Sugeridos 
+Símbolo 
+Asmodeu, deus da tirania 
+LM 
+Enganação 
+Três triângulos em uma formação estreita 
+Avandra, deusa da mudança e da sorte 
+CB 
+Enganação 
+Três linhas onduladas sobrepostas 
+Bahamut, deus da justiça e da nobreza 
+LB 
+Guerra, Vida 
+Cabeça de dragão em perfil para a esquerda 
+Bane, deus da guerra e da conquista 
+LM 
+Guerra 
+Garra com três raios apontado para baixo 
+Corellon, deus da magia e das artes 
+CB 
+Luz 
+Estrela de oito pontas 
+Erathis, deusa da civilização e da invenção 
+LN 
+Conhecimento 
+Metade superior de uma engrenagem 
+Gruumsh, deus da destruição 
+CM 
+Guerra, Tempestade 
+Olho triangular com protuberâncias ósseas 
+Ioun, deusa do conhecimento 
+N 
+Conhecimento 
+Gancho moldado no estilo de um olho 
+Kord, deus da força e das tempestades 
+CN 
+Tempestade 
+Espada com um relâmpago cruzando o 
+guarda-mão  
+Lolth, deusa das aranhas e das mentiras 
+CM 
+Enganação 
+Estrela de oito ponta com um estilo de teia 
+Melora, deusa da natureza e do mar 
+N 
+Natureza, Tempestade 
+Redemoinho em forma de onda 
+Moradin, deus da criação 
+LB 
+Conhecimento, Guerra 
+Bigorna flamejante 
+Pelor, deus do sol e da agricultura 
+NB 
+Luz, Vida 
+Círculo com seis pontos exteriores radiantes 
+Rainha Corvo, deusa da morte 
+LN 
+Luz, Morte 
+Cabeça de corvo em perfil para a esquerda 
+Sehanine, deusa da lua 
+CB 
+Enganação 
+Lua crescente 
+Tharizdun, deus da loucura 
+CM 
+Enganação 
+Espiral denteada no sentido horário 
+Tiamat, deusa da riqueza, da ganância e da 
+vingança 
+LM 
+Enganação, Guerra 
+Estrela de cinco pontas com pontas curvas 
+Torog, deus do Subterrâneo 
+NM 
+Morte 
+T incrustado num bracelete circular 
+Vecna, deus dos segredos malignos 
+NM 
+Conhecimento, Morte 
+Crânio caolho parcialmente partido 
+Zehir, deus da escuridão e do veneno 
+CM 
+Enganação, Morte 
+Cobra no formato de uma adaga 
+
+ 
+11 
+ 
+Enganação, Guerra, Luz, Morte, Natureza, Tempestade e 
+Vida. Você pode inventar nomes e personalidades para 
+essas divindades, ou pegar emprestado divindades de 
+outros panteões. Esta abordagem concede a você um 
+pequeno panteão que abrange os aspectos mais 
+significantes da existência e fica muito fácil extrapolar 
+outras áreas da vida que cada divindade controla. O deus 
+do Conhecimento, por exemplo, também pode ser o 
+patrono da magia e da profecia, enquanto que o deus da 
+Luz poderia ser o deus do sol e do tempo. 
+ 
+UM EXEMPLO DE PANTEÃO 
+O panteão da Guerra da Alvorada é um exemplo de um 
+panteão montado a partir, principalmente, de elementos 
+preexistentes para atender as necessidades de uma 
+campanha em particular. Esse é o panteão padrão na 
+quarta edição do Livro do Jogador (2008). O panteão está 
+resumido na tabela Divindades da Guerra da Alvorada. 
+Esse panteão possui diversas divindades não-humanas 
+e estabelece-as como deuses universais. Esses deuses 
+incluem Bahamut, Corellon, Gruumsh, Lolth, Moradin, 
+Sehanine e Tiamat. Humanos veneram Moradin e 
+Corellon como deuses de seus respectivos portfólios, ao 
+invés de divindades raciais. O panteão também inclui o 
+arquidiabos Asmodeu como deus da dominação e tirania. 
+Diversos deuses foram trazidos de outros panteões, as 
+vezes com novos nomes para eles. Bane vem dos Reinos 
+Esquecidos. De Greyhawk vieram Kord, Pelor, Tharizdun 
+e Vecna. Dos panteão Grego vieram Atena (renomeada 
+como Erathis) e Tyche (renomeada como Avandra), 
+apesar de ambas terem sido alteradas. Set (renomeado 
+como Zehir) veio do panteão Egípcio. A Rainha Corvo é 
+similar à deusa do panteão Nórdico Hel e de Greyhawk 
+Wee Jas. Sobrando três deuses criados de improviso: 
+Ioun, Melora e Torog. 
+ 
+OUTROS SISTEMAS RELIGIOSOS 
+Na sua campanha, você pode criar panteões de deuses que 
+são extremamente ligados a uma única religião, religiões 
+monoteístas (veneração de uma única divindade), 
+sistemas dualistas (centrados em duas divindades ou 
+forças opostas), cultos misteriosos (envolvendo devoção 
+pessoal a uma única divindade, geralmente como parte de 
+um sistema de panteão), religiões animistas (reverência a 
+espíritos inerentes a natureza) ou até mesmo forças e 
+filosóficas que não se concentram em divindades. 
+ 
+PANTEÕES RESTRITOS 
+Contrastando com um panteão avulso, um panteão 
+restrito se foca em uma única religião que ensina e 
+decreta a veneração de um pequeno grupo de divindades. 
+Seguidores de panteões restritos podem preferir uma das 
+divindades membros de sua religião às outras, mas eles 
+respeitam todas as divindades e honram-nas com 
+sacrifícios e orações como apropriado. 
+O traço chave de um panteão restrito é que seus 
+adoradores abraçam um único caráter ou dogma que 
+inclui todas as divindades. Os deuses de um panteão 
+restrito trabalham como um para proteger e guiar seus 
+seguidores. Você pode pensar num panteão restrito como 
+sendo similar a uma família. Uma ou duas divindades 
+que lideram o panteão servem como figuras paternas, 
+enquanto que o resto serve como patronos de aspectos 
+importantes da cultura que venera o panteão. Um único 
+templo honra todos os membros do panteão. 
+A maioria dos panteões restritos possuem um ou mais 
+deuses aberrantes – divindades cuja adoração não é 
+sancionada pelos sacerdotes do panteão como um todo. 
+Esses geralmente são divindades malignas e inimigas do 
+panteão, como os Titãs Gregos. Essas divindades possuem 
+seus próprios cultos, atraindo párias da sociedade e vilões 
+para adora-los. Esses cultos lembra cultos misteriosos, 
+seus membros devotam-se estritamente a um único deus, 
+apesar de até mesmo membros de cultos aberrantes 
+pagarem tributo nos templos do panteão restrito. 
+As divindades Nórdicas servem como exemplo de um 
+panteão restrito. Odin é o líder do panteão e figura 
+paterna. Divindades como Thor, Tyr e Freya incorporam 
+aspectos importantes da cultura Nórdica. Por sua vez, 
+Loki e seus devotos espreitam nas sombras, às vezes 
+auxiliando as outras divindades e às vezes trabalhando 
+contra elas com os inimigos do panteão. 
+ 
+CULTOS MISTERIOSOS 
+Um culto misterioso é uma organização religiosa secreta 
+baseada em um ritual de iniciação, onde o iniciado é 
+identificado misticamente com um deus ou com um 
+punhado de deuses relacionados. Cultos misteriosos são 
+intensamente pessoais, se preocupando com a relação do 
+iniciado com o divino. 
+Às vezes, um culto misterioso é um tipo de veneração 
+dentro de um panteão. Ele reconhece os mitos e rituais do 
+panteão, mas possui seus próprios mitos e rituais como 
+base. Por exemplo, uma ordem secreta de monges poderia 
+se imergir em um relacionamento místico com um deus 
+que seja parte de um panteão vastamente venerado. 
+ 
+POSTO DIVINO 
+Os seres divinos do multiverso são, frequentemente, 
+categorizados de acordo com seu poder cósmico. Alguns deuses 
+são venerados em diversos mundos e possuem postos diferentes 
+em cada um deles, dependendo da sua influência neles. 
+As divindades maiores estão além da compreensão mortal. 
+Elas não podem ser invocadas e, quase sempre, são impedidos de 
+se envolver diretamente nos assuntos mortais. Em raríssimas 
+ocasiões, eles manifestam avatares similares a divindades 
+menores, mas matar um avatar de uma divindade maior não 
+produz qualquer efeito na divindade em si. 
+As divindades menores estão incorporadas em algum lugar 
+nos planos. Algumas divindades menores vivem no Plano Material, 
+como a deusa-unicórnio Lurue nos Reinos Esquecidos e o titânico 
+deus-tubarão Sekolah reverenciado pelos sahuagin. Outros vivem 
+nos Planos Exteriores, como Lolth, no Abismo. Tais divindades 
+podem ser encontradas pelos mortais. 
+As quase-divindades possuem uma origem divina, mas eles 
+nem ouvem nem atendem a orações, não concedem magias a 
+clérigos ou controlam aspectos da vida mortal. Ainda assim, eles 
+são seres imensamente poderosos e, na teoria, eles podem 
+ascender à divindade se eles acumularem adoradores suficientes. 
+Quase-divindades caem em três subcategorias: semideuses, titãs e 
+vestígios. 
+Os semideuses são gerados da união de uma divindades e um 
+ser mortal. Eles possuem alguns atributos divinos, mas seu 
+parentesco mortal faz deles as quase-divindades mais fracas. 
+Os titãs são as criações divinas das divindades. Eles podem ter 
+nascido da união de duas divindades, fabricados em uma forja 
+divina, nascidos do sangue derramado por um deus ou de alguma 
+outra forma trazidos através de vontade ou substância divina. 
+Os vestígios são divindades que perderam quase todos os 
+seus adoradores e são consideradas mortas, de uma perspectiva 
+mortal. Rituais exotéricos podem, às vezes, contatar esses seres e 
+drenar o poder latente deles. 
+ 
+
+12 
+ 
+Um culto misterioso enfatiza a história do seu deus, 
+que é simbolicamente reencenada em seu ritual de 
+iniciação. A fundação do mito de um culto misterioso é, 
+geralmente, simples e frequentemente envolve a morte e 
+ressurgimento e um deus ou uma jornada ao submundo e 
+um retorno. Cultos misteriosos frequentemente 
+reverenciam divindades do sol e da lua e divindades 
+agrícolas – deuses cujos portfólios refletem os ciclos da 
+natureza. 
+O ritual de iniciação do culto segue o padrão do seu 
+mito de fundação. Os neófitos remontam os passos do 
+deus para partilhar o destino final dele. No caso de 
+deuses que morreram e ressurgiram, a morte simbólica do 
+iniciado representa a ideia da morte de sua vida antiga e 
+renascimento em uma existência transformada. Os 
+iniciados nascem para uma nova vida, permanecendo no 
+mundo dos assuntos mortais, mas se sentindo enaltecido 
+a uma esfera superior. É prometido ao iniciado um lugar 
+no reino do deus após sua morte, mas ele também 
+experimenta um novo sentido na vida.   
+ 
+MONOTEÍSMO 
+Religiões monoteístas reverenciam uma única divindade 
+e, em muitos casos, negam a existência de qualquer outra 
+divindade. Se você introduzir uma religião monoteísta em 
+sua campanha, você precisa decidir se outros deuses 
+existem. Mesmo que não existam, outras religiões podem 
+existir lado a lado com a religião monoteísta. Se essas 
+religiões tiverem clérigos com habilidade de conjuração, a 
+magia deles pode ser garantida pela única divindade 
+verdadeira, por espíritos menores que não sejam 
+divindades (possivelmente incluindo aberrações, 
+celestiais, corruptores, fadas ou elementais poderosos), ou 
+simplesmente pela fé. 
+A divindade da religião monoteísta possui um portfólio 
+extenso e é retratado como o criador de tudo, estando no 
+controle de tudo e ciente de cada aspecto da existência. 
+Então, um adorador desse deus oferece orações e 
+sacrifícios ao mesmo deus, independentemente de qual 
+aspecto da vida esteja precisando de assistência. Se está 
+marchando para a guerra, começando uma jornada ou 
+esperando ganhar a afeição de alguém, o adorador reza 
+para o mesmo deus. 
+Algumas religiões monoteístas descrevem diferentes 
+aspectos de suas divindades. Um único deus aparece com 
+aspectos diferentes como o Criador e o Destruidor, e os 
+clérigos desse deus se focam em um aspecto ou em outro, 
+determinando o acesso de seus domínios e, possivelmente, 
+até sua tendência base. Um clérigo que venere o aspecto 
+de Destruidor escolhe o domínio da Guerra ou 
+Tempestade, enquanto que um que venere um aspecto de 
+Criador escolhe os domínios da Natureza ou Vida. Em 
+algumas religiões monoteístas, os clérigos se juntam em 
+ordens religiosas distintas para diferenciar quem 
+escolheu domínios diferentes. 
+ 
+DUALISMO 
+Uma religião dualista vê o mundo como o estágio para um 
+conflito entre duas divindades ou forças divinas 
+diametricamente opostas. Na maioria das vezes, as forças 
+opostas são bem e mal ou divindades opostas 
+representando essas forças. Em alguns panteões, as 
+forças ou divindades de ordem e caos são os fundamentos 
+opositores num sistema dualista. Vida e morte, luz e 
+trevas, matéria e espírito, corpo e mente, saúde e doença, 
+pureza e corrupção, energia positiva e energia negativa – 
+o universo de D&D é cheio de polos opostos que podem 
+servir como base para uma religião dualista. Qualquer 
+que sejam os termos nos quais o dualismo é expresso, 
+uma das metades, geralmente, acredita-se ser boa – 
+benéfica, desejável ou sagrada – enquanto que a outra 
+metade é considerada ruim, quando não explicitamente 
+maligna. Se o conflito fundamental numa religião for 
+expresso na oposição entre matéria e espírito, os 
+seguidores dessa religião acreditam que um dos dois 
+(geralmente matéria) é maligno e o outro (espírito) é 
+benigno e, por isso, buscam libertar os espíritos do mundo 
+material e seus males através de asceticismo e 
+contemplação. 
+Em uma cosmologia definida por um conflito eterno 
+entre bem e mal, esperasse que os mortais escolham um 
+lado. A maioria dos que seguem uma religião dualista 
+veneram a divindade ou força identificada como boa. 
+Adoradores da divindade boa acreditam no poder desse 
+deus de protege-los dos lacaios da divindades maligna. Já 
+que a divindade maligna em tal religião é geralmente a 
+fonte de tudo que é prejudicial à existência, apenas os 
+perversos e depravados veneram esse deus. Os monstros e 
+corruptores o servem, assim como certos cultos secretos. 
+Os mitos de uma religião dualista geralmente predizem 
+que o deus benigno irá triunfar em uma batalha 
+apocalíptica, mas as forças do mal acreditam que a vinda 
+dessa batalha não está predeterminada e trabalham para 
+promover a vitória de sua divindade. 
+As divindades num sistema dualista possuem 
+portfólios extensos. Todos os aspectos da existência 
+refletem essa briga dualista e, por isso, todas as coisas 
+podem cair em um lado ou no outro do conflito. 
+Agricultura, misericórdia, o céu, medicina e poesia 
+residem no portfólio da divindade benigna e fome, ódio, 
+doença e guerra pertencem à divindade maligna. 
+ 
+ANIMISMO 
+O animismo é a crença que os espíritos habitam cada 
+parte do mundo natural. Na visão de mundo animista, 
+cada coisa tem um espírito, desde a maior montanha até a 
+menor pedra, desde o grande oceano até o córrego 
+murmurante, desde o sol e a lua até a espada ancestral do 
+guerreiro. Todos esses objetos e os espíritos que os 
+habitam, são conscientes, apesar de alguns serem mais 
+atentos, precavidos e inteligentes que outros. Os espíritos 
+mais poderosos podem até ser considerados divindades. 
+Todos sendo merecedores de respeito, quando não 
+veneração. 
+Os animistas geralmente não são submissos a um 
+espírito acima dos outros. Ao invés, eles fazem orações e 
+sacrifícios para espíritos diferentes em momentos 
+diferentes, como apropriado à situação. Um personagem 
+fervoroso deveria realizar orações e oferendas diárias 
+para espíritos ancestrais e para os espíritos de sua casa, 
+petições regulares para espíritos importantes, como as 
+Sete Fortunas da Boa Sorte, sacrifícios ocasionais de 
+incenso para espíritos locais como o espírito de uma 
+floresta e orações esporádicas para um hospedeiros de 
+outros espíritos também. 
+Uma religião animista é muito tolerante. A maioria 
+dos espíritos não se importa para quem um personagem 
+também oferece sacrifícios, contanto que eles recebam os 
+sacrifícios e respeito devidos. Como novas religiões 
+espalhadas pelas terras animistas, essas religiões 
+geralmente ganham adeptos, mas não os converte. As 
+pessoas incorporam novos espíritos e divindades em suas 
+orações sem substituir os antigos. Contemplativos e 
+eruditos adotam sistemas e práticas filosóficas complexas 
+sem mudar suas crenças e respeito pelos espíritos que 
+eles já veneravam. 
+
+ 
+13 
+ 
+O animismo funciona como um enorme panteão 
+restrito. Clérigos animistas servem o panteão como um 
+todo, e portanto, podem escolher qualquer domínio, 
+representando o espírito favorito para esse clérigo. 
+ 
+FORÇAS E FILOSOFIAS 
+Nem todos os poderes divinos precisam derivar de 
+divindades. Em algumas campanhas, os crentes possuem 
+convicção suficiente em seus ideais sobre o universo que 
+eles ganham poderes mágicos dessa convicção. Em outras 
+campanhas, forças impessoais da natureza ou magia, 
+substituem os deuses ao conceder poder aos mortais em 
+sintonia com elas. Assim como os druidas e patrulheiros 
+podem ganhar suas capacidades magicas das forças da 
+natureza, ao invés de uma divindade específica da 
+natureza, alguns clérigos devotam-se a ideais ao invés de 
+a um deus. Paladinos podem servir à filosofia da justiça e 
+cavalaria ao invés de a uma divindade específica. 
+Forças e filosofias não são veneradas: elas não são 
+seres que podem ouvir e responder às orações ou aceitar 
+sacrifícios. A devoção a uma filosofia ou a uma força não é 
+necessariamente exclusiva ao serviço de uma divindade. 
+Uma pessoa pode devotar-se a filosofia do bem e oferecer 
+veneração a diversos deuses bons ou reverenciar a força 
+da natureza e também homenagear os deuses da 
+natureza, que podem ser vistos como manifestações 
+pessoas de uma força impessoal. Num mundo que inclua 
+divindades com poderes comprovados (através de seus 
+clérigos), é incomum para uma filosofia negar a existência 
+de divindades, porém, uma crença filosófica comum diz 
+que as divindades são mais mortais do que os mortais 
+acreditariam. De acordo com tais filosofias, os deuses não 
+são verdadeiramente imortais (apenas muito longevos) e 
+os mortais podem atingir a divindade. De fato, ascender a 
+divinação é o objetivo final de algumas filosofias. 
+O poder de uma filosofia baseia-se na crença que os 
+mortais investem nela. Uma filosofia acreditada por 
+apenas uma pessoa não é forte o suficiente para conceder 
+poder mágico para essa pessoa. 
+ 
+HUMANOIDES E OS DEUSES 
+Em se falando dos deuses, os humanos exibem uma 
+variedade maior de crenças e instituições que as outras 
+raças. Em muitos cenários de D&D, orcs, elfos, anões, 
+goblins e outras raças humanoides possuem panteões 
+restritos. É esperado que um orc venere Gruumsh ou um 
+punhado de divindades subordinadas. Em comparação, a 
+humanidade abraça uma variedade impressionante de 
+divindades. Cada cultura humana pode ter sua própria 
+gama de deuses. 
+Na maioria dos cenários de D&D, não existe um único 
+deus que reivindique a criação da humanidade. Portanto, 
+a propensão humana a construção de instituições estende-
+se à religião. Um único profeta carismático pode converter 
+um reino inteiro a adoração de um novo deus. Com a 
+morte desse profeta, a religião pode crescer ou diminuir 
+ou os seguidores do profeta podem se voltar uns contra os 
+outros e fundar diversas religiões concorrentes. 
+Em comparação, a religião na sociedade anã é 
+estabelecida na rocha. Os anões dos Reinos Esquecidos 
+identificam Moradin como seu criador. Enquanto que 
+anões em particular podem seguir outros deuses, 
+enquanto que a cultura dos anões está comprometida com 
+Moradin e o panteão que ele lidera. Seus ensinamentos e 
+magias estão tão perfeitamente enraizados na cultura 
+anã que seria necessário uma mudança cataclísmica para 
+substitui-lo. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Tendo isso em mente, considere o papel dos deuses no 
+seu mundo e os laços deles com as diferentes raças 
+humanoides. Cada raça possui um deus criador? Como 
+esse deus moldou a cultura da raça? Outros povos estão 
+livres dos laços divinos e livres da adoração se desejarem? 
+Existe uma raça que se voltou contra o deus que a criou? 
+Uma nova raça apareceu, criada por um deus dentro dos 
+últimos anos? 
+Uma divindade também pode ter laços com um reino, 
+linhagem nobre ou outra instituição cultural. Com a 
+morte de um imperador, um novo governante pode ser 
+escolhido através do envio de um presságio divino pela 
+divindade que protege o império desde seus primeiros 
+dias. Em tais terras, a veneração de outros deuses pode 
+ser contra a lei ou rigidamente controlada. 
+Finalmente, considere a diferença entre os deuses que 
+são vinculados a raças humanoides especificas e deuses 
+com seguidores mais diversificados. As raças de seus 
+próprios panteões aceitam um lugar de privilegio no seu 
+mundo, enquanto os deuses assumem um papel ativo em 
+suas assuntos? As outras raças são ignoradas pelos 
+deuses, ou essas raças são o fator decisivo que pode 
+mudar o equilíbrio do poder em favor de um deus ou 
+outro? 
+

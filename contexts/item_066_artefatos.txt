@@ -1,0 +1,1072 @@
+Title: Artefatos
+Pages: 220-227
+
+220 
+ 
+ARTEFATOS 
+Um artefato é um item mágico único de poder tremendo, 
+com sua própria origem e história. Um artefato pode ter 
+sido criado pelos deuses ou mortais de poderes 
+avassaladores. Ele pode ter sido criado em meio a uma 
+crise que ameaçava um reino, um mundo ou o multiverso 
+inteiro e carrega o peso desse momento crucial da 
+história. 
+Alguns artefatos aparecem quando são mais 
+necessários. Para outros, o inverso é verdade: quando 
+encontrados, o mundo estremece com as ramificações 
+dessa descoberta. Em ambos os casos, introduzir um 
+artefato em sua campanha requer antecipação. O artefato 
+pode ser um item que lados opostos esperam reivindicar, 
+ou ele pode ser algo que os aventureiros precisam para 
+sobrepujar o maior desafio deles. 
+Os personagens geralmente não encontram artefatos 
+no curso normal de aventuras. Na realidade, os artefatos 
+aparecem apenas quando você deseja que eles apareçam, 
+pois eles são muito mais instrumentos de trama que itens 
+mágicos. Rastrear e recuperar um artefato é, 
+frequentemente, o objetivo principal de uma aventura. Os 
+personagens devem correr atrás de rumores, passar por  
+ 
+PROPRIEDADES BENÉFICAS MENORES 
+d100 Propriedade 
+01–20 Enquanto estiver sintonizado com o artefato, você ganha 
+proficiência em uma perícia, à escolha do Mestre. 
+21–30 Enquanto estiver sintonizado com o artefato, você é 
+imune a doenças. 
+31–40 Enquanto estiver sintonizado com o artefato, você não 
+pode ser enfeitiçado ou amedrontado. 
+41–50 Enquanto estiver sintonizado com o artefato, você tem 
+resistência contra um tipo de dano, à escolha do Mestre. 
+51–60 Enquanto estiver sintonizado com o artefato, você pode 
+usar uma ação para conjurar um truque (à escolha do 
+Mestre) através dele. 
+61–70 Enquanto estiver sintonizado com o artefato, você pode 
+usar uma ação para conjura uma magia de 1° nível (à 
+escolha do Mestre) através dele. Após conjurar a magia, 
+role um d6. Em um resultado de 1–5, você não poderá 
+conjura-la novamente até o próximo amanhecer. 
+71–80 Como em 61–70 acima, exceto que a magia é de 2° nível. 
+81–90 Como em 61–70 acima, exceto que a magia é de 3° nível. 
+91–00 Enquanto estiver sintonizado com o artefato, você ganha 
++1 de bônus na Classe de Armadura. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+trilhas importantes e se aventurar em perigosos locais 
+meio-esquecidos para encontrarem o artefato que eles 
+buscam. Alternativamente, um vilão poderoso poderia já 
+possuir o artefato. Capturar e destruir o artefato poderia 
+ser a única forma de garantir que o poder dele não seja 
+usado para o mal. 
+ 
+PROPRIEDADES DE ARTEFATOS 
+Cada artefato tem suas próprias propriedades mágicas, 
+como outros itens mágicos, e essas propriedades são, 
+frequentemente, excepcionalmente poderosas. Um 
+artefato poderia ter outras propriedades que são tanto 
+benéficas quanto prejudiciais. Você pode escolher tais 
+propriedades das tabelas nesta seção ou determina-las 
+aleatoriamente. Você também pode inventar novas 
+propriedades benéficas e prejudiciais. Essas propriedades 
+geralmente mudam a cada vez que um artefato aparece 
+no mundo. 
+Um artefato pode ter até quatro propriedades 
+benéficas menores e duas propriedades benéficas maiores. 
+Ele pode ter até quatro propriedades prejudiciais menores 
+e duas propriedades prejudiciais maiores. 
+ 
+PROPRIEDADES BENÉFICAS MAIORES 
+d100 
+Propriedade 
+01–20 Enquanto estiver sintonizado com o artefato, um de 
+seus valores de habilidade (à escolha do Mestre) 
+aumenta em 2, até o máximo de 24. 
+21–30 Enquanto estiver sintonizado com o artefato, você 
+recupera 1d6 pontos de vida no começo de cada um 
+dos seus turnos, se você tiver pelo menos 1 ponto de 
+vida. 
+31–40 Quando você atinge com um ataque com arma 
+enquanto está sintonizado com o artefato, o alvo sofre 
+1d6 de dano extra do tipo de dano da arma. 
+41–50 Enquanto estiver sintonizado com o artefato, seu 
+deslocamento de caminhada aumenta em 3 metros. 
+51–60 Enquanto estiver sintonizado com o artefato, você pode 
+usar uma ação para conjura uma magia de 4° nível (à 
+escolha do Mestre) através dele. Após conjurar a magia, 
+role um d6. Em um resultado de 1–5, você não poderá 
+conjura-la novamente até o próximo amanhecer. 
+61–70 Como em 51–60 acima, exceto que a magia é de 5° 
+nível. 
+71–80 Como em 51–60 acima, exceto que a magia é de 6° 
+nível. 
+81–90 Como em 51–60 acima, exceto que a magia é de 7° 
+nível. 
+91–00 Enquanto estiver sintonizado com o artefato, você não 
+pode ficar cego, surdo, petrificado ou atordoado. 
+
+221 
+ 
+PROPRIEDADES PREJUDICIAIS MENORES 
+d100 
+Propriedade 
+01–05 Enquanto estiver sintonizado com o artefato, você tem 
+desvantagem nos testes de resistência contra magias. 
+06–10 A primeira vez que você tocar uma gema ou joia 
+enquanto estiver sintonizado com este artefato, o valor 
+da gema ou joia é reduzido à metade. 
+11–15 Enquanto estiver sintonizado com o artefato, você fica 
+cego quando se afasta a mais de 3 metros dele. 
+16–20 Enquanto estiver sintonizado com o artefato, você tem 
+desvantagem em testes de resistência contra veneno. 
+21–30 Enquanto estiver sintonizado com o artefato, você libera 
+um cheiro azedo perceptível a até 3 metros de você. 
+31–35 Enquanto estiver sintonizado com o artefato, toda água 
+benta a até 3 metros é destruída. 
+36–40 Enquanto estiver sintonizado com o artefato, você é 
+fisicamente doente e tem desvantagem em qualquer 
+teste de habilidade ou teste de resistência que use Força 
+ou Constituição. 
+41–45 Enquanto estiver sintonizado com o artefato, seu peso 
+aumenta em 1d4 x 5 quilos. 
+46–50 Enquanto estiver sintonizado com o artefato, sua 
+aparência muda da forma que o Mestre decidir. 
+51–55 Enquanto estiver sintonizado com o artefato, você fica 
+surdo quando se afasta mais de 3 metros dele. 
+56–60 Enquanto estiver sintonizado com o artefato, seu peso 
+diminui em 1d4 x 2,5 quilos. 
+61–65 Enquanto estiver sintonizado com o artefato, você não 
+consegue cheirar. 
+66–70 Enquanto estiver sintonizado com o artefato, chamas 
+não-mágicas se extinguem a até 9 metros de você. 
+71–80 Enquanto estiver sintonizado com o artefato, outras 
+criaturas não podem realizar um descanso curto ou 
+longo enquanto estiverem a menos de 90 metros de 
+você. 
+81–85 Enquanto estiver sintonizado com o artefato, você causa 
+1d6 de dano necrótico a qualquer planta que você tocar 
+que não seja uma criatura. 
+86–90 Enquanto estiver sintonizado com o artefato, animais a 
+até 9 metros de você serão hostis a você. 
+91–95 Enquanto estiver sintonizado com o artefato, você deve 
+comer e beber seis vezes a quantidade normal, a cada 
+dia. 
+96–00 Enquanto estiver sintonizado com o artefato, seu defeito 
+é amplificado de uma forma determinada pelo Mestre. 
+ 
+ 
+PROPRIEDADES PREJUDICIAIS MAIORES 
+d100 
+Propriedade 
+01–05 Enquanto estiver sintonizado com o artefato, seu corpo 
+apodrece ao longo de quatro dias, após isso, o 
+apodrecimento para. Você perde seu cabelo ao final do 
+dia 1, unhas ao final do dia 2, lábios e nariz ao final do 
+dia 3 e orelhas ao final do dia 4. A magia regeneração 
+restaura partes do corpo perdidas. 
+06–10 Enquanto estiver sintonizado com o artefato, você 
+determina sua tendência diariamente, ao amanhecer, 
+ao rolar um d6 duas vezes. Na primeira rolagem, um 1–
+2 indica leal, 3–4 neutro e 5–6 caótico. Na segunda 
+rolagem, um 1–2 indica bom, 3–4 neutro e 5–6 mau. 
+11–15 Da primeira vez que você se sintoniza com o artefato, 
+ele lhe dá uma missão determinada pelo Mestre. Você 
+deve completar esta missão ou será afetado pela magia 
+missão. Uma vez que tenha completado a missão, você 
+não será mais afetado por esta propriedade. 
+16–20 O artefato abriga uma força vital incorpórea que é hostil 
+a você. Toda vez que você usa uma ação para usar uma 
+das propriedades do artefato, existe 50 por cento de 
+chance da força vital tentar sair do artefato e entrar no 
+seu corpo. Se você falhar num teste de resistência de 
+Carisma CD 20, ela é bem sucedida e você se torna um 
+PdM sob controle do mestre até a força vital invasora ser 
+banida usando mágica como da magia dissipar o bem e 
+mal. 
+21–25 Criaturas com nível de desafio 0, assim como plantas 
+que não sejam criatura, caem a 0 pontos de vida 
+quando estiverem a 3 metros do artefato. 
+26–30 O artefato aprisiona um slaad da morte (veja o Manual 
+dos Monstros). Cada vez que você usa uma das 
+propriedades do artefato com uma ação, o slaad tem 
+10 por cento de chance de escapar, então aparecendo 
+a 4,5 metros de você e te atacando. 
+31–35 Enquanto estiver sintonizado com o artefato, criaturas 
+de um tipo específico, diferente de humanoide (à 
+escolha do Mestre) sempre serão hostis a você. 
+36–40 O artefato dilui poções mágicas a até 3 metros dele, 
+tornando-as itens não-mágicos. 
+41–45 O artefato apaga pergaminhos mágicos a até 3 metros 
+dele, tornando-os itens não-mágicos. 
+46–50 Antes de usar uma das propriedades do artefato com 
+uma ação, você deve usar uma ação bônus para 
+derramar sangue, ou o seu, ou de uma criatura 
+voluntaria ou de uma criatura incapacitada ao seu 
+alcance, usando uma arma corpo-a-corpo perfurante 
+ou cortante. O alvo sofre 1d4 de dano do tipo 
+apropriado. 
+51–60 Quando você se tornar sintonizado com o artefato, 
+você adquire um tipo de loucura de longa duração (veja 
+o capítulo 9, “Conduzindo o Jogo”).  
+61–65 Você sofre 4d10 de dano psíquico quando se sintoniza 
+com o artefato. 
+66–70 Você sofre 8d10 de dano psíquico quando se sintoniza 
+com o artefato. 
+71–75 Antes de poder se sintonizar com o artefato, você deve 
+matar uma criatura de sua tendência. 
+76–80 Quando você se sintoniza com o artefato, um de seus 
+valores de habilidade é reduzido em 2 aleatoriamente. A 
+magia restauração maior volta a habilidade ao normal. 
+81–85 Cada vez que você se sintonizar com o artefato, você 
+envelhece 3d10 anos. Você deve ser bem sucedido em 
+um teste de resistência de Constituição CD 10 ou 
+morrerá devido ao choque. Se você morrer, você é 
+instantaneamente transformado em uma aparição 
+(veja o Manual dos Monstros) sob controle do Mestre, 
+com o dever de proteger o artefato. 
+ 
+ 
+ 
+
+222 
+ 
+d100 
+Propriedade 
+86–90 Enquanto estiver sintonizado com o artefato, você 
+perde a capacidade de falar. 
+91–95 Enquanto estiver sintonizado com o artefato, você tem 
+vulnerabilidade a todos os danos. 
+96–00 Quando você se sintonizar com o artefato, existe 10 por 
+cento de chance de você atrair a atenção de um deus 
+que enviará um avatar para tirar o artefato de você. O 
+avatar tem a mesma tendência do seu criador e as 
+estatísticas de um empírico (veja o Manual dos 
+Monstros). Uma vez que obtenha o artefato, o avatar 
+desaparece. 
+ 
+DESTRUINDO ARTEFATOS 
+Um artefato deve ser destruído de alguma forma especial. 
+Do contrário, ele é imune a dano. 
+Cada artefato tem uma fraqueza através da qual sua 
+criação pode ser desfeita. Descobrir esta fraqueza pode 
+requerer pesquisa exaustiva ou a realização bem sucedida 
+de uma missão. O Mestre decide como um artefato 
+específico pode ser destruído. Algumas sugestões serão 
+dadas aqui:  
+ O artefato deve ser derretido em um vulcão, forja ou 
+crisol no qual ele foi criado. 
+ O artefato deve ser jogado no Rio Estige. 
+ O artefato deve ser engolido e digerido pelo tarrasque 
+ou algumas outra criatura ancestral. 
+ O artefato deve ser banhado no sangue de um deus ou 
+de um anjo. 
+ O artefato deve ser atingido e despedaçado por uma 
+arma especial construída com esse propósito. 
+ O artefato deve ser pulverizado entre as engrenagens 
+titânicas de Mecânus. 
+ O artefato deve ser devolvido ao seu criado, que pode 
+destruí-lo com seu toque. 
+ 
+EXEMPLOS DE ARTEFATOS 
+Os artefatos apresentados aqui já apareceram em um ou 
+mais mundos de D&D. Use-os como guia quando criar 
+seus próprios artefatos, ou modifique-os da forma que 
+achar adequado. 
+ 
+CETRO DE ORCUS 
+Varinha, artefato (requer sintonização) 
+O sinistro Cetro de Orcus raramente sai de perto de 
+Orcus. O instrumento, tão maligno quanto seu criador, 
+partilha dos objetivos do lorde demônio de exterminar as 
+vidas de todas as coisas vivas e prender o Plano Material 
+no estase da não-vida. Orcus permite que a varinha saia 
+de sua mão de tempos em tempos. Quando faz isso, ela 
+aparece magicamente em qualquer lugar que seu mestre 
+sinta uma oportunidade de completar algum objetivo 
+depravado. 
+Feita de ossos tão duros quanto o ferro, a varinha tem 
+em sua ponta uma caveira magicamente aumentada que 
+já pertenceu a um herói humano assassinado por Orcus. 
+A varinha pode mudar de tamanho magicamente para se 
+acomodar a empunhadura de seu usuário. Plantas 
+murcham, bebidas estragam, carne apodrece e vermes 
+prosperam na presença da varinha. 
+Qualquer criatura, além de Orcus, que tente se 
+sintonizar com a varinha deve ser bem sucedida num 
+teste de resistência de Constituição CD 17. Se obtiver 
+sucesso, a criatura sofre 10d6 de dano necrótico. Se 
+fracassar, a criatura morre e se ergue como um zumbi. 
+Nas mãos de alguém que tenha se sintonizado com ela, 
+a varinha pode ser empunhada como uma maça mágica 
+que concede +3 de bônus nas jogadas de ataque e dano 
+feitas com ela. A varinha causa 2d12 de dano necrótico 
+extra, se atingir. 
+Propriedades Aleatórias. O Cetro de Orcus tem as 
+seguintes propriedades aleatórias:  
+ 2 propriedades benéficas menores 
+ 1 propriedade benéfica maior 
+ 2 propriedades prejudiciais menores 
+ 1 propriedade prejudicial maior 
+As propriedades prejudiciais do Cetro de Orcus são 
+suprimidas enquanto a varinha estiver sintonizada com o 
+próprio Orcus. 
+Proteção. Você ganha +3 de bônus na Classe de 
+Armadura enquanto empunhar a varinha. 
+Magias. A varinha tem 7 cargas. Enquanto estiver 
+empunhando-a, você pode usar uma ação e gastar 1 ou 
+mais cargas para conjurar uma das seguintes magias (CD 
+de resistência 18) através dela: animar mortos (1 carga), 
+círculo da morte (3 cargas), dedo da morte (3 cargas), 
+falar com os mortos (1 carga), malogro (2 cargas) ou 
+palavra de poder matar (4 cargas). A varinha recupera 
+1d4 + 3 cargas gastas diariamente ao amanhecer.  
+Enquanto estiver sintonizado com a varinha, Orcus ou 
+um seguidor abençoado por ele, pode conjurar cada uma 
+das magias da varinha usando 2 cargas a menos (mínimo 
+de 0). 
+Convocar Mortos-vivos. Enquanto estiver 
+empunhando a varinha, você pode usar uma ação para 
+conjurar esqueletos e zumbis, convocando tantos quanto 
+você possa dividir entre 500 pontos de vida, cada morto-
+vivo com a média de pontos de vida (veja o Manual dos 
+Monstros para as estatísticas). Os mortos-vivos erguem-se 
+magicamente do solo ou de alguma outra forma, em um 
+espaço desocupado a até 90 metros de você e obedecem 
+seus comando até serem destruídos ou até o amanhecer 
+do próximo dia, quando eles sucumbirão em pilhas 
+inanimadas de ossos e corpos podres. Quando você usar 
+essa propriedade da varinha, não poderá usa-la 
+novamente até o próximo amanhecer. 
+Enquanto estiver sintonizado com a varinha, Orcus 
+pode invocar qualquer espécie de morto-vivo, não apenas 
+esqueletos e zumbis. Os mortos-vivos não perecem ou 
+desaparecem ao amanhecer do dia seguinte, 
+permanecendo até Orcus dispensa-los. 
+Consciência. O Cetro de Orcus é um item caótico e 
+mau consciente com Inteligência 16, Sabedoria 12 e 
+Carisma 16. Ele tem audição e visão no escuro com 
+alcance de 36 metros. 
+A varinha se comunica telepaticamente com seu 
+portador e pode falar, ler e compreender Abissal e 
+Comum. 
+Personalidade. O propósito da varinha é ajudar a 
+satisfazer o desejo de Orcus de matar tudo no multiverso. 
+A varinha é fria, cruel, niilista e desprovida de senso de 
+humor. 
+A fim de concluir os objetivos de seu mestre, a varinha 
+finge devoção ao seu usuário atual e faz promessas 
+grandiosas que ela não tem a menor intenção de cumpri, 
+como jurar ajudar seu usuário a despojar Orcus. 
+Destruindo a Varinha. Destruir o Cetro de Orcus 
+requer que ele seja levado para o Plano da Energia 
+Positiva pelo herói ancestral cujo crânio ornamenta ele. 
+
+223 
+ 
+Para que isso aconteça, o herói há muito perdido deve 
+primeiro ser trazido de volta a vida – uma tarefa nada 
+fácil, dado ao fato que Orcus aprisionou a alma do herói e 
+mantem ela escondida e bem guardada. 
+Banhar a varinha em energia positiva faz com que ela 
+rache e exploda, mas, a não ser que as condições acima 
+sejam atendidas, a varinha se reconstrói 
+instantaneamente na camada de Orcus no Abismo. 
+ 
+ESPADA DE KAS 
+Arma (espada longa), artefato (requer sintonização) 
+Quando Vecna cresceu em poder, ele escolheu um tenente 
+maligno e cruel, Kas Mão Sangrenta, para agir como seu 
+guarda-costas e braço direito. Este vilão desprezível 
+serviu como conselheiro, senhor da guerra e assassino. 
+Seus sucessos atraíram a admiração de Vecna e uma 
+recompensa: uma espada de linhagem tão negra quanto o 
+homem que a empunharia. 
+Por muito tempo, Kas serviu lealmente o lich, mas 
+conforme Kas crescia em poder, também crescia em 
+arrogância. Sua espada o incitou a suplantar Vecna, 
+assim ele poderia governar o império do lich no lugar de 
+Vecna. As lendas contam que a destruição de Vecna veio 
+das mãos de Kas, mas Vecna também trouxe a desgraça 
+para seu tenente rebelde, deixando apenas a espada de 
+Kas para trás. O mundo ficou mais iluminado depois 
+disso. 
+A Espada de Kas é uma espada longa mágica 
+consciente que concede +3 de bônus nas jogadas de ataque 
+e dano feitas com ela. Ela atinge um acerto crítico numa 
+rolagem 19 ou 20 e causa 2d10 de dano cortante extra 
+contra mortos-vivos. 
+Se a espada não for banhada em sangue dentro de 1 
+minuto após ser sacada de sua bainha, seu usuário deve 
+realizar um teste de resistência de Carisma CD 15. Se 
+obtiver sucesso, ele sofre 3d6 de dano psíquico. Se 
+fracassar, o portador é dominado pela espada, como pela 
+magia dominar monstro, e a espada exige ser banhada em 
+sangue. O efeito da magia terminar quando a exigência 
+da espada for cumprida.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Propriedades Aleatórias. A Espada de Kas tem as 
+seguintes propriedades aleatórias:  
+ 1 propriedade benéfica menor 
+ 1 propriedade benéfica maior 
+ 1 propriedade prejudicial menor 
+ 1 propriedade prejudicial maior 
+Espírito de Kas. Enquanto a espada estiver em sua 
+posse, você adiciona um d10 a sua iniciativa no início de 
+cada combate. Além disso, quando você usa uma ação 
+para atacar com a espada, você pode transferir parte ou 
+todo o bônus de ataque dela para sua Classe de 
+Armadura. Os bônus ajustados permanecem em efeito até 
+o início do seu próximo turno. 
+Magias. Enquanto a espada estiver em sua posse, 
+você pode usar uma ação para conjurar uma das 
+seguintes magias (CD de resistência 18) através dela: 
+convocar relâmpagos, palavra divina ou dedo da morte. 
+Uma vez que tenha usado a espada para conjurar uma 
+magia, você não poderá conjurar essa magia novamente 
+através dela até o próximo amanhecer. 
+Consciência. A Espada de Kas é uma arma caótica e 
+má consciente com Inteligência 15, Sabedoria 13 e 
+Carisma 16. Ela tem audição e visão no escuro com 
+alcance de 36 metros. 
+A arma se comunica telepaticamente com seu portador 
+e pode falar, ler e compreender Comum. 
+Personalidade. O propósito da espada é trazer ruína 
+a Vecna. Matando os adoradores de Vecna, destruindo os 
+trabalhos do lich e frustrando suas maquinações, tudo 
+ajuda a cumpri seu objetivo. 
+A Espada de Kas também busca destruir qualquer um 
+corrompido pelo Olho e Mão de Vecna. A obsessão da 
+espada com esses artefatos eventualmente se torna uma 
+fixação para seu portador. 
+Destruindo a Espada. Uma criatura sintonizada 
+tanto com o Olho de Vecna quanto com a Mão de Vecna 
+pode usar a propriedade de desejo da combinação dos 
+artefatos para desfazer a Espada de Kas. A criatura   
+deve conjurar a magia desejo e fazer um teste de   
+Carisma resistido por um teste de Carisma da espada. A 
+espada deve estar a até 9 metros da criatura, ou a magia 
+falha. Se a espada vencer a disputa, nada acontece e a 
+magia desejo é desperdiçada. Se a espada perder a 
+disputa, ela é destruída. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+224 
+ 
+LIVRO DA ESCURIDÃO PERVERSA 
+Item maravilhoso, artefato (requer sintonização) 
+O conteúdo deste torpe manuscrito de maldade inefável é 
+a comida e bebida daqueles que servem o mal. Não se tem 
+notícia de nenhum mortal que conheça os segredos que 
+ele contém, conhecimento tão horrendo que mesmo um 
+vislumbre de suas páginas rabiscadas é um convite à 
+loucura. 
+Muitos acreditam que o deus-lich Vecna, é o autor do 
+Livro da Escuridão Perversa. Ele registrou nessas 
+páginas cada ideia doentia, cada pensamento desvairado 
+e cada exemplo de magia negra com que ele se deparou ou 
+concebeu. Vecna cobriu cada tópico vil que ele pode, 
+fazendo do livro um catálogo macabro de todos os erros 
+mortais. 
+Outros praticantes do mal tiveram posse do livro e 
+adicionaram suas próprias experiências ao catálogo de 
+conhecimento maligno. Suas adições são claras, os 
+escritores de trabalhos posteriores costuraram tudo que 
+eles escreveram no tomo ou, em alguns casos, fizeram 
+anotações e adições ao texto existente. Existem  
+passagens em que há páginas faltando, rasgadas ou 
+cobertas completamente por tinta, sangue e riscos no 
+texto original que não podem ser decifrados. 
+A natureza não consegue tolerar a presença do livro. 
+Plantas ordinárias murcha em sua presença, animais não 
+se aproximam dele voluntariamente e o livro 
+gradualmente destrói tudo que toca. Até mesmo a rocha 
+se parte e vira poeira se o livro permanecer em cima por 
+tempo suficiente.  
+Uma criatura sintonizada ao livro deve passar 80 
+horas lendo e estudando-o para absorver seu conteúdo e 
+usurpar seus benefícios. A criatura pode então, 
+livremente modificar o conteúdo do livro, considerando 
+que suas modificações progridam na maldade e expandam 
+o conhecimento já contido nele.  
+Sempre que uma criatura não-maligna se sintonizar 
+com o Livro da Escuridão Perversa, essa criatura deve 
+realizar um teste de resistência de Carisma CD 17. Se 
+fracassar, a tendência da criatura muda para neutro e 
+mau. 
+O Livro da Escuridão Perversa permanece com você 
+apenas enquanto você se esforçar em praticar o mal no 
+mundo. Se você fracassar em realizar pelo menos um ato 
+maligno num período de 10 dias, ou se você praticar um 
+ato benigno voluntariamente, o livro desaparece. Se você 
+morrer enquanto estiver sintonizado com o livro, uma 
+entidade de grande mal reivindicará sua alma. Você não 
+poderá ser trazido de volta a vida por quaisquer meios 
+enquanto sua alma permanecer aprisionada. 
+Propriedades Aleatórias. O Livro da Escuridão 
+Perversa possui as seguintes propriedades aleatórias: 
+ 3 propriedades benéficas menores 
+ 1 propriedade benéfica maiores 
+ 3 propriedades prejudiciais menores 
+ 2 propriedades prejudiciais maiores 
+Valores de Habilidade Ajustados. Após gastar o 
+tempo requerido lendo e estudando o livro, um valor de 
+habilidade, à sua escolha, aumenta em 2, até o máximo de 
+24. Outro valor de habilidade, à sua escolha, é reduzido 
+em 2, até o mínimo de 3. O livro não pode ajustar seus 
+valores de habilidade novamente. 
+Marca das Trevas. Após gastar o tempo requerido 
+lendo e estudando o livro, você adquire uma desfiguração 
+física como um sinal medonho de sua devoção a escuridão 
+perversa. Uma runa maligna pode aparecer no seu rosto, 
+seus olhos podem ficar totalmente negros ou chifres 
+podem nascer na sua testa. Ou você pode ficar mirrado e 
+horrendo, perdendo todos os traços faciais, adquirindo 
+uma língua bifurcada ou alguma outra característica, à  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+escolha do Mestre. A marca das trevas concede a você 
+vantagem em testes de Carisma (Persuasão) feitos ao 
+interagir com criaturas malignas e testes de Carisma 
+(Intimidação) feitos ao interagir com criaturas não-
+malignas. 
+Comandar o Mal. Enquanto estiver sintonizado com 
+o livro e portando-o, você pode usar uma ação para 
+conjurar a magia dominar monstro (CD de resistência 18) 
+em um alvo maligno. Você não pode usar esta propriedade 
+novamente até o próximo amanhecer. 
+ 
+ 
+
+225 
+ 
+CONHECIMENTO VIL 
+O Livro da Escuridão Perversa toca cada mal no cosmos. Um 
+personagem pode usar o conhecimento contido no livro para 
+exumar segredos terríveis que nenhum mortal deveria conhecer. 
+Junto do conteúdo que um personagem poderia encontrar estão 
+os seguintes, mais o que quer que você escolha: 
+ 
+ Apoteose Maligna. O livro poderia conter um ritual que 
+permita que um personagem se transforme em um lich ou 
+cavaleiro da morte. 
+ Nomes Verdadeiros. Os nomes verdadeiros de qualquer 
+número de corruptores poderia estar no livro. 
+ Magia Negra. Diversas magias de maldade horrenda criadas e 
+escolhidas pelo Mestre poderiam estar no livro. Essas magias 
+poderiam impor maldições medonhas, desfigurar outros, 
+requerer sacrifício humano, afligir criaturas com dores 
+excruciantes, espalhar pragas malignas e assim por diante.  
+ 
+Conhecimento Sombrio. Você pode fazer referência 
+ao Livro da Escuridão Perversa sempre que realizar um 
+teste de Inteligência para lembrar informações sobre 
+algum aspecto do mal, como conhecimento sobre 
+demônios. Quando o fizer, dobre seu bônus de proficiência 
+nesse teste. 
+Discurso Obscuro. Enquanto você carregar o Livro 
+da Escuridão Perversa e estiver sintonizado com ele, você 
+pode usar uma ação para recitar palavras das páginas 
+dele em uma linguagem torpe conhecida como Discurso 
+Obscuro. Cada vez que o fizer, você sofre 1d12 de dano 
+psíquico e cada criatura não-maligna a até 4,5 metros e 
+você sofre 3d6 de dano psíquico. 
+Destruindo o Livro. O Livro da Escuridão Perversa 
+permite que páginas sejam arrancadas dele, mas 
+qualquer conhecimento maligno contido nessas páginas 
+encontram seu caminho de volta para o livro 
+eventualmente, geralmente quando um novo autor 
+adiciona páginas ao tomo. 
+Se um solar partir o livro em dois, o livro é destruído 
+por 1d100 anos, após isso, ele se reconstrói em algum 
+canto sombrio do multiverso. 
+Uma criatura sintonizada com o livro por um século ou 
+mais pode exumar uma frase escondida no texto original 
+dele, quando traduzido para Celestial e pronunciada em 
+voz alta, destrói tanto o locutor quanto o livro em um 
+clarão cegante de radiação. Porém, enquanto o mal existir 
+no multiverso, o livro se reformará 1d10 x 100 anos 
+depois. 
+Caso todo o mal seja extirpado do multiverso, o livro se 
+transformará em pó e será destruído para sempre. 
+ 
+LIVRO DOS GRANDES FEITOS 
+Item maravilhoso, artefato (requer sintonização com uma 
+criatura de tendência boa) 
+Tratado definitivo de tudo que é bom no multiverso, o 
+mítico Livro dos Grande Feitos é um símbolo proeminente 
+em muitas religiões. Ao invés de ser uma escritura 
+devotada a uma crença em particular, os diversos autores 
+do livro preencheram suas páginas com suas próprias 
+visões de virtudes reais, provendo direcionamento para 
+derrotar o mal. 
+O Livro dos Grandes Feitos raramente perdura em um 
+lugar. Assim que o livro é lido, ele desaparece e vai para 
+outro canto do multiverso onde sua orientação moral pode 
+trazer luz a um mundo trevoso. Apesar de tentativas de 
+copia-lo terem sido feitas, os esforços em fazê-lo 
+fracassam em capturar a natureza mágica ou em traduzir 
+os benefícios que ele oferece aqueles de coração puro e 
+propósito determinado. 
+Uma fivela pesada, feita para se parecer com asas de 
+anjo, mantem o conteúdo do livro seguro. Apenas uma 
+criatura de tendência boa que se sintonize com o livro 
+pode liberar a fivela que o mantém fechado. Uma vez que 
+o livro seja aberto, a criatura sintonizada deve gastar 80 
+horas lendo e estudando o livro para absorver seu 
+conteúdo e ganhar seus benefícios. Outras criaturas que 
+folhearem as páginas do livro aberto podem ler um texto, 
+mas não captarão nenhum sentido mais profundo e não 
+adquirem qualquer benefício. Uma criatura maligna que 
+tente ler o livro sofre 24d6 de dano radiante. Este dano 
+ignora resistência e imunidade e não pode ser reduzido ou 
+evitado de qualquer forma. Uma criatura reduzida a 0 
+pontos de vida por este dano, desaparece em um clarão 
+cegante e é destruída, deixando seus pertences para trás. 
+ 
+Os benefícios conferidos pelo Livro dos Grandes Feitos 
+duram apenas enquanto você permanecer bom. Se você 
+fracassar em realizar pelo menos um ato de gentileza ou 
+generosidade num período de 10 dias, ou se você realizar 
+um ato maligno voluntariamente, você perde todos os 
+benefícios concedidos pelo livro. 
+Propriedades Aleatórias. O Livro dos Grandes 
+Feitos possui as seguintes propriedades aleatórias: 
+ 2 propriedades benéficas menores 
+ 2 propriedades benéficas maiores 
+Sabedoria Aumentada. Após gastar o tempo 
+necessário lendo e estudando o livro, seu valor de 
+Sabedoria aumenta em 2, até o máximo de 24. Você não 
+pode ganhar esse benefício através desse livro mais de 
+uma vez. 
+Magia Esclarecida. Uma vez que tenha lido e 
+estudado o livro, qualquer espaço de magia que você gaste 
+para conjurar uma magia de clérigo ou paladino conta 
+como um espaço de magia um nível superior. 
+Halo. Uma vez que tenha lido e estudado o livro, você 
+ganha um halo protetor. Este halo emite luz plena num 
+raio de 3 metros e penumbra por mais 3 metros 
+adicionais. Você pode dissipar ou manifestar o halo com 
+um ação bônus. Enquanto estiver presente, o halo dá a 
+você vantagem em testes de Carisma (Persuasão) feitos 
+ao interagir com criaturas boas e testes de Carisma 
+(Intimidação) feitos ao interagir com criaturas malignas. 
+Além disso, corruptores e mortos-vivos dentro da luz 
+plena do halo fazem jogadas de ataque contra você com 
+desvantagem. 
+Destruindo o Livro. Existem rumores que o Livro dos 
+Grandes Feitos não pode ser destruído enquanto o bem 
+existir no multiverso. Porém, imergir o livro no Rio Estige 
+remove todas as escritas e imagens de suas páginas e 
+deixa o livro sem poderes por 1d100 anos. 
+ 
+MACHADO DOS LORDES ANÕES 
+Arma (machado de batalha), artefato (requer 
+sintonização) 
+Vendo o risco que seu povo enfrentava, um jovem príncipe 
+anão veio a crer que seu povo precisava de algo para uni-
+lo. Então, ele decidiu forjar uma arma que seria tal 
+símbolo. 
+Aventurando-se nas profundezas abaixo das 
+montanhas, mais fundo que qualquer anão já havia ido, o 
+jovem príncipe chegou ao coração ardente de um grande 
+vulcão. Com a ajuda de Moradin, o deus anão da criação, 
+ele primeiro construiu quatro grandes ferramentas: a 
+Picareta Brutal, a Forja do Coração da Terra, a Bigorna 
+das Canções e o Martelo Modelador. Com eles, ele forjou o 
+Machado dos Lordes Anões. 
+Armado com o artefato, o príncipe retornou aos clãs 
+anões e trouxe paz. Seu machado acabou com rancores e 
+respondeu as desavenças. Os clãs se tornaram aliados e 
+afastaram seus inimigos, entrando numa era de 
+prosperidade. Este jovem anão é lembrando como o 
+Primeiro Rei. Quando ele envelheceu, passou a arma, que 
+
+226 
+ 
+se tornou o emblema do cargo, ao seu herdeiro. Os 
+herdeiros de direito passaram o machado a diante por 
+muitas gerações. 
+Posteriormente, em uma era de trevas marcada pela 
+traição e maldade, o machado se perdeu em uma 
+sangrenta guerra civil fomentada pela ganância por seu 
+poder e pela posição que ele outorga. Séculos depois, os 
+anões ainda procura pelo machado e muitos aventureiros 
+fizeram carreira atrás de rumores e saqueando câmaras 
+antigas para encontra-lo. 
+Arma Mágica. O Machado dos Lordes Anões é uma 
+arma mágica que concede +3 de bônus nas jogadas de 
+ataque e dano feitas com ele. O machado também 
+funciona como um cinto dos anões, um arremessador  
+anão e uma espada decepadora. 
+Propriedades Aleatórias. O machado tem as 
+seguintes propriedades determinadas aleatoriamente: 
+ 2 propriedades benéficas menores 
+ 1 propriedade benéfica maior 
+ 2 propriedades prejudiciais menores 
+Bênçãos de Moradin. Se você for um anão 
+sintonizado com o machado, você ganha os seguintes 
+benefícios: 
+ Você tem imunidade a dano de veneno. 
+ O alcance da sua visão no escuro aumenta em 18 
+metros. 
+ Você ganha proficiência com ferramentas de artesão 
+relacionadas a ferraria, cervejaria e pedraria. 
+Conjurar Elemental da Terra. Se você estiver 
+empunhando o machado, você pode usar sua ação para 
+conjurar a magia conjurar elemental através dele, 
+invocando um elemental da terra. Você não pode usar 
+esta propriedade novamente até o próximo amanhecer. 
+ 
+Viajar pelas Profundezas. Você pode usar uma ação 
+para tocar o machado em uma peça fixa de alvenaria anã 
+e conjurar a magia teletransporte através dele. Caso seu 
+destino intencional seja no subterrâneo, não existe chance 
+de falha ou de ir para um lugar indesejado. Você não pode 
+usar essa propriedade novamente até que 3 dias se 
+passem. 
+Maldição. O machado carrega uma maldição que 
+afeta qualquer não-anão que se sintoniza com ele. Mesmo 
+que a sintonização termina, a maldição persiste. A cada 
+dia passado, a aparência física e estatura da criatura se 
+torna mais parecida com a anã. Após sete dias, a criatura 
+se parecerá com um anão típico, mas a criatura nem 
+perde seus traços raciais nem adquire os de um anão. As 
+mudanças físicas causadas pelo machado não são 
+consideradas de natureza mágica (e, por isso, não podem 
+ser dissipadas), mas elas podem ser desfeitas por 
+qualquer efeito que remova uma maldição, como as 
+magias restauração maior ou remover maldição. 
+Destruindo o Machado. A única forma de destruir o 
+machado é derrete-lo na Forja do Coração da Terra, onde 
+ele foi criado. Ele deve permanecer na forja ardente por 
+quinze anos, até finalmente sucumbir ao fogo e ser 
+consumido. 
+ 
+OLHO E MÃO DE VECNA 
+Item maravilhoso, artefato (requer sintonização) 
+Raramente o nome de Vecna é falado, exceto em voz 
+baixa. Vecna foi, em seu tempo, um dos mais poderosos de 
+todos os magos. Através de magia negra e conquista, ele 
+forjou um terrível império. Mesmo com todo seu poder, 
+Vecna não poderia escapar de sua própria mortalidade. 
+Ele começou a temer a morte e trilhou um caminho para 
+prevenir que seu fim chegasse. 
+Orcus, o príncipe demônio dos mortos-vivos, ensinou a 
+Vecna um ritual que permitiria que ele vivesse como um 
+lich. Além da morte, ele se tornou o maior de todos os 
+liches. Mesmo conforme seu corpo gradualmente 
+murchava e apodrecia, Vecna continuou a expandir seu 
+domínio maligno. De tão formidável e horrendo que era 
+seu temperamento que seus subordinados temiam falar 
+seu nome. Ele era O Sussurrado, o Mestre do Trono da 
+Aranha, o Rei Imortal e o Senhor da Torre Apodrecida. 
+Alguns dizem que o tenente de Vecna, Kas, cobiçou o 
+Trono da Aranha para si, ou que a espada que seu senhor 
+fez para ele o seduziu a se rebelar. Qualquer que seja a 
+razão, Kas levou o governo do Rei Imortal ao fim em uma 
+terrível batalha que deixou a torre de Vecna em uma 
+pilha de cinzas. De Vecna, tudo que restou foram uma 
+mão e um olho, artefatos macabros que ainda buscam 
+servir à vontade do Sussurrado no mundo. 
+O Olho de Vecna e a Mão de Vecna podem ser 
+encontrados juntos ou separados. O olho parece um órgão 
+avermelhado recém-arrancado da órbita. A mão é uma 
+extremidade esquerda mumificada e atrofiada. 
+Para se sintonizar com a mão, você deve arrancar seu 
+próprio olho e empurrar o artefato contra a órbita vazia. 
+O olho se enxerta sozinho a sua cabeça e permanece nela 
+até você morrer. Uma vez colocado, o olho se transforma 
+em um olho dourado com uma pupila fendada, similar à 
+de um gato. Se o olho for removido, você morre. 
+Para se sintonizar com a mão, você deve decepar sua 
+mão esquerda até o pulso e apertar o artefato contra o 
+cepo. A mão se enxerta sozinha ao seu braço e se torna 
+um apêndice funcional. Se a mão for removida, você 
+morre. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+227 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Propriedades Aleatórias. O Olho de Vecna e a Mão 
+de Vecna cada um, tem as seguintes propriedades 
+aleatórias:  
+ 1 propriedade benéfica menor 
+ 1 propriedade benéfica maior 
+ 1 propriedade prejudicial menor 
+Propriedades do Olho. Sua tendência muda para 
+neutro e mau e você adquire os seguintes benefícios:  
+ Você tem visão verdadeira. 
+ Você pode usar uma ação para ver como se estivesse 
+usando um anel de visão de raio-X. Você pode terminar 
+o efeito com uma ação bônus. 
+ O olho tem 8 cargas. Você pode usar uma ação e gastar 
+1 ou mais cargas para conjurar uma das seguintes 
+magias (CD de resistência 18) através dele: ataque 
+visual (4 cargas), clarividência (2 cargas), coroa da 
+loucura (1 carga), desintegrar (4 cargas) ou dominar 
+monstro (5 cargas). O olho recupera 1d4 + 4 cargas 
+gastas diariamente ao amanhecer. Cada vez que você 
+conjurar uma magia através do olho, existe 5 por cento 
+de chance de Vecna arrancar sua alma do seu corpo, 
+devora-la e então tomar controle do corpo como uma 
+marionete. Se isso acontecer, você se torna um PdM 
+sob controle do Mestre. 
+Propriedades da Mão. Sua tendência muda para 
+neutro e mau e você adquire os seguintes benefícios:  
+ Seu valor de Força se torna 20, a não ser que já seja 20 
+ou maior. 
+ Qualquer ataque corpo-a-corpo com magia que você 
+faça com a mão e qualquer ataque corpo-a-corpo com 
+arma feito com uma arma empunhada pela mão causa 
+2d8 de dano de frio extra, se atingir. 
+ A mão tem 8 cargas. Você pode usar uma ação e gastar 
+1 ou mais cargas para conjurar uma das seguintes 
+magias (CD de resistência 18) através dela: dedo da 
+morte (5 cargas), lentidão (2 cargas), sono (1 carga) ou 
+teletransporte (3 cargas). A mão recupera 1d4 + 4 
+cargas gastas diariamente ao amanhecer. Cada vez 
+que você conjura uma magia através da mão, ela 
+conjura a magia sugestão em você (CD de resistência 
+18), exigindo que você cometa um ato maligno. A mão 
+deveria ter um ato específico em mente ou pode deixar 
+que você decida. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Propriedades do Olho e da Mão. Se você estiver 
+sintonizado tanto com o olho quanto com a mão, você 
+adquire os seguintes benefícios adicionais:  
+ Você é imune a doenças e veneno. 
+ Usar a visão de raio-X do olho nunca faz com que você 
+sofra exaustão. 
+ Você experimenta premonições do perigo e, a não ser 
+que esteja incapacitado, não pode ser surpreendido. 
+ Se você começar seu turno com pelo menos 1 ponto de 
+vida, você recupera 1d10 pontos de vida. 
+ Se uma criatura tiver um esqueleto, você pode tentar 
+transformar os ossos dela em geleia com um toque da 
+Mão de Vecna. Você pode fazê-lo usando uma ação 
+para realizar um ataque corpo-a-corpo contra uma 
+criatura ao seu alcance, usando seu ataque corpo-a-
+corpo com arma ou com magias, à sua escolha. Se 
+atingir, o alvo deve ser bem sucedido num teste de 
+resistência de Constituição CD 18, ou cairá a 0 pontos 
+de vida. 
+ Você pode usar uma ação para conjurar desejo. Esta 
+propriedade não pode ser usada novamente até que 30 
+dias se passem. 
+Destruindo o Olho e a Mão. Se o Olho de Vecna e a 
+Mão de Vecna estiverem ambos presos a mesma criatura 
+e a criatura seja morta pela Espada de Kas, tanto o olho 
+quanto a mão se entrarão em combustão, tornando-se 
+cinzas e sendo destruídos para sempre. Qualquer outra 
+tentativa de destruir o olho ou a mão parecem funcionar, 
+mas os artefatos reaparecem em um dos muitos cofres 
+escondidos de Vecna, onde aguardam para serem 
+redescobertos. 
+ 
+ORBE DOS DRAGÕES 
+Item maravilhoso, artefato (requer sintonização) 
+Há eras atrás, no mundo de Krynn, elfos e humanos 
+travaram uma terrível guerra contra os dragões malignos. 
+Quando o mundo parecia condenado, os magos da Torre 
+da Alta Feitiçaria se uniram e fizeram sua maior mágica, 
+forjando cinco Orbes dos Dragões (ou Orbes Dracônicas) 
+para ajudar a derrotar os dragões. Uma orbe foi levada 
+para cada uma das cinco torres e lá elas foram usadas 
+

@@ -1,0 +1,290 @@
+Title: Pontos de Experiência
+Pages: 261-263
+
+261 
+ 
+LOUCURA DE LONGA DURAÇÃO 
+d100 Efeito (dura 1d10 x 10 horas) 
+01–10 O personagem se sente obrigado a repetir uma atividade 
+específica de novo e de novo, como lavar as mãos, tocar 
+em coisas, rezar ou contar moedas. 
+11–20 O personagem experimenta uma alucinação vívida e tem 
+desvantagem em testes de habilidade. 
+21–30 O personagem sofre de paranoia extrema. Ele tem 
+desvantagem em testes de Sabedoria e Carisma. 
+31–40 O personagem considera algo (geralmente a fonte de sua 
+loucura) intensamente repulsivo, como se tivesse sido 
+afetado pelo efeito de antipatia da magia 
+antipatia/simpatia. 
+41–45 O personagem experimenta uma alucinação poderosa. 
+Escolha uma poção. O personagem imagina estar sob 
+efeito dela. 
+46–55 O personagem fica ligado a um “talismã da sorte”, como 
+uma pessoa ou objeto e tem desvantagem nas jogadas 
+de ataque, testes de habilidade e testes de resistência 
+enquanto estiver a mais de 9 metros dele. 
+56–65 O personagem fica cego (25%) ou surdo (75%). 
+66–75 O personagem experimenta tremores e tiques 
+incontroláveis, que impõem desvantagem em jogadas de 
+ataque, testes de habilidade e testes de resistência que 
+envolvam Força ou Destreza.  
+76–85 O personagem sofre de amnesia parcial. Ele sabem quem 
+ele é e mantem seus traços raciais e características de 
+classe, mas não reconhece outras pessoas ou lembra de 
+qualquer coisa que tenha acontecido antes da loucura 
+afeta-lo. 
+86–90 Sempre que o personagem sofrer dano, ele deve ser bem 
+sucedido num teste de resistência de Sabedoria CD 15 ou 
+será afetado como se tivesse fracassado no teste de 
+resistência contra a magia confusão. O efeito de 
+confusão dura por 1 minuto. 
+91–95 O personagem perde a capacidade de falar. 
+96–00 O personagem cai inconsciente. Nenhuma quantidade de 
+empurrões ou dano conseguem acorda-lo. 
+ 
+CURANDO A LOUCURA 
+Uma magia acalmar emoções pode suprimir os efeitos de 
+loucura, enquanto que a magia restauração menor pode 
+livrar um personagem da loucura de curta duração e de 
+longa duração. Dependendo da fonte da loucura, remover 
+maldição ou dissipar o mal também podem se mostrar 
+eficientes. Uma magia restauração maior ou mágica mais 
+poderosa é necessária para livrar um personagem de uma 
+loucura permanente. 
+ 
+PONTOS DE EXPERIÊNCIA 
+Pontos de Experiência (XP) abastecem o avanço de nível 
+dos personagens dos jogadores e é a recompensa mais 
+frequente por completar encontros de combate. 
+Cada monstros tem um valor de XP baseado em seu 
+nível de desafio. Quando os aventureiros derrotam um ou 
+mais monstros – geralmente ao matar, afugentar ou 
+captura-los – eles dividem o valor total de XP dos 
+monstros igualmente entre eles. Se o grupo receber uma 
+assistência substancial de um ou mais PdMs, inclua esses 
+PdMs como membros do grupo quando for dividir o XP. 
+(Já que os PdMs tornar a luta mais fácil, os personagens 
+individuais recebem menos XP.) 
+O capítulo 3, “Criando Aventuras” fornece orientações 
+para definir encontros de combate usando pontos de 
+experiência. 
+ 
+LOUCURA PERMANENTE 
+d100 Defeito (dura até ser curada) 
+01–15 “Estar bêbado me mantem são.” 
+16–25 “Eu guardo tudo que encontro.” 
+26–30 “Eu tento me parecer mais com alguém que conheço – 
+adotando seu estilo de roupa, maneirismos e nome.” 
+31–35 “Eu devo distorcer a verdade, exagerar ou mentir 
+abertamente para ser interessante para outras pessoas.” 
+36–45 “Alcançar meus objetivos é a única coisa que me importa, 
+e eu vou ignorar todo o resto para perseguir isso.” 
+46–50 “Eu acho difícil me importar com qualquer coisa que 
+esteja ao meu redor.” 
+51–55 “Eu não gosto da forma como as pessoas me jugam o 
+tempo todo.” 
+56–70 “Eu sou o mais esperto, sábio, forte, rápido e belo de 
+todas as pessoas que conheço.” 
+71–80 “Eu estou convencido que inimigos poderosos estão me 
+caçando e seus agentes estão em todo canto. Eu tenho 
+certeza que estão me observando o tempo todo.” 
+81–85 “Só existe uma pessoa em quem posso confiar. E apenas 
+eu posso ver esse amigo especial.” 
+86–95 “Eu não consigo levar nada a sério. Quanto mais séria a 
+situação, mais engraçada eu a considero.” 
+96–00 “Eu descobri que eu realmente adoro matar pessoas.” 
+ 
+PERSONAGENS AUSENTES 
+Geralmente, os aventureiros ganham experiência apenas 
+pelos encontros que eles participam. Se um jogador 
+estiver ausente de uma sessão, o personagem do jogador 
+não recebe pontos de experiência. 
+Com o tempo, você pode acabar com uma brecha de 
+nível entre os personagens dos jogadores que nunca 
+faltam uma sessão e os personagens que pertencem a 
+jogadores que tem uma frequência mais esporádica. Não 
+tem nada de errado nisso. Uma brecha de dois ou três 
+níveis entre personagens diferentes no mesmo grupo não 
+irá arruinar o jogo para ninguém. Alguns Mestres tratam 
+o XP como uma recompensa por participação no jogo e 
+manter-se com o resto do grupo é um bom incentivo para 
+os jogadores comparecerem ao máximo de sessões 
+possíveis.  
+Como uma alternativa, dê aos personagens ausentes o 
+mesmo XP que os outros personagens ganharam em cada 
+sessão, mantendo o grupo no mesmo nível. Poucos 
+jogadores irão perder a diversão do jogo intencionalmente 
+apenas por saberem que receberão XP por isso, mesmo 
+que não apareçam. 
+ 
+DESAFIOS SEM COMBATE 
+Você decide se concede experiência para os personagens 
+por superarem desafios fora de combate. Se os 
+aventureiros completarem uma negociação tensa com um 
+barão, forjarem um acordo de comércio com um clã de 
+anões carrancudos ou navegarem com sucesso pelo 
+Abismo da Condenação, você poderia decidir que eles 
+merecem uma recompensa de XP. 
+Como um ponto de partida, use as regras para 
+construção de encontros de combate no capítulo 3 para 
+calcular a dificuldade do encontro. Então, conceda aos 
+personagens XP como se eles tivessem vencido um 
+encontro de combate com a mesma dificuldade, mas 
+apenas se o encontro envolver um risco significante de 
+fracasso. 
+ 
+ 
+ 
+
+262 
+ 
+ETAPAS 
+Você também pode conceder XP quando os personagens 
+completarem etapas significativas. Quando estiver 
+preparando sua aventura, defina certos eventos ou 
+desafios como etapas, como nos exemplos a seguir: 
+ Concluir um de uma série de objetivos necessários 
+para completar a aventura. 
+ Descobrir um local ou pedaço de informação escondido 
+relevante para a aventura. 
+ Alcançar um destino importante.  
+Quando conceder XP, trate uma etapa maior como um 
+encontro difícil e uma etapa menor como um encontro 
+fácil. 
+Se você deseja recompensar seus jogadores pelo 
+progresso deles na aventura com algo além de XP e 
+tesouros, dê a eles pequenas recompensas adicionais nos 
+pontos de etapa. Aqui vão alguns exemplos: 
+ Os aventureiros ganham o benefício de um descanso 
+curto. 
+ Os personagens podem recuperar um Dado de Vida ou 
+um espaço de magia de nível baixo. 
+ Os personagens podem recuperar o uso de itens 
+mágicos que tenham gasto seus usos limitados. 
+ 
+AVANÇO DE NÍVEL SEM XP 
+Você pode abolir os pontos de experiência completamente 
+e controlar a taxa de avança dos personagens. Avance os 
+personagens baseado em quantas sessões eles jogaram, ou 
+quando eles completarem objetivos de história 
+significantes na campanha. Em ambos os casos, diga aos 
+jogadores quando os personagens deles ganham um nível. 
+Esse método de avanço de nível pode ser 
+particularmente útil se sua campanha não incluir muito 
+combate, ou incluir tantos combates que monitorar o XP 
+se torna cansativo. 
+ 
+AVANÇO BASEADO EM SESSÃO 
+Uma boa taxa de avanço baseado em sessão é fazer com 
+que os personagens alcancem o 2° nível após a primeira 
+sessão de jogo, o 3° nível após outra sessão e o 4° nível 
+após mais duas sessões. Então gaste duas ou três sessões 
+para cada nível subsequente. Essa taxa simula a taxa de 
+avanço padrão, assumindo que as sessões tenham 
+aproximadamente quatro horas de duração. 
+ 
+AVANÇO BASEADO EM HISTÓRIA 
+Quando você deixa que a história da campanha conduza o 
+avanço, você concede níveis quando os aventureiros 
+completam objetivos significativos na campanha. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+263 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+

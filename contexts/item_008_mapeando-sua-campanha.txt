@@ -1,0 +1,133 @@
+Title: Mapeando Sua Campanha
+Pages: 14-14
+
+14 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MAPEANDO SUA CAMPANHA 
+Quando estiver criando o mundo onde sua campanha 
+acontece, você vai querer um mapa. Você pode realizar 
+uma de duas abordagens sobre isso: de cima para baixo 
+ou de baixo para cima. Alguns Mestres gostam de 
+começar de cima, criando a imagem mais ampla do 
+mundo no começo da campanha ao criar um mapa que 
+mostrar continentes inteiros, então imergindo em áreas 
+menores. Outros Mestres preferem ir na direção oposta, 
+começando com uma área de campanha menor que será 
+mapeada numa escala de província ou de reino, então 
+expandindo à medida que as aventuras levam os 
+personagens para novos territórios. 
+Qualquer que seja a abordagem que você tome, 
+hexágonos funcionam bem para mapear os ambientes 
+externos onde as viagens podem ir em qualquer direção e 
+calcular distâncias pode ser importante. Uma única folha 
+de papel hexagonal com 2 hexágonos por centímetro é 
+ideal para a maioria dos mapas. Use uma escala para o 
+seu mapa que melhor se encaixe no nível de detalhes que 
+você deseja. O capítulo 5 oferece mais informações sobre a 
+criação e mapeamento de áreas selvagens. 
+ 
+ESCALA DE PROVÍNCIA 
+Para as áreas mais detalhadas do seu mundo, use uma 
+escala de província onde cada hexágono representa 1,5 
+quilômetro. Um mapa de página inteira nessa escala 
+representa uma área que pode ser coberta em um dia de 
+viagem, em qualquer direção, do centro do mapa, 
+assumindo que o terreno é limpo. Como tal, uma escala de 
+província é uma escala útil para mapear a área inicial de 
+uma campanha (veja “Criando uma Campanha”, mais 
+adiante nesse capítulo) ou qualquer local onde você deseje 
+monitorar os movimentos dos aventureiros em horas ao 
+invés de dias. 
+O solo coberto por uma área desse tamanho irá incluir 
+trechos largos de um tipo de terreno predominante, 
+intercalado por outros tipos de terreno isolados. 
+Uma região de assentamento mapeada nessa escala 
+pode conter uma cidade e oito a doze vilas ou aldeias 
+agrícolas. Uma região mais selvagem poderá conter 
+apenas um forte ou até mesmo nenhum assentamento. 
+Você também pode indicar a extensão de campos agrícolas 
+limpos que rodeiam cada cidade ou metrópole. Em um 
+mapa com escala de província, isso será mostrado como 
+um cinturão de alguns hexágonos de espessura rodeando 
+cada cidade ou metrópole. Até as menores vilas exploram 
+a maior parte do terreno arável dentro de 1,5 a 3 
+quilômetros. 
+ 
+ 
+  
+ 
+ESCALA DE REINO 
+Num mapa com escala de reino, cada hexágono 
+representa 9 quilômetros. Um mapa nessa escala cobre 
+uma grande região, do tamanho da Grã-Bretanha ou 
+metade do tamanho do estado da Califórnia. Existe muito 
+espaço para se aventurar. 
+O primeiro passo para mapear uma região nessa 
+escala é desenhar as linhas costeiras e quaisquer grandes 
+corpos de água na área. A região não possui litoral ou é 
+costeira? Uma região costeira pode incluir arquipélagos 
+de ilhas e uma área não-litorânea pode ter um mar 
+interno ou grandes lagos. Alternativamente, a região 
+poderia consistir de uma única grande ilha, ou um canal 
+ou península com diversas linhas costeiras. 
+Depois, desenhe quaisquer grandes cadeias 
+montanhosas. Os sopés fazem a transição entre uma 
+montanha e terras baixas e largos percursos de colinas 
+podem pontuar a região. 
+Isso deixa o resto do seu mapa para terrenos 
+relativamente planos: pradarias, pântanos e similares. 
+Coloque esses elementos onde você achar que se 
+encaixam. 
+Mapeie o curso de quaisquer rios que corram através 
+da área. Os rios nascem nas montanhas ou no interior de 
+áreas onde a chuva é frequente, seguindo para um grande 
+corpo de água mais próximo que não requeira que o rio 
+atravesse por altas elevações. Afluentes juntam-se aos 
+rios à medida que ele cresce e se move para um lago ou 
+para o mar. 
+Finalmente, coloque as maiores metrópoles e cidades 
+da região. Nessa escala, você não precisa se preocupar 
+com as cidades e vilas pequenas, ou em mapear cada 
+cinturão de terreno agrícola. No entanto, uma região de 
+assentamento desse tamanho pode facilmente ter entre 
+oito e doze cidades ou metrópoles no mapa.  
+ 
+ESCALA CONTINENTAL 
+Para mapear um continente inteiro, use uma escala onde 
+cada hexágono representa 90 quilômetros. Nessa escala, 
+você não pode ver nada além do formato das linhas 
+costeiras, das maiores cadeias de montanha, grandes rios, 
+lagos imensos e fronteiras políticas. Um mapa nessa 
+escala é melhor para mostrar como os diversos mapas de 
+escala de reino se encaixam, ao invés de monitorar o 
+movimento dos aventureiros dia-a-dia. 
+O mesmo processo que você usou para mapear uma 
+região na escala de reino funciona para mapear um 
+continente inteiro. Um continente pode ter entre oito e 
+doze grandes metrópoles que mereçam ser mostradas no 
+mapa, a maioria sendo grandes centros comerciais e as 
+capitais dos reinos. 
+ 
+COMBINANDO ESCALAS 
+Qualquer que seja a escala com a qual você começou, é 
+fácil se aproximar ou se afastar no seus mapas. Numa 
+escala continental, 1 hexágono representa a mesma área 
+que 10 hexágonos em uma escala de reino.  Duas cidades 
+que estiverem a 3 hexágonos (270 quilômetros) de 
+distância no seu mapa continental, estarão a 30 
+hexágonos de distância num mapa de reino, se situando 
+nos extremos opostos da região que você esteja 
+detalhando. Na escala de reino, 1 hexágono é igual a 6 
+

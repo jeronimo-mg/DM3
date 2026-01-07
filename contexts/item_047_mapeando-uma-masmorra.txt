@@ -1,0 +1,414 @@
+Title: Mapeando uma Masmorra
+Pages: 102-104
+
+102 
+ 
+primeiro passo da fundação de um império. Tais criaturas 
+podem chegar aos aventureiros com uma oferta de 
+aliança, esperando impedir os aventureiros de chegarem 
+ao seu covil e para garantir ajuda contra seus inimigos. 
+Dê vida aos PdMs líderes desses grupos como descrito no 
+capítulo 4, personificando suas personalidades, objetivos e 
+ideais. Então, use esses elementos para moldar a reação 
+da chegada dos aventureiros ao território deles. 
+ 
+ECOLOGIA DA MASMORRA 
+Uma masmorra habitada tem seu próprio ecossistema. As 
+criaturas que vivem nela precisam comer, beber, respirar 
+e dormir, exatamente como as criaturas no ambiente 
+selvagem fazem. Predadores precisam ser capazes de 
+buscar presas e criaturas inteligentes buscam por covis 
+que ofereçam a melhor combinação de ar, comida, água e 
+segurança. Mantenha esses fatores em mente quando 
+estiver planejando uma masmorra que você deseja que 
+seja convincente para os jogadores. Se uma masmorra não 
+tiver um pouco de lógica interna, os aventureiros irão 
+achar difícil tomar decisões razoáveis dentro desse 
+ambiente. 
+Por exemplo, personagens que encontrem um poço de 
+água fresco em uma masmorra podem fazer a suposição 
+lógica eu muitas das criaturas que habitam a masmorra 
+vem até esse local para beber. Os aventureiros poderiam 
+armar uma emboscada no poço. Igualmente, portas 
+trancadas – ou mesmo portas que requeiram mãos para 
+serem aberas – podem restringir o movimento de algumas 
+criaturas. Se todas as portas em uma masmorra 
+estiverem fechadas, os jogadores ficaram se perguntando 
+como os vermes da carniça ou stirges que eles encontram 
+repetidamente conseguem sobreviver. 
+ 
+DIFICULDADE DE ENCONTRO 
+Você pode estar inclinado a aumentar a dificuldade de 
+encontro conforme os jogadores descem mais fundo na 
+masmorra, como uma forma de manter a masmorra 
+desafiadora à medida que os personagens ganham níveis 
+ou para inflar a tensão. Porém, essa abordagem pode 
+transformar a masmorra em um triturador. Uma 
+abordagem melhor é incluir encontros de dificuldade 
+variadas por ela toda. O contraste entre encontros fáceis e 
+difíceis, assim como entre encontros simples e complexos, 
+encoraja os personagens a variar suas táticas e impede 
+que os encontros pareçam iguais.  
+ 
+MAPEANDO UMA MASMORRA 
+Cada masmorra precisa de um mapa para mostrar sua 
+estrutura. O local, criador, propósito, história e 
+habitantes da masmorra deveriam dar a você um ponto 
+de partida para desenhar seu mapa de masmorra. Se você 
+precisar de inspiração adicional, você pode encontrar 
+mapas prontos de graça disponíveis para uso na Internet, 
+ou mesmo usar um mapa de um local do mundo real. 
+Alternativamente, você pode tirar um mapa de uma 
+aventura oficial ou gerar um complexo de masmorras 
+aleatoriamente usando as tabelas apresentadas no 
+apêndice A. 
+Uma masmorra pode variar de tamanho desde 
+algumas poucas câmaras em um templo arruinado até 
+enormes complexos de salas e passagens estendendo-se 
+por centenas de metros em todas as direções. O objetivo 
+dos aventureiros frequentemente está o mais distante da 
+entrada da masmorra possível, forçando os personagens a 
+escavar profundamente no subsolo ou forçar cada vez 
+mais em direção ao coração do complexo. 
+Uma masmorra é mais facilmente mapeada em papel 
+quadriculado, onde cada quadrado no papel representa 
+uma área de 3 metros por 3 metros. (Se você estiver 
+jogando com miniaturas em uma matriz, você pode 
+preferir uma escala onde cada quadrado representa 1,5 
+metro, ou você pode subdividir sua matriz de 3 metros em 
+uma matriz de 1,5 metro quando desenhar seus mapas 
+para combate.) Quando você desenhar seu mapa, tenhas 
+os seguintes pontos em mente: 
+ Salas e mapas assimétricos tornam uma masmorra 
+menos previsível. 
+ Pense em três dimensões. Escadas, rampas, 
+plataformas, saliências, sacadas, fossos e outras 
+mudanças de elevação tornam uma masmorra mais 
+interessante e deixam os encontros de combate nessas 
+áreas mais desafiadores. 
+ Dê a masmorra algum desgaste. A não ser que você 
+queira enfatizar que os construtores da masmorra 
+eram extraordinariamente habilidosos, passagens 
+desmoronadas podem ser comuns, dividindo seções 
+antes ligadas entre si na masmorra. Terremotos 
+passados podem ter abertos fendas dentro de uma 
+masmorra, dividindo salas e corredores para formar 
+obstáculos interessantes. 
+ Incorpore características naturais até mesmo em uma 
+masmorra construída. Um córrego subterrâneo poderia 
+correr pelo meio de uma fortaleza anã, implementando 
+uma variação nos formatos e tamanhos de salas e 
+características necessárias, como pontes e sorvedouros. 
+ Adicione diversas entradas e saídas. Nada dá uma 
+sensação mais forte de tomar decisões reais aos 
+jogadores que ter diversos caminhos para entrar em 
+uma masmorra. 
+ Adicione portas secretas e salas secretas para 
+recompensar os jogadores que passam tempo 
+procurando-as. 
+Se você precisar de ajuda para criar um mapa de 
+masmorra do zero, veja o apêndice A. 
+ 
+CARACTERÍSTICAS DA MASMORRA 
+A atmosfera e características físicas das masmorras varia 
+tão vastamente quanto suas origens. Uma cripta antiga 
+poderia ter paredes de pedra e portas de madeira frouxas, 
+um odor de decadência e nenhuma luz além da que os 
+aventureiros trouxeram. Um covil vulcânico teria paredes 
+de pedra lisa formados por erupções passadas, portas de 
+latão reforçadas magicamente, um cheiro de enxofre e luz 
+fornecida por jatos de chamas em cada corredor e sala.  
+ 
+PAREDES 
+Algumas masmorras tem paredes de alvenaria. Outras 
+tem paredes de rocha sólida, desbastadas com 
+ferramentas para dar-lhes uma aparência áspera e 
+cinzelada ou desgastada pela passagem de água ou lava. 
+Uma masmorra acima do solo seria feita de madeira ou 
+materiais compostos. 
+Paredes, às vezes, são adornadas com murais, afrescos, 
+baixos-relevos e luminárias como candeeiros ou suportes 
+de tochas. Algumas tem até mesmo portas secretas feitas 
+nelas. 
+ 
+PORTAS 
+Entradas em masmorras podem ser colocadas em arcos 
+planos e vergas. Elas podem ser adornadas com gravuras 
+de gárgulas ou faces lascivas ou gravadas com selos que 
+revelam pistas do que está além. 
+
+ 
+103 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Portas Emperradas. Portas de masmorras, às vezes, 
+ficam emperradas quando não são usadas com frequência. 
+Abrir uma porta emperrada requer um teste de Força 
+bem sucedido. O capítulo 8, “Conduzindo o Jogo”, fornece 
+orientações para definir a CD.  
+Portas Fechadas. Personagens que não tenham a 
+chave de uma porta fechada podem arrombar a fechadura 
+com um teste de Destreza bem sucedido (fazer isso requer 
+ferramentas de ladrão e proficiência para usa-las). Eles 
+também podem forçar a porta com um teste de Força bem 
+sucedido, partir a porta em pedaços causando dano 
+suficiente a ela ou usar a magia arrombar ou mágica 
+similar. O capítulo 8 fornece orientações para definir as 
+CDs e atribuir as estatísticas para portas e outros objetos. 
+Portas Barradas. Uma porta barrada é similar a 
+uma porta fechada, exceto por não haver fechadura para 
+arrombar e a porta só poder se aberta normalmente pelo 
+lado barrado usando uma ação para erguer a barra dos 
+ganchos. 
+ 
+PORTAS SECRETAS 
+Uma porta secreta é construída para se mesclar à parede 
+que a rodeia. Às vezes, rachaduras suaves na parede ou 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ marcas de arrasto no chão denunciam a presença da 
+porta secreta. 
+Detectando uma Porta Secreta. Use o valor de 
+Sabedoria (Percepção) passivo dos personagens para 
+determinar se alguém no grupo percebeu uma porta 
+secreta sem procurar por ela ativamente. Os personagens 
+também podem encontrar uma porta secreta ao 
+procurarem ativamente no local onde a porta está 
+escondida e sendo bem sucedidos num teste de Sabedoria 
+(Percepção). Para definir a CD apropriada para o teste, 
+veja o capítulo 8. 
+Abrindo uma Porta Secreta. Quando uma porta 
+secreta é detectada, um teste bem sucedido de 
+Inteligência (Investigação) pode ser necessário para 
+determinar como ela é aberta, caso o mecanismo de 
+abertura não seja obvio. Defina a CD de acordo com as 
+orientações de dificuldade no capítulo 8. 
+Se os aventureiros não puderem determinar como a 
+porta secreta é aberta, derruba-la sempre será uma 
+opção. Trate-a como uma porta fechada feita do mesmo 
+material da parede que a rodeia e use as orientações no 
+capítulo 8 para determinar as CDs e estatísticas 
+apropriadas. 
+
+104 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PORTAS ESCONDIDAS 
+Uma porta escondida é uma porta normal que está 
+escondida da visão. Uma porta secreta é cuidadosamente 
+construída para se mesclar a superfície que a rodeia, já 
+uma porta escondida, na maioria das vezes, está 
+escondida por meios mundanos. Ela pode estar coberta 
+por uma tapeçaria, coberta com gesso ou (no caso de um 
+alçapão escondido) escondido sob um tapete. 
+Normalmente, nenhum teste de habilidade é necessário 
+para encontrar uma porta escondida. Um personagem 
+precisa apenas procurar no lugar certo ou dar o passo 
+certo para revelar a porta. Porém, você pode usar os 
+valores de Sabedoria (Percepção) passivo dos personagens 
+para determinar se algum deles percebe rastros ou sinais 
+de uma tapeçaria ou tapete que tenha sido mexido 
+recentemente. 
+ 
+PORTAS LEVADIÇAS 
+Uma porta levadiça é um conjunto de barras verticais 
+feitas de madeira ou ferro, reforçadas com uma ou mais 
+fitas horizontais. Ela bloqueia uma passagem ou arcada 
+até ser erguida até o teto por uma manivela e corrente. O 
+benefício principal de uma porta levadiça é que ela 
+bloqueia uma passagem enquanto ainda permite que os 
+guardas vigiem a área além e façam ataques à distância 
+ou conjurem magias através dela. 
+Içar uma porta levadiça para cima ou para baixo 
+requer uma ação. Se um personagem não puder alcançar 
+a manivela (geralmente por estar do outro lado da porta 
+levadiça), erguer a porta levadiça ou dobrar as barrar o 
+suficiente para passar através delas exigirá um teste de 
+Força bem sucedido. A CD do teste depende do tamanho e 
+peso da porta levadiça ou da espessura de suas barras. 
+Para determinar a CD apropriada, veja o capítulo 8. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESCURIDÃO E ILUMINAÇÃO 
+Escuridão é a condição padrão dentro de um complexo 
+subterrâneo ou no interior de ruínas abaixo do solo, mas 
+uma masmorra habitada poderia ter fontes de luz. 
+Em assentamentos subterrâneos, até mesmo raças que 
+tem visão no escudo usam fogo para se aquecer, cozinhas 
+e se defender. Mas, muitas criaturas não precisam de 
+calor ou luz. Os aventureiros devem trazer suas próprias 
+fontes de luz para tumbas empoeiradas onde apenas os 
+mortos-vivos continuam de guarda, ruínas abandonadas 
+repletas de monstros e limos e cavernas naturais onde 
+criaturas sem visão caçam. 
+A luz de uma tocha ou lanterna ajuda um personagem 
+a ver a uma distância curta, mas outras criaturas podem 
+ver a fonte de luz bem de longe. Luz plena em um 
+ambiente de escuridão total pode ser visível a 
+quilômetros, apesar de uma linha de visão clara através 
+de tal distância é rara no subterrâneo. Mesmo assim, os 
+aventureiros usando fontes de luz numa masmorra 
+frequentemente atraem monstros, da mesma forma que 
+características de masmorra que emitam luz (desde 
+fungos fosforescentes até o brilho de portais mágicos) 
+podem atrair a atenção dos aventureiros. 
+ 
+QUALIDADE DO AR 
+Túneis subterrâneos e ruínas abaixo do solo são, 
+frequentemente, espaços fechados com pouco fluxo de ar. 
+Apesar de ser raro para uma masmorra estar selada tão 
+hermeticamente que os aventureiros tenha dificuldade 
+para respirar, a atmosfera é frequentemente sufocante e 
+pesada. Além disso, odores persistem em uma masmorra 
+e podem ser ampliados pela quietude da atmosfera. 
+ 
+ 
+

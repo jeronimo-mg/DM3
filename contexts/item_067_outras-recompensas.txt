@@ -1,0 +1,822 @@
+Title: Outras Recompensas.................................................
+Pages: 228-233
+
+228 
+ 
+para acelerar a guerra a um fim vitorioso. Os magos 
+usaram as orbes para atrair os dragões até eles, então 
+destruindo-os com mágica poderosa. Conforme as Torres 
+da Alta Feitiçaria ruíram eras depois, as orbes foram 
+destruídas ou sumiram nas lendas e se crê que apenas 
+três sobreviveram. Sua magia foi moldada e distorcida 
+pelos séculos, então, apesar do seu propósito primário de 
+convocar dragões ainda funcionar, elas também permitem 
+algum tipo de controle sobre os dragões. 
+Cada orbe contém a essência de um dragão maligno, 
+uma presença que se ofende com qualquer tentativa de 
+persuadir a magia dela. Aqueles que não tenham força de 
+personalidade podem acabar escravizados por uma orbe. 
+Uma orbe é um globo de cristal gravado de 25 
+centímetros de diâmetro. Quando usado, ele cresce até 
+aproximadamente 50 centímetros de diâmetro e uma 
+névoa rodopia dentro dele. 
+Enquanto estiver sintonizado com uma orbe, você pode 
+usar uma ação para penetrar nas profundezas da orbe e 
+falar sua palavra de comando. Você deve realizar um 
+teste de Carisma CD 15. Se for bem sucedido, você 
+controla a orbe pelo tempo que se mantiver sintonizado 
+com ela. Se fracassar, você fica enfeitiçado pela orbe pelo 
+tempo que ficar sintonizado com ela. 
+Enquanto estiver enfeitiçado pela orbe, você não pode 
+terminar a sintonização voluntariamente e a orbe conjura 
+sugestão (CD de resistência 18) em você, à vontade, 
+incitando você a trabalhar para os fins malignos que ela 
+desejar. A essência do dragão dentro da orbe poderia 
+querer muitas coisas: a aniquilação de um povo em 
+particular, libertar-se da orbe, para levar sofrimento ao 
+mundo, para promover a veneração de Takhisis (o nome 
+de Tiamat em Krynn), ou outra coisa que o Mestre 
+decidir. 
+Propriedades Aleatórias. Uma Orbe dos Dragões 
+tem as seguintes propriedades aleatórias:  
+ 2 propriedades benéficas menores 
+ 1 propriedade prejudicial menor 
+ 1 propriedade prejudicial maior 
+Magias. A orbe tem 7 cargas e recupera 1d4 + 3 
+cargas gastas diariamente ao amanhecer. Se controlar a 
+orbe, você pode usar uma ação para gastar 1 ou mais 
+cargas para conjurar uma das magias a seguir (CD de 
+resistência 18) através dela: curar ferimentos (versão de 
+5° nível, 3 cargas), luz do dia (1 carga), proteção contra a 
+morte (2 cargas) ou vidência (3 cargas). 
+Você também pode usar uma ação para conjurar a 
+magia detectar magia através da orbe sem gastar 
+qualquer carga. 
+Convocar Dragões. Enquanto controlar a orbe, você 
+pode usar uma ação para fazer o artefato emitir um 
+chamado telepático que se estende em todas as direções 
+por 60 quilômetros. Dragões malignos no alcance sentem-
+se compelidos a vir até a orbe o mais rápido possível pela 
+rota mais direta. Divindades dracônicas, como Tiamat, 
+não são afetadas pelo chamado. Dragões atraídos até a 
+orbe podem ser hostis a você por obriga-los contra a 
+vontade deles. Uma vez que tenha usado esta 
+propriedade, ela não pode ser usada novamente por 1 
+hora. 
+Destruindo uma Orbe. Uma Orbe dos Dragões 
+parece frágil, mas é imune a maioria dos danos, incluindo 
+a ataques e armas de sopro de dragões. A magia 
+desintegrar ou um ataque bem dado de uma arma mágica 
++3 é suficiente para destruir a orbe, no entanto. 
+ 
+ 
+ 
+ 
+ 
+OUTRAS RECOMPENSAS 
+Tanto quanto desejam tesouros, aventureiros 
+frequentemente apreciam outras formas de recompensas. 
+Esta seção apresenta uma variedade de formas que os 
+deuses, monarcas e outros seres poderosos podem 
+reconhecer as realizações dos personagens, incluindo dons 
+sobrenaturais que concedem aos personagens novas 
+capacidades; títulos, terras e outras marcas de prestígio; e 
+dádivas que estão disponíveis apenas para aventureiros 
+que alcançaram o 20° nível. 
+ 
+DONS SOBRENATURAIS 
+Um dom sobrenatural é uma recompensa especial 
+concedida por um ser ou força de grande poder mágico. 
+Tais dons sobrenaturais vem em duas formas: bênçãos e 
+fetiches. Uma bênção é normalmente outorgada por um 
+deus ou ser de poderes divinos. Um fetiche é geralmente o 
+trabalho de um espírito poderoso, um local de magia 
+ancestral ou uma criatura que possui ações lendárias. 
+Diferente de um item mágico, um dom sobrenatural não é 
+um objeto e não requer sintonização. Ele dá ao 
+personagem uma habilidade extraordinária que pode ser 
+usada uma ou mais vezes. 
+ 
+BÊNÇÃOS 
+Um personagem deveria receber uma bênção de uma 
+divindade por fazer algo realmente importante – uma 
+realização que chame a atenção tanto dos deuses quanto 
+dos mortais. Matar gnolls furiosos raramente garantiria 
+tal bênção, mas matar o sumo sacerdote de Tiamat 
+enquanto ele tentava invocar a Rainha Dragão deveria. 
+Uma bênção é uma recompensa apropriada para uma 
+das seguintes realizações: 
+ Restaurar o mais importante santuário de um deus 
+ Frustrar a trama avassaladora dos inimigos de um 
+deus 
+ Ajudar o servo favorito de um deus a cumprir uma 
+busca sagrada 
+Um aventureiro também deveria receber uma bênção 
+ao avançar em uma missão perigosa. Por exemplo, um 
+paladino poderia receber uma após se empenhar em uma 
+missão de matar um terrível lich que é responsável por 
+uma praga mágica que está varrendo a terra. 
+Um personagem deveria receber apenas uma bênção 
+que seja útil a ele, e algumas bênçãos vem com 
+expectativas por parte do benfeitor. Um deus geralmente 
+concede uma bênção por um propósito particular, como 
+recuperar os restos mortais de uma pessoa sagrada ou 
+derrubar um império tirânico. O deus pode revogar uma 
+bênção caso o personagem falhe em perseguir esse 
+propósito ou aja contra ele. 
+Um personagem mantém os benefícios de uma bênção 
+para sempre ou até ela ser retirada pelo deus que a 
+concedeu. Diferente de um item mágico, tal bênção não 
+pode ser suprimida por um campo antimagia ou efeito 
+similar.  
+A maioria dos aventureiros passam toda a sua vida 
+sem receber sequer uma dessas bênçãos. Não existe limite 
+no número de bênção que um personagem pode receber, 
+mas deveria ser raro para um personagem ter mais de 
+uma por vez. Além disso, um personagem não pode se 
+beneficiar por múltiplas instâncias de bênção ao mesmo 
+tempo. Por exemplo, um personagem não pode receber o 
+benefício de duas instâncias da Benção da Saúde de uma 
+vez. 
+
+229 
+ 
+Exemplos de bênção são fornecidos abaixo. O texto de 
+uma bênção se endereça ao seu usuário. Se você decidir 
+criar mais bênção, considere o seguinte: uma bênção 
+típica simula as propriedades de um item maravilhoso. 
+Bênção da Compreensão. Seu valor de Sabedoria 
+aumenta em 2, até o máximo de 22. 
+Bênção da Cicatrização. Esta bênção concede a você 
+os benefícios de um periapto de cicatrização. 
+Bênção da Saúde. Seu valor de Constituição 
+aumenta em 2, até o máximo de 22. 
+Bênção de Resistência à Magia. Você tem 
+vantagem nos testes de resistência contra magias e outros 
+efeitos mágicos. 
+Bênção de Proteção. Você recebe +1 de bônus na CA 
+e nos testes de resistência. 
+Bênção do Aprimoramento de Arma. Uma arma 
+não-mágica em sua posse se torna uma arma +1 sempre 
+que você a empunhar. 
+Bênção do Valhalla. Esta bênção concede a você o 
+poder de invocar guerreiros espirituais, como se você 
+tivesse soprado uma trombeta do Valhalla prata. Uma 
+vez que tenha usado essa bênção, você não poderá usa-la 
+novamente até que 7 dias se passem. 
+ 
+FETICHES 
+Um fetiche é um dom sobrenatural menor, que pode ser 
+recebido em uma enorme gama de formas. Por exemplo, 
+um mago que encontrou um segredo místico em um 
+grimório de um arquimago morto poderia ser infundido 
+com a mágica de um fetiche, assim como um personagem 
+que resolveu o enigma de uma esfinge ou bebeu de uma 
+fonte mágica. Criaturas lendárias, como dragões de ouro 
+anciões e unicórnios, as vezes, agraciam seus aliados com 
+fetiches e alguns exploradores encontram-se portando a 
+mágica de um fetiche após descobrirem um local há muito 
+perdido que é cheio de magia primordial. 
+Alguns fetiches podem ser usados apenas uma vez e 
+outros podem ser usados um certo número de vezes antes 
+de sumirem. Se um fetiche deixar você conjurar uma 
+magia, você é capaz de fazê-lo sem gastar um espaço de 
+magia ou fornecer quaisquer componentes (verbal, 
+somático ou material). Em todo caso, um fetiche não pode 
+ser usado na área criada por um campo antimagia ou 
+efeito similar e os efeitos de um fetiche são suscetíveis a 
+dissipar magia e similares. Mas o fetiche em si não pode 
+ser removido de uma criatura por nada menos que uma 
+intervenção divina ou pela magia desejo. 
+Exemplos de fetiches são fornecidos abaixo. O texto de 
+um fetiche se endereça ao seu usuário. Um fetiche típico 
+simula os efeitos de uma poção ou magia, então, é fácil 
+criar mais fetiches próprios, se você quiser. 
+Fetiche de Conjurar Animais. Este fetiche permite 
+que você conjure a magia conjurar animais (versão de 3° 
+nível) com uma ação. Após ser usado três vezes, o fetiche 
+desaparece de você. 
+Fetiche de Heroísmo. Este fetiche permite que você 
+se conceda os benefícios de uma poção de heroísmo com 
+uma ação. Uma vez usado, o fetiche desaparece de você. 
+Fetiche de Queda Suave. Este fetiche concede a você 
+os benefícios de um anel de queda suave. Este benefício 
+dura por 10 dias, após isso o fetiche desaparece de você. 
+Fetiche de Restauração. Este fetiche tem 6 cargas. 
+Você pode usar uma ação para gastar algumas de suas 
+cargas para conjurar as seguintes magias: restauração 
+maior (4 cargas) ou restauração menor (2 cargas). Quando 
+todas as cargas forem gastar, o fetiche desaparece de 
+você. 
+Fetiche de Visão no Escuro. Este fetiche permite 
+que você conjura a magia visão no escuro com uma ação, 
+nenhum componente é necessário. Após ser usado três 
+vezes, o fetiche desaparece de você. 
+Fetiche de Vitalidade. Este fetiche permite que você 
+se conceda os benefícios de uma poção de vitalidade com 
+uma ação. Uma vez usado, o fetiche desaparece de você. 
+Fetiche do Matador. Uma espada em sua posse 
+torna-se uma matadora de dragões ou matador de 
+gigantes (à escolha do Mestre) pelos próximos 9 dias. O 
+fetiche então desaparece de você e a arma volta ao 
+normal. 
+ 
+MARCAS DE PRESTÍGIO 
+Às vezes, a recompensa mais memorável para os 
+aventureiros é o prestígio que eles adquirem com um 
+reino. Suas aventuras frequentemente lhes conferem 
+fama e poder, aliados e inimigos e títulos que eles podem 
+passar para seus descendentes. Alguns cavalheiros e 
+damas começaram como plebeus que se aventuraram em 
+locais perigosos do mundo e fizeram seus nomes através 
+de feitos de bravura. 
+Esta seção detalha as marcas de prestígio mais 
+comuns que os aventureiros podem adquirir durante uma 
+campanha. Essas marcas são geralmente adquiridas 
+junto com tesouros, mas às vezes elas vem sozinhas. 
+ 
+CARTAS DE RECOMENDAÇÃO 
+Quando o ouro está em falta, o benfeitor dos aventureiros 
+pode provê-los com uma carta de recomendação ao invés 
+de pagamento monetário. Tal carta geralmente vem 
+anexa a uma bela caixa ou tubo de pergaminho para 
+transportar em segurança, e geralmente ostenta a 
+assinatura e selo de quem quer que tenha a escrito. 
+Uma carta de recomendação de uma pessoa de 
+reputação impecável pode garantir aos aventureiros 
+acesso a PdMs os quais eles, de outra forma, teriam 
+problemas para conhecer por si próprios, como um duque, 
+visconde ou rainha. Além disso, carregar tal 
+recomendação com alguém pode ajudar a esclarecer 
+“enganos” com as autoridades locais que, de outra forma, 
+poderiam não levar os aventureiros a sério.  
+Uma carta de recomendação vale tanto quanto a 
+pessoa que a escreveu e não fornece qualquer benefício 
+em locais onde o autor não tenha importância. 
+ 
+MEDALHAS 
+Apesar de elas serem frequentemente feitas de ouro e 
+outros materiais preciosos, as medalhas tem um valor 
+simbólico ainda maior para aqueles que as concedem e as 
+recebem. 
+Medalhas geralmente são concedidas por figuras 
+políticas poderosas por atos de heroísmo e usar uma 
+medalha normalmente é suficiente para ganhar o respeito 
+daqueles que entendem sua significância. 
+Diferentes atos de heroísmo podem garantir diferentes 
+tipos de medalhas. O Rei de Breland (no cenário de 
+campanha de Eberron) poderia conceder um Distintivo 
+Real do Valor (moldado na forma de um escudo e feito de 
+rubi e electro) a aventureiros por defenderem os cidadãos 
+de Brelish, enquanto que o Urso Dourado de Breland 
+(uma medalha feita de ouro no formato de uma cabeça de 
+urso, com gemas nos olhos) poderia ser reservado para 
+aventureiros que provem sua fidelidade a Coroa de 
+Brelish ao descobrirem e derrotarem um conluio para dar 
+fim ao Tratado de Posse do Trono e reiniciar a Última 
+Guerra. 
+
+230 
+ 
+ Uma medalha não oferece um benefício especifico 
+dentro de jogo a alguém que a ostente, mas ela pode 
+afetar a interação com PdMs. Por exemplo, um 
+personagem que ostente orgulhosamente o Urso Dourado 
+de Breland será reconhecido como um herói pelo povo 
+dentro do reino de Breland. Fora de Breland, a medalha 
+porta menos peso, exceto entre os aliados do rei de 
+Breland. 
+ 
+PORÇÕES DE TERRA 
+Uma porção de terra é exatamente isso, e geralmente vem 
+com uma carta real afirmando que a terra foi concedida 
+como uma recompensa por algum serviço. Tal terra 
+geralmente é de propriedade do governante ou corpo de 
+governo local, mas é arrendada a um personagem com a 
+compreensão de que ela pode ser tomada de volta, 
+especialmente se a lealdade dele for posta à prova. 
+Uma porção de terra, caso seja suficientemente 
+grande, pode já ter uma ou mais fazendas ou vilas nela, 
+neste caso, o beneficiário é pronunciado como senhor da 
+terra e é esperado que colete impostos, juntamente com 
+quaisquer outros deveres. 
+Um personagem que receba uma porção de terra é 
+livre para construir nela e é esperado que a proteja. Ele 
+poderia conceder a terra como parte de uma herança, mas 
+não pode vende-la ou negocia-la sem a permissão do 
+governante ou corpo de governo local. 
+Porções de terra são boas recompensas para 
+aventureiros que buscam por um local para se estabelecer 
+ou tenham família ou algum tipo de investimento pessoal 
+na região onde a terra se localiza. 
+ 
+ 
+FAVORES ESPECIAIS 
+Uma recompensa pode vir na forma de um favor que os 
+personagens podem exigir em alguma data futura. 
+Favores especiais funcionam melhor quando o indivíduo 
+que o concedeu é confiável. Um PdM leal e bom ou leal e 
+neutro fará tudo que puder para cumprir com sua 
+obrigação quando a hora chegar, exceto descumprir leis. 
+Um PdM leal e mau fará o mesmo, mas apenas porque 
+um acordo é um acordo. Um PdM neutro e bom ou neutro 
+poderia cumprir favores para proteger sua reputação. Um 
+PdM caótico e bom está mais preocupado em fazer o que é 
+certo para os aventureiros que honrar qualquer obrigação 
+sem se importar muito com riscos pessoais ou fidelidade 
+as leis. 
+ 
+DIREITOS ESPECIAIS 
+Um personagem politicamente poderoso pode 
+recompensar os personagens ao conceder-lhes direitos 
+especiais, que são geralmente articulados em algum tipo 
+de documento oficial. Por exemplo, os personagens 
+poderiam receber direitos especiais de carregar armas em 
+locais públicos, de matar inimigos da coroa ou negociar 
+em nome do duque. Eles poderiam adquirir o direito de 
+exigir quartos e alimentação gratuitos em qualquer 
+estabelecimento dentro de uma comunidade em 
+particular, ou ter o direito de exigir que a milícia local os 
+auxilie quando preciso. 
+Direitos especiais duram apenas enquanto o 
+documento legal disser, e tais direitos podem ser 
+revogados se os aventureiros abusarem deles. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+231 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+FORTALEZAS 
+Uma fortaleza é uma recompensa dada geralmente para 
+aventureiros maduros que demonstram fidelidade 
+inquestionável a uma figura política poderoso ou corpo de 
+governo, como um rei, fidalguia ou conselho de magos. 
+Uma fortaleza pode ser qualquer coisa desde uma torre 
+fortificada no coração da cidade até um forte provinciano 
+nas fronteiras. Enquanto a fortaleza é de dos personagens 
+para governarem como desejar, a terra onde ela fica 
+permanece de propriedade da coroa ou governante local. 
+Caso os personagens provem-se desleais ou indignos do 
+presente, eles podem ser pedidos ou forçados a renunciar 
+a custodia da fortaleza. 
+Como uma recompensa adicional, o individual no 
+legado da fortaleza poderia se oferecer para pagar seus 
+custos de manutenção por um período de um ou mais 
+meses, após isso, os personagens herdam essa 
+responsabilidade. Veja no capítulo 6 para mais 
+informações sobre manutenção de fortaleza. 
+ 
+TÍTULOS 
+Uma figura politicamente poderosa tem a capacidade de 
+conceder títulos. Um título frequentemente vem com uma 
+porção de terra (veja anteriormente). Por exemplo, um 
+personagem poderia ser premiado com o título de Conde 
+de Rio Tempestuoso ou Condessa de Dun Fjord, junto com 
+uma porção de terra que incluiria um assentamento ou 
+região de mesmo nome. 
+Um personagem pode ter mais de um título e em uma 
+sociedade feudal, estes títulos podem ser passados 
+adiante (ou distribuídos entre) para seus filhos. Enquanto 
+um personagem portar um título, é esperado que ele aja 
+de uma forma condizente com esse título. Por decreto, 
+títulos podem ser retirados se o governante ou corpo de 
+governo local tiver razões para questionar a lealdade ou 
+competência do personagem.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+TREINAMENTO 
+Um personagem poderia oferecer um treinamento 
+especial em vez de uma recompensa financeira. Este tipo 
+de treinamento não está vastamente disponível e, 
+portanto, é altamente desejado. Presume-se a existência 
+de um treinador experiente – talvez um aventureiro ou 
+campeão aposentado que deseja servir como um mentor. 
+O treinador poderia ser um mago recluso ou feiticeiro 
+arrogante que deve um favor à rainha, o cavaleiro-
+comandante da Guarda Real, o líder de um poderoso 
+círculo druídico, um monge peculiar que vive no pagode 
+do topo de uma montanha remota, um líder de uma tribo 
+bárbara, um bruxo vivendo entre nômades como adivinho, 
+ou um bardo distraído cujas músicas e poesias são 
+conhecidas através das terras. 
+Um personagem que concorde em ser treinado como 
+uma recompensa deve passar o tempo livre com o 
+treinador (veja o capítulo 6 para mais informações sobre 
+atividades no tempo livre). Em troca, o personagem tem a 
+garantia de receber um benefício especial. Benefícios 
+possíveis por treinamento incluem os seguintes: 
+ O personagem ganha inspiração diariamente ao 
+amanhecer por 1d4 + 6 dias. 
+ O personagem ganha proficiência em uma perícia. 
+ O personagem ganha um talento. 
+ 
+ALTERNATIVAS PARA AS DÁDIVAS ÉPICAS 
+Você poderia conceder uma das recompensas a seguir para um 
+personagem de 20° nível, ao invés de conceder uma dádiva épica. 
+Estas duas opções podem ser concedidas para um personagem 
+mais de uma vez. 
+Incremento no Valor de Habilidade. O personagem pode 
+aumentar um valor de habilidade em 2 ou dois valores de 
+habilidade em 1 cada. O valor de habilidade agora pode ser 
+aumentado acima de 20, até o máximo de 30. 
+Novo Talento. O personagem adquire um novo talento 
+escolhido pelo jogador, mas sujeito a sua aprovação. 
+
+232 
+ 
+DÁDIVAS ÉPICAS 
+Uma dádiva épica é um poder especial disponível apenas 
+para personagens de 20° nível. Personagens nesse nível 
+ganham tais dádivas apenas se você quiser e apenas 
+quando você achar apropriado. Dádivas épicas são boas 
+recompensas quando os personagens completam a missão 
+principal, ou realizam algo particularmente notável. Um 
+personagem poderia ganhar uma dádiva épica após 
+destruir um artefato maligno, derrotar um dragão ancião 
+ou impedir uma incursão vinda dos Planos Exteriores.  
+As dádivas épicas também podem ser usadas como 
+forma de progressão, um caminho para conferir poderes 
+maiores para personagens que não tenham mais níveis 
+para ganhar. Com essa abordagem, considere conceder 
+uma dádiva épica para cada personagem para cada 
+30.000 XP que ele adquirir acima de 355.000 XP. 
+Você determina qual dádiva épica um personagem 
+ganha. O ideal é que a dádiva que você escolher seja algo 
+que o personagem poderia usar em aventuras futuras. 
+Você pode permitir que um jogador escolha uma dádiva 
+para seu personagem, sujeito a sua aprovação. 
+Qualquer que seja a dádiva com a qual o personagem 
+terminou, considere seu lugar na sua história e mundo. 
+Muitas das dádivas são extraordinárias e representam a 
+transformação gradual de um personagem em algo mais 
+semelhante a um semideus. A aquisição de uma dádiva 
+pode provocar uma transformação visível no personagem. 
+Por exemplo, os olhos de um personagem com a Dádiva da 
+Visão Verdadeira poderiam brilhar quando ele sentir 
+emoções fortes, e um personagem que tenha a Dádiva da 
+Alta Magia poderia ter faíscas de luz discretas cintilando 
+ao redor de sua cabeça. Decida também como a primeira 
+dádiva irá aparecer. A dádiva apareceu espontaneamente 
+e misteriosamente? Ou um ser de poderes cósmicos se 
+manifestou para concede-las? A concessão de uma dádiva 
+pode por si só ser uma cena excitante em uma aventura. 
+O texto de uma dádiva se endereça ao seu usuário. A 
+não ser que uma dádiva diga o contrário, um personagem 
+não pode ganha-la mais de uma vez. 
+ 
+DÁDIVA DA ALMA DE FOGO 
+Você tem imunidade a dano de fogo. Você também pode 
+conjurar mãos flamejantes (CD de resistência 15) à 
+vontade, sem usar um espaço de magia ou quaisquer 
+componentes. 
+ 
+DÁDIVA DA ALTA MAGIA 
+Você ganha um espaço de magia de 9° nível, considerando 
+que você já tenha um. 
+ 
+DÁDIVA DA CONJURAÇÃO RÁPIDA 
+Escolha uma de suas magias de 1° a 3° nível que tenha 
+um tempo de conjuração de 1 ação. O tempo de conjuração 
+da magia agora é de 1 ação bônus para você. 
+ 
+DÁDIVA DA FORTITUDE 
+Seu máximo de pontos de vida aumenta em 40. 
+ 
+DÁDIVA DA IMORTALIDADE 
+Você para de envelhecer. Você é imune a qualquer efeito 
+que poderia fazê-lo envelhecer e não pode morrer de 
+velhice. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+233 
+ 
+DÁDIVA DA INVENCIBILIDADE 
+Quando você sofre dano de qualquer fonte, você pode 
+reduzir o dano a 0. Após usar esta dádiva, você não pode 
+usa-la novamente até terminar um descanso curto. 
+ 
+DÁDIVA DA MAESTRIA EM MAGIA 
+Escolha uma magia de 1° nível de bruxo, feiticeiro ou 
+mago que você possa conjurar. Você pode agora conjurar 
+essa magia no seu menor nível sem gastar espaços de 
+magia. 
+ 
+DÁDIVA DA OFENSIVA IRRESISTÍVEL 
+Você pode ultrapassar a resistência a dano de qualquer 
+criatura. 
+ 
+DÁDIVA DA PONTARIA INIGUALÁVEL 
+Você pode dar a si mesmo +20 de bônus a uma jogada de 
+ataque que você fizer. Após usar esta dádiva, você não 
+pode usa-la novamente até terminar um descanso curto. 
+ 
+DÁDIVA DA PROFICIÊNCIA EM PERÍCIA 
+Você ganha proficiência em todas as perícias. 
+ 
+DÁDIVA DA RECAPITULAÇÃO DE MAGIA 
+Você pode conjurar qualquer magia que você conheça ou 
+tenha preparado sem gastar um espaço de magia. Após 
+usar esta dádiva, você não pode usa-la novamente até 
+terminar um descanso curto. 
+ 
+DÁDIVA DA RECUPERAÇÃO 
+Você pode usar uma ação bônus para recuperar um 
+número de pontos e vida igual a metade do seu máximo 
+de pontos de vida. Após usar esta dádiva, você não pode 
+usa-la novamente até terminar um descanso longo. 
+ 
+DÁDIVA DA RESILIÊNCIA 
+Você tem resistência a dano cortante, perfurante e de 
+concussão de ataques não-mágicos. 
+ 
+DÁDIVA DA RESISTÊNCIA À MAGIA 
+Você tem vantagem em testes de resistência contra 
+magias e outros efeitos mágicos. 
+ 
+DÁDIVA DA SAÚDE PERFEITA 
+Você é imune a todas as doenças e venenos e você tem 
+vantagem em testes de resistência de Constituição. 
+ 
+DÁDIVA DA SORTE 
+Você pode adicionar um d10 a um teste de habilidade, 
+jogada de ataque ou teste de resistência que você fizer. 
+Após usar esta dádiva, você não pode usa-la novamente 
+até terminar um descanso curto. 
+ 
+DÁDIVA DA VELOCIDADE 
+Seu deslocamento de caminhada aumenta em 9 metros. 
+Além disso, você pode usar uma ação bônus para realizar 
+as ações de Disparada e Desengajar. Após usar esta 
+dádiva, você não pode usa-la novamente até terminar um 
+descanso curto. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DÁDIVA DA VIAGEM DIMENSIONAL 
+Com uma ação, você pode conjurar a magia passo 
+nebuloso, sem usar um espaço de magia ou quaisquer 
+componentes. Após usar esta dádiva, você não pode usa-la 
+novamente até terminar um descanso curto. 
+ 
+DÁDIVA DA VIAGEM PLANAR 
+Quando você adquire essa dádiva, escolha um plano de 
+existência diferente do Plano Material. Você pode agora 
+usar uma ação para conjurar a magia viagem planar (sem 
+necessidade de espaço de magia ou componentes), tendo 
+apenas você como alvo, e viajar para o plano escolhido, ou 
+desse plano de volta para o Plano Material. Após usar 
+esta dádiva, você não pode usa-la novamente até terminar 
+um descanso curto. 
+ 
+DÁDIVA DA VISÃO VERDADEIRA 
+Você tem visão verdadeira com alcance de 18 metros. 
+ 
+DÁDIVA DO DESTINO 
+Quando outra criatura que você possa ver a até 18 metros 
+de você fizer um teste de habilidade, jogada de ataque ou 
+teste de resistência, você pode rolar um d10 e aplicar o 
+resultado como um bônus ou penalidade a rolagem. Após 
+usar esta dádiva, você não pode usa-la novamente até 
+terminar um descanso curto. 
+ 
+DÁDIVA DO ESPÍRITO DA NOITE 
+Enquanto estiver em uma área de penumbra ou 
+escuridão, você pode ficar invisível com uma ação. Você 
+permanece invisível até usar uma ação ou reação. 
+ 
+DÁDIVA DO FILHO DO TROVÃO 
+Você tem imunidade a dano elétrico e trovejante. Você 
+também pode conjurar onda trovejante (CD de resistência 
+15) à vontade, sem usar um espaço de magia ou quaisquer 
+componentes. 
+ 
+DÁDIVA DA INDETECTABILIDADE 
+Você ganha +10 de bônus em testes de Destreza 
+(Furtividade) e não pode ser detectado ou alvo de magias 
+de adivinhação, incluindo sensores de vidência. 
+ 
+DÁDIVA DO IRREFREÁVEL 
+Você tem vantagem em testes de habilidade feitos para 
+resistir um agarrão. Além disso, você pode usar uma ação 
+para escapar automaticamente de um agarrão ou se 
+libertar de impedimentos de qualquer espécie. 
+ 
+DÁDIVA DO PODERIO DE COMBATE 
+Quando você errar um ataque corpo-a-corpo com arma, 
+você pode escolher atingir. Após usar esta dádiva, você 
+não pode usa-la novamente até terminar um descanso 
+curto. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+

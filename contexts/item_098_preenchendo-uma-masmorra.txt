@@ -1,0 +1,2104 @@
+Title: Preenchendo uma Masmorra......................................
+Pages: 293-302
+
+293 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CONECTANDO ÁREAS 
+Quando seu mapa estiver pronto, considere adicionar 
+portas entre câmaras e passagens que estejam próximas 
+entre si, mas não estejam conectadas. Tais portas criam 
+mais caminhos pela masmorra e expandem as opções dos 
+jogadores. 
+Se sua masmorra consiste de mais de um nível, 
+garanta que qualquer escada, fosso ou outras passagens 
+verticais estejam alinhadas entre os níveis. Se você 
+estiver usando papel quadriculado, coloque uma nova 
+folha em cima do mapa existente, marcando as 
+localizações das escadas e outras características 
+partilhadas pelos dois níveis e comece a mapear o novo 
+nível. 
+ 
+PREENCHENDO UMA MASMORRA 
+Criar um mapa para sua masmorra é apenas metade da 
+diversão. Quando você tiver o esboço, você precisa decidir 
+quais desafios e recompensas podem ser encontradas nas 
+passagens e câmaras da masmorra. Qualquer espaço 
+razoavelmente grande deveria ser abastecido com 
+paisagens, sons, objetos e criaturas interessantes. 
+Você não precisa ter cada pequeno detalhe da sua 
+masmorra preparado. Você pode ter nada além de uma 
+lista de monstros, uma lista de tesouros e uma lista de 
+um ou dois elementos chave para cada área da masmorra. 
+ 
+PROPÓSITO DA CÂMARA 
+O propósito de uma sala pode ajudar a determinar suas 
+mobílias e outros conteúdos. 
+Para cada câmara no mapa da sua masmorra, 
+estabeleça seu propósito ou use as tabelas a seguir para 
+gerar ideias. Cada tipo de masmorra descrita na seção 
+“Propósito da Masmorra” no capítulo 5, “Ambientes de  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Aventura”, tem sua própria tabela contendo câmaras 
+voltadas para o propósito da masmorra. Por exemplo, se 
+você estiver construindo uma tumba, use a tabela 
+Masmorra: Tumba para ajudar você a determinar o 
+propósito de cada câmara. Essas tabelas específicas de 
+masmorra são seguidas pela tabela Câmaras da 
+Masmorra em Geral, a qual você pode usar se sua 
+masmorra não se encaixar perfeitamente em um dos tipos 
+de masmorra padrão ou se você deseja misturar as coisas. 
+Contar com rolagens aleatórias para preencher uma 
+masmorra inteira pode levar a resultados incongruentes. 
+Uma sala minúscula poderia terminar acabar sendo 
+identificada como um templo, enquanto que uma câmara 
+imensa na porta seguinte serve como armazém. Pode ser 
+divertido tentar dar sentido para tais ideias estranhas de 
+projeto, mas faça mudanças da forma que você achar 
+melhor. Você pode deixar de lado algumas salas 
+principais e criar conteúdos específicos para elas. 
+ 
+MASMORRA: ARMADILHA MORTAL  
+d20 
+Propósito 
+1 
+Antecâmara ou sala de estar para espectadores 
+2–8 
+Casa da guarda fortificada contra intrusos 
+9–11 Cobre para guardar tesouros importantes, acessível 
+apenas por uma porta trancada ou secreta (75 por cento 
+de chance de ter armadilha) 
+12–14 Sala contendo um enigma que deve ser resolvido para 
+evitar uma armadilha ou monstro 
+15–19 Armadilha projetada para matar ou capturar criaturas 
+20 
+Sala de observação, permite que guardas ou espectadores 
+observem as criaturas se movendo pela masmorra. 
+ 
+ 
+ 
+
+294 
+ 
+MASMORRA: COVIL  
+d20 
+Propósito 
+1 
+Armorial abastecido com armas e armadura 
+2 
+Câmara de audiência, usada para receber convidados 
+3 
+Salão de banquete para celebrações importantes 
+4 
+Quarteis onde os defensores do covil ficam 
+aquartelados 
+5 
+Quarto, para uso dos líderes 
+6 
+Capela onde os habitantes do covil cultuam 
+7 
+Cisterna ou poço de água potável 
+8–9 
+Casa da guarda para defender o covil 
+10 
+Canil para animais de estimação e bestas de guarda 
+11 
+Cozinha para armazenas e preparar comida 
+12 
+Baia ou prisão onde os cativos são mantidos 
+13–14 Armazém, a maioria bens não-perecíveis 
+15 
+Sala do trono onde os líderes de covil mantem a corte 
+16 
+Câmara de tortura 
+17 
+Sala de treino e exercício 
+18 
+Sala de troféus ou museu 
+19 
+Latrina ou banheiro 
+20 
+Oficina para a construção de armas, armadura, 
+ferramentas e outros bens 
+ 
+MASMORRA: LABIRINTO 
+d20 
+Propósito 
+1 
+Sala de conjuração, usada para invocar criaturas que 
+guardam o labirinto 
+2–5 
+Casa da guarda para sentinelas que patrulham o labirinto 
+6–19 Covil das bestas de guarda que patrulham o labirinto 
+11 
+Baia ou prisão acessível apenas por uma porta secreta, 
+usada para manter cativos condenados ao labirinto 
+12 
+Santuário dedicado a um deus ou outra divindade 
+13–14 Armazém para comida, assim como ferramentas usadas 
+pelos guardiões do labirinto para manter o complexo 
+em pleno funcionamento 
+15–18 Armadilha para confundir ou matar aqueles enviados 
+para o labirinto 
+19 
+Poço que fornece água potável 
+20 
+Oficina onde portas, candeeiros e outras mobílias são 
+reparadas e recondicionadas 
+ 
+MASMORRA: MINA 
+d20 
+Propósito 
+1–2 
+Barracão para mineiros 
+3 
+Quarto para um supervisor ou gerente 
+4 
+Capela dedicada à divindade patrona dos mineiros, da 
+terra ou proteção 
+5 
+Cisterna que fornece água potável para os mineiros 
+6–7 
+Casa da guarda 
+8 
+Cozinha usada para alimentar os trabalhadores 
+9 
+Laboratório usado para conduzir testes em minerais 
+estranhos extraídos da mina 
+10–15 Veio onde minério de metal é minerado (75 por cento 
+de chance de estar esgotado) 
+16 
+Escritório usado pelo supervisor de mina 
+17 
+Ferraria para reparar ferramentas danificadas 
+18–19 Armazém para ferramentas e outros equipamentos 
+20 
+Caixa-forte ou cofre usado para armazenar minério a 
+ser transportado para a superfície 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MASMORRA: PORTAL PLANAR  
+d100 Propósito 
+01–03 Vestíbulo ou antecâmara decorado 
+04–08 Armorial usado pelos guardiões do portal 
+09–10 Câmara de audiência para receber visitantes 
+11–19 Quarteis usados pelos guardas do portal 
+20–23 Quarto usado pelos membros de alto escalão da ordem 
+que guarda o portal 
+24–30 Capela dedicada a uma divindade ou divindades 
+relacionadas ao portal e seus defensores 
+31–35 Cisterna que fornece água fresca 
+36–38 Sala de aula usada por iniciantes para aprender sobre 
+os segredos do portal 
+39 
+Sala de conjuração para invocar criaturas usadas para 
+investigar ou defender o portal 
+40–41 Cripta onde os restos mortais daqueles que morreram 
+guardando o portal jazem 
+42–47 Sala de jantar 
+48–50 Sala de adivinhação usada para investigar o portal e 
+eventos ligados a ele 
+51–55 Dormitório para visitantes e guardas 
+56–57 Sala de entrada ou vestíbulo 
+58–59 Galeria para exposição de troféus e objetos 
+relacionados com o portal e aqueles que o guardam 
+60–67 Casa da guarda para proteger ou vigiar o portal 
+68–72 Cozinha 
+73–77 Laboratório para conduzir experimentos relacionados 
+ao portal e as criaturas que surgem dele 
+78–80 Biblioteca contendo livros sobre a história do portal 
+81–85 Baia ou prisão para manter os cativos ou criaturas que 
+surgem do portal 
+86–87 Junção planar, onde o portal para outro plano ficava (25 
+por cento de chance de estar ativo) 
+88–90 Armazém 
+91 
+Caixa-forte ou cofre, para guardar tesouros valiosos 
+ligados ao portal ou fundos usados para pagar os 
+guardas do portal planar 
+92–93 Sala de estudo 
+94 
+Câmara de tortura, para interrogar criaturas que 
+atravessam o portal ou que tentam usá-lo 
+clandestinamente 
+95–98 Latrina ou banheiro 
+99–00 Oficina para construção de ferramentas e 
+equipamentos necessários para estudar o portal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+295 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MASMORRA: FORTALEZA  
+d100 Propósito 
+01–02 Antecâmara onde visitantes buscam acesso à fortaleza 
+03–05 Armorial contendo equipamentos de alta qualidade, 
+incluindo armas de cerco leves como balistas 
+06 
+Câmara de audiência usada pelo mestre da fortaleza 
+para receber visitantes 
+07 
+Aviário ou zoológico para manter criaturas exóticas 
+08–11 Sala de banquete para celebrações e receber convidados 
+12–15 Quarteis usados pelos guardas de elite 
+16 
+Banheiro equipado com piso de mármore e outros 
+atavios luxuosos 
+17 
+Quarto usado pelo mestre da fortaleza ou por 
+convidados importantes 
+18 
+Capela dedicada a uma divindade associada com o 
+mestre da fortaleza 
+19–21 Cisterna para fornecer agua potável 
+22–25 Sala de jantar para encontros íntimos ou refeições 
+informais 
+26 
+Vestiário com um número de roupeiros 
+27–28 Galeria para expor obras de arte caras e troféus 
+30–32 Salão de jogos usado para entreter visitantes 
+33–50 Casa da guarda 
+51 
+Canil onde monstros ou animais treinados que 
+protegem a fortaleza são mantidos 
+52–57 Cozinha projetada para preparar comidas exóticas para 
+grandes quantidades de convidados 
+58–61 Biblioteca com uma extensa coleção de livros raros 
+62 
+Salão usado para entreter convidados 
+63–70 Despensa, incluindo adega de vinho ou bebidas 
+71–74 Sala de estar para família e convidados íntimos 
+75–78 Estábulo 
+79–86 Armazém para bens e suprimentos mundanos 
+87 
+Caixa-forte ou cofre para proteger tesouros 
+importantes (75 por cento de chance de estar 
+escondida atrás de uma porta secreta) 
+88–92 Sala de estudo, incluindo escrivaninha 
+93 
+Sala do trono, decorada detalhadamente 
+94–96 Sala de estar onde convidados menos importantes são 
+mantidos antes de receberem uma audiência 
+97–98 Latrina ou banheiro 
+99–00 Cripta pertencente ao mestre da fortaleza ou outra 
+pessoa de importância 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MASMORRA: TEMPLO OU SANTUÁRIO 
+d100 Propósito 
+01–03 Armorial cheio de armas e armadura, estandartes e 
+flâmulas de batalha 
+04–05 Câmara de audiência onde sacerdotes do templo 
+recebem camponeses e visitantes de baixo escalão 
+06–07 Sala de banquete usada para celebrações e dias sagrados 
+08–10 Quarteis para a escolta armada do templo ou seus 
+guardas contratados 
+11–14 Cubículos onde os fiéis podem sentar em contemplação 
+silenciosa 
+15–24 Templo central construído para acomodar rituais 
+25–28 Capela dedicada a uma divindade menor associada à 
+divindade maior do templo 
+29–31 Sala de aula usada para treinar iniciantes e sacerdotes 
+32–34 Sala de conjuração, especialmente santificada e usada 
+para invocar criaturas extraplanares 
+35–40 Cripta para um alto sacerdote ou figura similar, 
+escondido e fortemente guardado por criaturas e 
+armadilhas 
+41–42 Sala de jantar (grande) para os serviçais do templo e 
+sacerdotes inferiores 
+43 
+Sala de jantar (pequena) para os alto sacerdotes do 
+templo 
+44–46 Sala de adivinhação, inscrita com runas e abastecida 
+com instrumentos de adivinhação 
+47–50 Dormitório para sacerdotes inferiores e estudantes 
+51–56 Casa da guarda 
+57 
+Canil para animais ou monstros associados com a 
+divindade do templo 
+58–60 Cozinha (pode ter uma semelhança perturbadora com 
+uma câmara de tortura em um templo maligno) 
+61–65 Biblioteca, bem abastecida com tratados religiosos 
+66–68 Prisão para inimigos capturados (em templos bons ou 
+neutros) ou para aqueles designados ao sacrifício (em 
+templos malignos) 
+69–73 Vestiário contendo trajes e itens cerimoniais 
+74 
+Estábulo para cavalos de montaria e montarias 
+pertencentes ao templo, ou para mensageiros 
+visitantes e caravanas 
+75–79 Armazém contendo suprimentos mundanos 
+80 
+Caixa-forte ou cofre contendo relíquias importantes e 
+itens cerimonias, cheia de armadilhas 
+81–82 Câmara de tortura, usada para inquisições (em templos 
+bons ou neutros inclinados à ordem) ou pelo puro 
+prazer de causar dor (templos malignos)  
+83–89 Sala de troféus onde imagens de celebração e eventos 
+de mitologia são expostos 
+90 
+Latrina ou banheiro 
+91–94 Poço para água potável, defensável no caso de ataques 
+ou cerco 
+95–00 Oficina para reparar ou criar armas, itens religiosos e 
+ferramentas 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+296 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MASMORRA: TUMBA 
+d20 
+Propósito 
+1 
+Antecâmara para aqueles que vieram prestar respeito 
+ao morto ou se preparar para rituais fúnebres 
+2–3 
+Capela dedicada à divindades que vigiam o morto e 
+protegem seu local de descanso 
+4–8 
+Cripta para funerais menos importantes 
+9 
+Sala de adivinhação, usada em rituais para contatar o 
+morto atrás de orientação 
+10 
+Cripta falsa (com armadilha) para matar ou capturar 
+ladrões 
+11 
+Galeria para expor os feitos do falecido através de 
+troféus, estátuas, pinturas e assim por diante 
+12 
+Cripta maior para um nobre, alto sacerdote ou outro 
+indivíduo importante 
+13–14 Casa da guarda, geralmente guardada por mortos-vivos, 
+constructos ou outras criaturas que não precisem 
+comer ou dormir 
+15 
+Vestiário para sacerdotes se prepararem para rituais 
+fúnebres 
+16–17 Armazém, abastecido com ferramentas para manter a 
+tumba e preparar os mortos para o enterro 
+18 
+Tumba onde o povo mais valoroso e importante é 
+enterrado, protegida por portas secretas e armadilhas 
+19–20 Oficina para embalsamamento de cadáveres 
+ 
+MASMORRA: CÂMARA DE TESOURO  
+d20 
+Propósito 
+1 
+Antecâmara para visita de dignitários 
+2 
+Armorial contendo equipamento mundano e mágico 
+usado pelos guardas da câmara de tesouro 
+3–4 
+Quarteis para guardas 
+5 
+Cisterna que fornece água fresca 
+6–9 
+Casa da guarda para defensa contra intrusos 
+10 
+Canil para bestas treinadas usadas para guardar a 
+câmara de tesouro 
+11 
+Cozinha para alimentar os guardas 
+12 
+Sala de vigia que permite que os guardas observem 
+aqueles que se aproximam da masmorra 
+13 
+Prisão para manter os intrusos capturados 
+14–15 Caixa-forte ou cofre, para guardar o tesouro escondido 
+da masmorra, acessível apenas por uma porta fechada 
+ou secreta 
+16 
+Câmara de tortura para extrair informações dos 
+intrusos capturados 
+17–20 Armadilha ou outra arapuca feita para matar ou 
+capturar criaturas que entrem na masmorra 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CÂMARAS DA MASMORRA EM GERAL 
+d100 
+Propósito 
+01 
+Antecâmara 
+02–03 Armorial 
+04 
+Câmara de 
+audiência 
+05 
+Aviário 
+06–07 Sala de banquete 
+08–10 Quarteis 
+11 
+Banheira ou latrina 
+12 
+Quarto 
+13 
+Bestiário 
+14–16 Cela 
+17 
+Altar 
+18 
+Capela 
+19–20 Cisterna 
+21 
+Sala de aula 
+22 
+Armário 
+23–24 Sala de conjuração 
+25–26 Corte 
+27–29 Cripta 
+30–31 Sala de jantar 
+32–33 Sala de adivinhação 
+d100 
+Propósito 
+34 
+Dormitório 
+35 
+Provador 
+36 
+Sala de entrada ou 
+vestíbulo 
+37–38 Galeria 
+39–40 Salão de jogos 
+41–43 Casa da guarda 
+44–45 Salão 
+46–47 Grande salão 
+48–49 Pátio 
+50 
+Canil 
+51–52 Cozinha 
+d100 
+Propósito 
+53–54 Laboratório 
+55–57 Biblioteca 
+58–59 Salão de festas 
+60 
+Câmara de 
+meditação 
+61 
+Observatório 
+62 
+Escritório 
+63–64 Despensa 
+65–66 Baia ou prisão 
+67–68 Sala de recepção 
+69–70 Refeitório 
+71 
+Vestiário 
+72 
+Sala de visitas 
+73–74 Santuário 
+75–76 Sala de estar 
+77–78 Ferraria 
+79 
+Estábulo 
+80–81 Armazém 
+82–83 Caixa-forte ou cofre 
+84–85 Sala de estudos 
+86–88 Templo 
+d100 
+Propósito 
+80–90 Sala do trono 
+91 
+Câmara de tortura 
+92–93 Sala de exercícios 
+ou treinamento 
+94–95 Sala de troféus ou 
+museu 
+96 
+Sala de espera 
+97 
+Enfermaria ou sala 
+de classe 
+98 
+Poço 
+99–00 Oficina 
+ 
+ 
+ESTADO ATUAL DA CÂMARA 
+Se uma masmorra tiver uma história agitada, você pode 
+rolar para determinar a condição atual de qualquer área 
+em particular. Do contrário, se uma sala ainda estiver em 
+uso para seu propósito pretendido, ela permanece intacta. 
+ 
+ESTADO ATUAL DA CÂMARA 
+d20 
+Características 
+1–3 
+Escombros, teto parcialmente desmoronado 
+4–5 
+Buracos, chão parcialmente desmoronado 
+6–7 
+Cinzas, a maioria do conteúdo queimado 
+8–9 
+Usado como acampamento 
+10–11 Poço de água; conteúdo original da câmara foi 
+danificado pela água 
+12–16 Mobília arruinada mas ainda presente 
+17–18 Convertida para outro uso (role na tabela Câmaras da 
+Masmorra em Geral) 
+19 
+Totalmente saqueada 
+20 
+Antiga e em estado original 
+ 
+ 
+ 
+ 
+
+297 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CONTEÚDO DA CÂMARA 
+Quando você tiver noção do propósito de diversas câmaras 
+da masmorra, você pode pensar no conteúdo dessas áreas. 
+A tabela Conteúdo da Câmara da Masmorra permite que 
+você role aleatoriamente o conteúdo de uma câmara, ou 
+você pode escolher o conteúdo para áreas específicas. Se 
+você escolher o conteúdo, certifique-se de incluir uma 
+seleção de coisas interessantes e pitorescas. Além do 
+conteúdo mostrado nessa tabela, verifique a seção 
+“Diversidades da Masmorra” posteriormente nesse 
+apêndice para obter itens e elementos adicionais para 
+preencher as salas. 
+Na tabela Conteúdo da Câmara da Masmorra, um 
+“habitante dominante” é uma criatura que controla uma 
+área. Animais de estimação e criaturas aliadas são 
+subservientes aos habitantes dominantes. “Criaturas 
+aleatórias” são necrófagos ou pragas, geralmente 
+monstros solitários ou pequenos grupos passando pela 
+área. Estão inclusos dentre eles vermes da carniça, ratos 
+atrozes, cubos gelatinosos e monstros da ferrugem. Veja o 
+capítulo 3, “Criando Aventuras”, para mais informações 
+sobre encontros aleatórios. 
+ 
+CONTEÚDO DA CÂMARA DA MASMORRA 
+d100 Conteúdo 
+01–08 Monstro (habitante dominante) 
+09–15 Monstro (habitante dominante) com tesouro 
+17–27 Monstro (animal de estimação ou criatura aliada) 
+28–33 Monstro (animal de estimação ou criatura aliada) 
+guardando tesouro 
+34–42 Monstro (criatura aleatória) 
+45–50 Monstro (criatura aleatória) com tesouro 
+51–58 Perigo de masmorra (veja “Perigos Aleatórios na 
+Masmorra”) com tesouro casual 
+59–63 Obstáculos (veja “Obstáculos Aleatórios”) 
+74–73 Armadilha (veja “Armadilhas Aleatórias”) 
+74–76 Armadilha (veja “Armadilhas Aleatórias”) 
+77–80 Arapuca (veja “Arapucas Aleatórias”) 
+81–88 Sala vazia 
+89–94 Sala vazia com perigo de masmorra (veja “Perigos 
+Aleatórios na Masmorra”) 
+95–00 Sala vazia com tesouro 
+ 
+MONSTROS E MOTIVAÇÕES 
+Veja o capítulo 3, “Criando Aventuras”, para orientação 
+na criação de encontros com monstros. Para manter a 
+variedade e suspense, certifique-se de incluir encontros 
+com dificuldades variadas. 
+Uma criatura poderosa encontrada previamente na 
+masmorra dá uma conotação excitante e força os 
+aventureiros a contar com sua esperteza. Por exemplo, 
+um dragão vermelho ancião poderia estar dormindo no 
+primeiro nível de uma masmorra, uma nuvem de fumaça 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+e o som da sua respiração pesada preenche as câmaras 
+próximas do seu covil. Personagens sensatos irão fazer de 
+tudo para evitar o dragão, mesmo quando o bravo ladrão 
+do grupo usurpar algumas moedas do tesouro dele. 
+Nem todos os monstros são automaticamente hostis. 
+Quando colocar monstros na sua masmorra, considere os 
+relacionamentos com criaturas próximas e a atitude deles 
+em relação aos aventureiros. Os personagens podem ser 
+capazes de acalmar uma besta faminta ao oferecer-lhe 
+comida e criaturas mais inteligentes tem motivações 
+complexas. A tabela Motivação do Monstro permite que 
+você use objetivos de um monstro para determinar sua 
+presença na masmorra. 
+Para grupos maiores de monstros, encontrados em 
+diversas câmaras, a motivação poderia se aplicar ao grupo 
+como um todo, ou cada subgrupo poderia ter objetivos 
+conflitantes. 
+ 
+MOTIVAÇÃO DO MONSTRO 
+d20 
+Objetivos 
+1–2 
+Encontrar um 
+santuário 
+3–5 
+Conquistar a 
+masmorra 
+6–8 
+Buscar um item 
+na masmorra 
+9–11 
+Matar um rival 
+d20 
+Objetivos 
+12–13 Esconder-se de 
+inimigos 
+14–15 Recuperar-se de 
+batalha 
+16–17 Evitar perigo 
+18–20 Buscar riqueza 
+ 
+ 
+PERIGOS ALEATÓRIOS NA MASMORRA 
+Perigos raramente são encontrados em áreas habitadas, 
+já que os monstros ou os venceram ou os evitam. 
+Guinchadores e fungos violeta são descritos no Manual 
+dos Monstros. Os outros perigos na tabela são descritos 
+no capítulo 5, “Ambientes de Aventura”. 
+ 
+PERIGOS NA MASMORRA 
+d20 
+Perigo 
+1–3 
+Bolor marrom 
+4–8 
+Limo verde 
+9–10 
+Guinchador 
+d20 
+Perigo 
+11–15 Teias de aranha 
+16–17 Fungo violeta 
+18–20 Bolor amarelo 
+ 
+OBSTÁCULOS ALEATÓRIOS 
+Obstáculos bloqueiam o progresso através da masmorra. 
+Em alguns casos, o que os aventureiros consideram um 
+obstáculo é um caminho fácil para os habitantes da 
+masmorra. Por exemplo, uma câmara inundada é uma 
+barreira para a maioria dos personagens, mas é 
+facilmente atravessada por criaturas que respiram na 
+água. 
+Os obstáculos podem afetar mais de uma sala. Um 
+abismo pode correr por diversas passagens e câmaras, ou 
+infligir rachaduras pela alvenaria em uma vasta área a 
+sua volta. Uma área de ventos fortes que emanam de um 
+altar mágico poderia agitar o ar de forma menos perigosa 
+por centenas de metros em todas as direções. 
+ 
+
+298 
+ 
+OBSTÁCULOS 
+d20 
+Obstáculo 
+1 
+Aura antivida com raio de 1d10 x 1,5 m; enquanto 
+estiver na aura, criaturas vivas não podem recuperar 
+pontos de vida 
+2 
+Bater de asas reduz deslocamento à metade, impõe 
+desvantagem nas jogadas de ataque à distância 
+3 
+Barreira de lâminas bloqueia a passagem 
+4–8 
+Desmoronamento 
+9–12 Abismo 1d4 x 3 m de largura e 2d6 x 3 m de 
+profundidade, possivelmente conectado a outros níveis 
+da masmorra 
+13–14 Inundação deixa 1d6 m de água na área; criando 
+passagens com inclinação ascendente próximas, chão 
+elevado ou subindo escadas para conter a água 
+15 
+Rio de lava pela área (50 por cento de chance de ter 
+uma ponte de pedra atravessando) 
+16 
+Cogumelos gigantes bloqueiam o caminho e devem ser 
+derrubados (25 por cento de chance de um bolor ou 
+fungo de perigo na masmorra estar escondido entre eles) 
+17 
+Gás venenoso (causa 1d6 de dano de veneno por 
+minuto de exposição) 
+18 
+Efeito de inverter gravidade faz criaturas caírem para o 
+teto 
+19 
+Muralha de fogo bloqueia a passagem 
+20 
+Muralha de energia bloqueia a passagem 
+ 
+ARMADILHAS ALEATÓRIAS 
+Se você precisa de uma armadilha rapidamente ou quer 
+colocar armadilhas aleatórias em sua masmorra, use as 
+mesmas armadilhas apresentadas no capítulo 5, 
+“Ambientes de Aventura” ou as tabelas abaixo. Se você 
+usar as tabelas, comece com as tabelas Efeitos da 
+Armadilha e Gatilho da Armadilha para decidir o tipo de 
+armadilha, depois use a tabela Gravidade do Dano da 
+Armadilha o quão mortal elas deveriam ser. Para mais 
+informações sobre gravidade de dano de armadilha, 
+consulte o capítulo 5. 
+ 
+GATILHO DA ARMADILHA 
+d6 
+Gatilho 
+1 
+Pisar em cima (chão, escadas) 
+2 
+Passar por (entrada, corredor) 
+3 
+Tocar (maçaneta, estátua) 
+4 
+Abrir (porta, baú de tesouro) 
+5 
+Olhar para (mural, símbolo arcano) 
+6 
+Mover (carrinho, bloco de pedra) 
+ 
+GRAVIDADE DO DANO DA ARMADILHA 
+d6 
+Gravidade do Dano 
+1–2 
+Inconveniente 
+3–5 
+Perigoso 
+6 
+Mortal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+EFEITOS DA ARMADILHA 
+d100 Efeito 
+01–04 Mísseis mágicos disparados de estátua ou objeto 
+05–07 Escadaria desmoronada cria uma rampa que joga os 
+personagens num fosso na sua parte baixa 
+08–10 Blocos caem do teto, ou o teto inteiro desmorona 
+11–12 O teto abaixa lentamente em uma sala trancada 
+13–14 Rampa se abre no chão 
+15–16 Barulho ressonante atrai monstros próximos 
+17–19 Tocar um objeto ativa uma magia desintegrar 
+20–23 Porta ou outro objeto está coberto com veneno de 
+contato 
+24–27 Fogo é disparado de parede, chão ou objeto 
+28–30 Tocar um objeto ativa uma magia carne para pedra 
+31–33 Chão desmorona ou é uma ilusão 
+34–36 Abertura libera gás: cegante, ácido, obscurecente, 
+paralisante, venenoso ou adormecente 
+37–39 Ladrilhos do chão está eletrificados 
+40–43 Glifo de vigilância 
+44–46 Estátua com rodas enorme desce pelo corredor 
+47–49 Relâmpago é disparado de parede ou objeto 
+50–52 Sala trancada inunda-se de água ou ácido 
+53–56 Dardos são disparados de um baú aberto 
+57–59 Uma arma, armadura ou tapete se anima e ataque 
+quando tocado (veja “Objetos Animados” no Manual 
+dos Monstros) 
+60–62 Pêndulo, ou laminado ou pesado como uma marreta, 
+balança pela sala ou corredor 
+63–67 Fosso escondido se abre embaixo dos personagens (25 
+por cento de chance de um pudim negro ou cubo 
+gelatinoso preencher o fundo do fosso) 
+68–70 Fosso escondido inundado com ácido ou fogo 
+71–73 Fosso trancado inundado com água 
+74–77 Lâmina ceifadora surge de parede ou objeto 
+78–81 Lanças (possivelmente envenenadas) se projetam 
+82–84 Escadas frágeis desmoronam sobre estacas 
+85–88 Onda trovejante derruba personagens num fosso ou 
+estacas 
+89–91 Mandíbulas de aço ou pedra impedem um personagem 
+92–94 Bloco de pedra desce por um corredor 
+95–97 Símbolo 
+98–00 Paredes deslizam juntas 
+ 
+ARAPUCAS ALEATÓRIAS 
+Arapucas são mais peculiares e menos mortais que 
+armadilhas. Algumas são efeitos deixados pelos criadores 
+da masmorra, enquanto outras podem ser manifestações 
+de energia mágica estranha espalhada pela masmorra. 
+As tabelas a seguir permitem que você gere arapucas 
+aleatórias. Role primeiro para determinar um objeto onde 
+a arapuca está, então role para determinar a natureza da 
+arapuca. Algumas arapucas são efeitos permanentes que 
+não podem ser dissipados; outras são temporárias ou 
+podem ser neutralizadas pela magia dissipar magia. Você 
+decide qual é qual. 
+ 
+ 
+
+299 
+ 
+OBJETOS COM ARAPUCA 
+d20 
+Objeto 
+1 
+Livro 
+2 
+Cérebro preservado 
+em jarro 
+3 
+Fogo crepitante 
+4 
+Gema rachada 
+5 
+Porta 
+6 
+Afresco 
+7 
+Mobília 
+8 
+Escultura de vidro 
+9 
+Campo de 
+cogumelos 
+10 
+Pintura 
+11 
+Planta ou árvore 
+d20 
+Objeto 
+12 
+Poça de água 
+13 
+Runas gravadas em 
+parede ou piso 
+14 
+Crânio 
+15 
+Esfera de energia 
+mágica 
+16 
+Estátua 
+17 
+Obelisco de pedra 
+18 
+Armadura 
+19 
+Tapeçaria ou 
+carpete 
+20 
+Boneco de tiro 
+ 
+ 
+ 
+ 
+ARAPUCA 
+d100 Efeito da Arapuca 
+01–03 Envelhece a primeira pessoa que tocar o objeto 
+04–06 O objeto tocado se anima, ou anima outros objetos 
+próximos 
+07–08 Faça três perguntas de teste de perícia (se todas as três 
+forem respondidas corretamente, uma recompensa 
+aparece) 
+11–13 Impõe resistência ou vulnerabilidade 
+14–16 Muda a tendência, personalidade, tamanho, aparência 
+ou sexo do personagem que tocar 
+17–19 Transforma uma substância em outra, como ouro em 
+chumbou ou metal em cristal frágil 
+20–22 Cria um campo de força 
+23–26 Cria uma ilusão 
+27–29 Suprime itens mágicos por um tempo 
+30–32 Aumenta ou reduz os personagens 
+33–35 Boca encantada fala uma charada 
+36–38 Confusão (afetando todas as criaturas a até 3 m) 
+39–41 Dá instruções (verdadeira ou falsa) 
+42–44 Concede um desejo 
+45–47 Voa para evitar ser tocado 
+48–50 Conjura missão nos personagens 
+51–53 Aumenta, reduz, anula ou inverte a gravidade 
+54–56 Induz a ganância 
+57–59 Mantém uma criatura aprisionada 
+60–62 Tranca ou destranca saídas 
+63–65 Oferece um jogo de azar, com a promessa de uma 
+recompensa ou informação valiosa 
+66–68 Ajuda ou prejudica certos tipos de criaturas 
+69–71 Conjura metamorfose nos personagens (dura 1 hora) 
+72–75 Apresenta um enigma ou charada 
+76–78 Impede o movimento 
+79–81 Libera moedas, moedas falsas, gemas, gemas falsas, um 
+item mágico ou um mapa 
+82–84 Liberta, invoca ou transforma em um monstro 
+85–87 Conjura sugestão nos personagens 
+88–90 Grita alto quando tocado 
+91–93 Fala (fala normal, sem sentido, poesia e rimas, cantada, 
+conjuração ou gritando) 
+94–97 Teletransporta os personagens para outro lugar 
+98–00 Troca a mente de dois ou mais personagens 
+ 
+ 
+ 
+ 
+TESOUROS ALEATÓRIOS 
+Use as tabelas e orientações do capítulo 7, “Tesouro” para 
+determinar o tesouro em cada área da sua masmorra. 
+ 
+SALAS VAZIAS 
+Uma sala vazia pode ser uma dádiva para os personagens 
+que precisam de um local seguro para fazer um descanso 
+curto. Os personagens também podem criar barreiras e 
+fazer um descanso longo. 
+Às vezes, uma sala dessa pode não estar tão vazia 
+quanto parece. Se os personagens procurarem pela sala 
+atentamente, você pode recompensa-los com um 
+compartimento secreto contendo um diário pertencente a 
+um habitante anterior, um mapa levando a outra 
+masmorra ou outra descoberta. 
+ 
+DIVERSIDADES DA MASMORRA 
+As tabelas nessa seção fornecem itens diversificados e 
+pontos de interesse que podem ser colocados na sua 
+masmorra. As diversidades da masmorra podem ajudar a 
+estabelecer a atmosfera de uma masmorra, dar dicas 
+sobre seus criadores e história, fornecer as bases para 
+arapucas e armadilhas ou encorajar a exploração. 
+Para gerar diversidades da masmorra aleatoriamente, 
+role uma vez em cada uma das tabelas a seguir: Barulhos, 
+Ar e Odores. Role com a frequência que você quiser nas 
+outras tabelas dessa seção, ou escolha as mobílias 
+apropriadas para a área. 
+ 
+BARULHOS 
+d100 
+Efeito 
+01–05 Estrondo 
+06 
+Mugido 
+07 
+Zumbido 
+08–10 Canto 
+11 
+Repique 
+12 
+Chilreio 
+13 
+Rangido 
+14 
+Colisão 
+15 
+Clique 
+16 
+Tosse 
+17–18 Estalo 
+19 
+Batuque 
+20–23 Passos a frente 
+24–26 Passos se 
+aproximando 
+27–29 Passos atrás 
+30–31 Passos recuando 
+32–33 Passos ao lado 
+34–35 Risadas (baixas) 
+36 
+Gongo 
+37–39 Chiado 
+40–41 Gemido 
+42 
+Grunhido 
+43–44 Assobio 
+45 
+Som de trombeta 
+46 
+Uivo 
+47–48 Sussurro 
+49 
+Tilintar 
+d100 
+Efeito 
+50–53 Batida 
+54–55 Gargalhada 
+56–57 Latido 
+58–60 Murmúrio 
+61–62 Música 
+63 
+Chocalho 
+64 
+Eco 
+65–68 Farfalho 
+69–72 Arranhar 
+73–74 Grito 
+75–77 Ruir 
+78 
+Embaralhar 
+79–80 Deslizar 
+81 
+Estalo 
+82 
+Espirro 
+83 
+Soluço 
+84 
+Salpico 
+85 
+Estilhaçar 
+86–87 Ronco 
+88 
+Guinchado 
+89–90 Golpear 
+91–92 Baque 
+93–94 Pancada 
+95 
+Rugido 
+96 
+Berro 
+97 
+Choro 
+98 
+Cochicho 
+99–00 Sibilo 
+ 
+ 
+ 
+
+300 
+ 
+AR 
+d100 
+Efeito 
+01–60 Limpo e úmido 
+61–70 Limpo e airoso 
+71–80 Limpo mas frio 
+81–83 Nebuloso e frio 
+84–85 Limpo, com nevoa 
+cobrindo o solo 
+d100 
+Efeito 
+86–90 Limpo e quente 
+91–93 Brumoso e úmido 
+94–96 Enfumaçado 
+97–98 Limpo, com fumaça 
+cobrindo o teto 
+99–00 Limpo e ventoso 
+ 
+ODORES 
+d100 
+Efeito 
+01–03 Acre 
+04–05 Cloro 
+06–39 Humidade ou Bolor 
+40–49 Terroso 
+50–57 Esterco 
+58–61 Metálico 
+62–65 Ozônio 
+d100 
+Efeito 
+66–70 Pútrido 
+71–75 Vegetação podre 
+76–77 Salgado e molhado 
+78–82 Fumaça 
+83–89 Rançoso 
+90–95 Sulfuroso 
+96–00 Urina 
+ 
+CARACTERÍSTICAS GERAIS 
+d100 
+Item 
+01 
+Flecha quebrada 
+02–04 Cinzas 
+05–06 Ossos 
+07 
+Garrafa quebrada 
+08 
+Corrente corroída 
+09 
+Clava estilhaçada 
+10–19 Teias de aranha 
+20 
+Moeda de cobre 
+21–22 Rachaduras no teto 
+23–24 Rachaduras na chão 
+25–26 Rachaduras na 
+parede 
+27 
+Cabo de adaga 
+28–29 Goteira no teto 
+30–33 Parede úmida 
+34 
+Sangue seco 
+35–41 Sangue gotejando 
+42–44 Esterco 
+45–49 Poeira 
+50 
+Frasco quebrado 
+51 
+Restos de comida 
+52 
+Fungo (comum) 
+53–55 Guano 
+56 
+Cabelo ou pelo 
+57 
+Cabeça de 
+martelo, quebrado 
+58 
+Elmo bem 
+amassado 
+59 
+Barra de ferro 
+enferrujada 
+60 
+Ponta de azagaia 
+61 
+Bota de couro 
+d100 
+Item 
+62–64 Folhas e galhos 
+65–68 Bolor (comum) 
+69 
+Maçaneta 
+70 
+Vara, quebrada (1,5 
+m de comprimento) 
+71 
+Pedaços de 
+cerâmica  
+72–73 Trapos 
+74 
+Corda, podre 
+75–76 Escombros e sujeira 
+77 
+Saco rasgado 
+78–80 Limo (inofensivo) 
+81 
+Cravo enferrujado 
+82–83 Varetas 
+84 
+Pedras pequenas 
+85 
+Palha 
+86 
+Lâmina de espada 
+quebrada 
+87 
+Dentes ou presas 
+espalhadas 
+88 
+Toco de tocha 
+89 
+Parede rabiscada 
+90–91 Grande poça de 
+água 
+92–93 Pequena poça de 
+água 
+94–95 Goteira de água 
+96 
+Cera borbulhando 
+(toco de vela) 
+97 
+Cera gotejando 
+98–00 Pedaços de 
+madeira podre 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DECORAÇÕES E MOBÍLIAS EM GERAL 
+d100 
+Item 
+01 
+Altar 
+02 
+Poltrona 
+03 
+Armário 
+04 
+Arras ou curral 
+05 
+Sacola 
+06 
+Barril (150 litros) 
+07–08 Cama 
+09 
+Banco 
+10 
+Cobertor 
+11 
+Caixa (grande) 
+12 
+Braseiro ou carvão 
+13 
+Balde 
+14 
+Gabinete de bufê 
+15 
+Beliches 
+16 
+Barrica (casco 
+enorme 470 litros) 
+17 
+Gabinete 
+18 
+Candelabro 
+19 
+Tapete (grande) 
+20 
+Tonel (150 litros) 
+21 
+Lustre 
+22 
+Carvão 
+23–24 Cadeira simples 
+25 
+Cadeira acolchoada 
+26 
+Cadeira acolchoada 
+ou divã 
+27 
+Baú grande 
+28 
+Baú médio 
+29 
+Cômoda 
+30 
+Armário (guarda-
+roupa) 
+31 
+Brasa 
+32–33 Sofá 
+34 
+Caixote 
+35 
+Fogaréu 
+36 
+Guarda-louça 
+37 
+Almofada 
+38 
+Palanque 
+39 
+Escrivaninha 
+40–42 Lareira e lenha 
+43 
+Lareira com 
+chaminé 
+44 
+Barril (casco 
+pequeno, 40 litros) 
+45 
+Fonte 
+46 
+Afresco 
+47 
+Esmeril 
+48 
+Cesta 
+49 
+Banquinho 
+d100 
+Item 
+50 
+Tonel (casco 
+grande, 245 litros) 
+51 
+Ídolo (grande) 
+52 
+Barrilete (barril 
+pequeno, 75 litros) 
+53 
+Tear 
+54 
+Esteira 
+55 
+Colchão 
+56 
+Balde 
+57 
+Pintura 
+58–60 Palheta 
+61 
+Pedestal 
+62–64 Cavilhas 
+65 
+Travesseiro 
+66 
+Tanque (casco 
+grande, 400 litros) 
+67 
+Colcha 
+68–70 Manta (pequena ou 
+média) 
+71 
+Juncos 
+72 
+Saco 
+73 
+Candeeiro 
+74 
+Quadro 
+75 
+Folha de papiro 
+76–77 Prateleira 
+78 
+Relicário 
+79 
+Aparador 
+80 
+Canapé 
+81 
+Cajado normal 
+82 
+Estante 
+83 
+Estátua 
+84 
+Assento alto 
+85 
+Assento normal 
+86 
+Mesa grande 
+87 
+Mesa longa 
+88 
+Mesa baixa 
+89 
+Mesa redonda 
+90 
+Mesa pequena 
+91 
+Mesa de cavalete 
+92 
+Tapeçaria 
+93 
+Trono 
+94 
+Tronco 
+95 
+Banheira 
+96 
+Tonel (casco 
+enorme, 950 litros) 
+97 
+Urna 
+98 
+Bacia e fonte 
+99 
+Tarugos de madeira 
+00 
+Bancada 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+301 
+ 
+MOBÍLIAS E ARTIGOS RELIGIOSOS 
+d100 
+Item 
+01–05 Altar 
+06–08 Sinos 
+09–11 Braseiro 
+12 
+Candelabro 
+13–14 Velas 
+15 
+Castiçais 
+16 
+Batinas 
+17 
+Carrilhão 
+18–19 Vestes de altar 
+20–23 Colunas ou pilares 
+24 
+Cortina ou tapete 
+25 
+Tambor 
+26–27 Fonte 
+28–29 Gongo 
+30–35 Símbolo sagrado 
+ou profano 
+36–37 Escrituras sagradas 
+ou profanas 
+38–43 Ídolo 
+44–48 Incensário 
+49 
+Genuflexório 
+50–53 Lâmpada 
+d100 
+Item 
+54 
+Cátedra 
+55 
+Mosaico 
+56–58 Caixa de oferenda 
+59 
+Pinturas ou 
+afrescos 
+60–61 Bancos 
+62 
+Tubas musicais 
+63 
+Tapete de oração 
+64 
+Púlpito 
+65 
+Trilho 
+66–69 Robes 
+70–71 Tela 
+72–76 Relicário 
+77 
+Cadeiras laterais 
+78–79 Estante 
+80–82 Estátua 
+83 
+Trono 
+84–85 Turíbulo 
+86–90 Tripé 
+91–97 Vestimentas 
+98–99 Vela votiva 
+00 
+Apito 
+ 
+ 
+MOBÍLIAS ARCANAS 
+d100 
+Item 
+01–03 Alambique 
+04–05 Balança e pesos 
+06–09 Proveta 
+10 
+Fole 
+11–14 Livro 
+15–16 Garrafa 
+17 
+Bacia 
+18 
+Caixa 
+19–22 Braseiro 
+23 
+Gaiola 
+24 
+Vela 
+25–26 Castiçal 
+27–28 Caldeirão 
+29–30 Giz 
+31–33 Crisol 
+33 
+Bola de cristal 
+34 
+Decantador 
+35 
+Escrivaninha 
+36 
+Travessa 
+37–40 Frasco ou jarra 
+41 
+Funil 
+42 
+Forno 
+43–44 Ervas 
+45 
+Chifre 
+46–47 Ampulheta 
+48–49 Cântaro 
+50 
+Chaleira 
+51 
+Colherão 
+52 
+Lampião ou 
+lanterna 
+53 
+Lentes (côncavas 
+ou convexas) 
+d100 
+Item 
+54 
+Círculo mágico 
+55 
+Almofariz e pilão 
+56 
+Panela 
+57–58 Pergaminho 
+59 
+Pentáculo 
+60 
+Pentagrama 
+61 
+Cachimbo 
+62 
+Pote 
+63 
+Prisma 
+67–65 Pena 
+66–68 Balão 
+69 
+Vareta 
+70–72 Arabesco 
+73 
+Sextante 
+74–75 Crânio 
+76 
+Espátula 
+77 
+Colher de medida 
+78 
+Estante 
+79 
+Banco 
+80 
+Animal empalhado 
+81 
+Tanque (recipiente) 
+82 
+Alicate 
+83 
+Tripé 
+84 
+Tubo (recipiente) 
+85–86 Cano 
+87 
+Pinça 
+88–90 Ampola 
+91 
+Clepsidra 
+92 
+Fio 
+93–00 Bancada 
+ 
+ 
+ 
+UTENSÍLIOS E ITENS PESSOAIS 
+d100 
+Item 
+01 
+Furador 
+02 
+Bandagens 
+03 
+Bacia 
+04–05 Cesto 
+06–07 Livro 
+08–09 Garrafa 
+10 
+Tigela 
+11 
+Caixa 
+12–13 Escova 
+14 
+Vela 
+15 
+Apagador de vela 
+16 
+Castiçal 
+17 
+Bastão ou bengala 
+18 
+Estojo 
+19 
+Cofre (pequeno) 
+20–21 Caixão 
+22 
+Colônia ou perfume 
+23 
+Pente 
+24 
+Copo 
+25 
+Decantador 
+26–27 Travessa 
+28 
+Limpador de ouvido 
+29 
+Cântaro 
+30 
+Garrafão, caneca 
+ou caneco 
+31–32 Frasco ou jarra 
+33 
+Comida 
+34 
+Garfo 
+35 
+Ralador 
+36 
+Esmeril 
+37 
+Chifre de bebida 
+38 
+Ampulheta 
+39 
+Jarro ou ânfora 
+40 
+Chaleira 
+41 
+Chave 
+42 
+Faca 
+43 
+Dados 
+44 
+Concha 
+45–46 Lampião ou 
+lanterna 
+47–48 Espelho 
+d100 Item 
+49 
+Alfinete(s) 
+50 
+Óleo de cozinha 
+51 
+Óleo combustível 
+52 
+Óleo perfumado 
+53 
+Panela 
+54–55 Pergaminho 
+56 
+Tuba musical 
+57 
+Cachimbo 
+58 
+Prato, bandeja e 
+pires 
+59 
+Pote 
+60–61 Algibeira 
+62 
+Esponja de pó 
+63 
+Pena 
+64 
+Navalha 
+65 
+Corda 
+66 
+Bálsamo ou 
+unguento 
+67–68 Arabesco 
+69 
+Abanador 
+70 
+Peneira ou coador 
+71–72 Sabão 
+73 
+Espigão 
+74 
+Colher 
+75 
+Rolha 
+76–77 Estátua ou estatueta 
+78–79 Linha 
+80–82 Caixa de fogo (com 
+pederneira e isqueiro) 
+83 
+Toalha 
+84 
+Tabuleiro 
+85 
+Tripé 
+86 
+Sopeira 
+87–88 Barbante 
+89–90 Vaso 
+91–92 Ampola 
+93 
+Esponja 
+94 
+Amolador 
+95–96 Peruca 
+97–98 Lã 
+99–00 Fio 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+302 
+ 
+CONTEÚDO DE RECIPIENTES 
+d100 
+Item 
+01–03 Cinzas 
+04–06 Pele 
+07–09 Órgãos corpóreos 
+10–14 Ossos 
+15–17 Brasas 
+18–22 Cristais 
+23–26 Pó 
+27–28 Fibras 
+29–31 Gelatina 
+32–35 Grãos 
+36–38 Graxa 
+39–41 Cascas 
+42–46 Folhas 
+47–54 Líquido ralo 
+55–59 Líquido viscoso 
+d100 
+Item 
+60–61 Caroços 
+inidentificáveis 
+62–64 Óleo 
+65–68 Pasta 
+69–71 Pílulas 
+72–84 Talco 
+85–86 Semifluido 
+suspenso  
+87–88 Couro 
+89–90 Esferas (metal, 
+pedra ou madeira) 
+91–92 Estilhaços 
+93–94 Talos 
+95–97 Fios 
+98–00 Faixas 
+ 
+LIVROS, PERGAMINHOS E TOMOS 
+d100 Item 
+01–02 Registro de contas 
+03–04 Agenda de 
+alquimista 
+05–06 Almanaque 
+07–08 Bestiário 
+09–11 Biografia 
+12–14 Livro de heráldica 
+15 
+Livro de mitos 
+16 
+Livro de flores 
+prensadas 
+17 
+Calendário 
+18–22 Catálogo 
+23–24 Contrato 
+25–27 Diário 
+28–29 Dicionário 
+30–32 Rabiscos ou 
+esboços 
+33 
+Documento 
+falsificado 
+34 
+Livro de gramática 
+35–36 Texto herético 
+37–41 Texto histórico 
+42–43 Último testamento 
+44–45 Código legal 
+46–53 Carta 
+54 
+Delírios de lunático 
+55 
+Truques mágicos 
+(não é grimório) 
+56 
+Pergaminho de magia 
+57–59 Mapa ou atlas 
+60 
+Memorando 
+61–62 Mapa náutico ou 
+mapa astral 
+63–64 Romance 
+ 
+d100 
+Item 
+65 
+Pintura 
+66–67 Poesia 
+68–69 Livro de oração 
+70 
+Título de 
+propriedade 
+71–74 Livro de receitas ou 
+livro de culinária 
+75 
+Registro de um 
+processo penal 
+76 
+Proclamação real 
+77–78 Partitura 
+79 
+Grimório 
+80 
+Texto sobre fazer 
+armadura 
+81–82 Texto sobre 
+astrologia 
+83–84 Texto sobre  
+85–86 Texto sobre fauna e 
+flora exóticas 
+87–88 Texto sobre 
+herbalismo 
+89–90 Texto sobre flora 
+local 
+91–92 Texto sobre 
+matemática 
+93 
+Texto sobre 
+maçonaria 
+94 
+Texto sobre 
+medicina 
+95 
+Texto teológico 
+96 
+Tomo de contos 
+proibidos 
+97–99 Relato de viagem 
+para terra exótica  
+00 
+Relato de viagem 
+pelos planos 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+

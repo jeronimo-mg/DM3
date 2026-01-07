@@ -1,0 +1,381 @@
+Title: Opções de Classes Vilanescas.....................................
+Pages: 96-98
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+FRAQUEZA SECRETA DO VILÃO 
+Descobrir e explorar a fraqueza de um vilão pode ser 
+muito gratificante para os jogadores, apesar de um vilão 
+esperto tentar esconder suas fraquezas. Um lich, por 
+exemplo, tem uma filactéria – um recipiente mágico para 
+sua alma – que é mantido bem escondido. Apenas 
+destruindo a filactéria os personagens poderão garantir a 
+destruição do lich. 
+ 
+ 
+ 
+FRAQUEZA DO VILÃO 
+d8 
+Fraqueza 
+1 
+Um objeto escondido contém a alma do vilão. 
+2 
+O poder do vilão acaba se a morte do seu verdadeiro amor 
+for vingada.  
+3 
+O vilão fica enfraquecido na presença de um artefato em 
+particular. 
+4 
+Uma arma especial causa dano extra quando usada contra o 
+vilão. 
+5 
+O vilão é destruído se falarem seu nome verdadeiro. 
+6 
+Uma profecia ou enigma antigo revela como o vilão pode ser 
+derrotado.  
+7 
+O vilão perece quando um inimigo antigo perdoa-lo por suas 
+ações passadas. 
+8 
+O vilão perde seu poder se uma barganha mística que ele fez 
+há muito tempo for concluída. 
+ 
+OPÇÕES DE CLASSES VILANESCAS 
+Você pode usar as regras do Livro do Jogador para criar 
+PdMs com classes e níveis, da mesma forma que criaria os 
+personagens dos jogadores. As opções de classe abaixo 
+permitem que você crie dois arquétipos vilanescos 
+específicos: o alto sacerdote maligno e o cavaleiro maligno 
+ou antipaladino. 
+O domínio da Morte é uma escolha de domínio 
+adicional para clérigos malignos e o Quebrador de 
+Juramento oferece um caminho alternativo para 
+paladinos que perderam suas graças. Um jogador pode 
+escolher uma dessas opções com sua aprovação. 
+ 
+CLÉRIGO: DOMÍNIO DA MORTE 
+O domínio da Morte está interessado nas forças que 
+causam morte, assim como na energia negativa que ergue 
+as criaturas mortas-vivas. Divindades como Chemosh, 
+Myrkil e We Jas são patronos de necromantes, cavaleiros 
+da morte, liches, senhores das múmias e vampiros. 
+Deuses com o domínio da Morte também incorporam 
+assassinato (Anubis, Bhaal e Pyremius), dor (Iuz ou 
+Loviatar), doença ou veneno (Incabulos, Talona ou 
+Morgion) e o submundo (Hades e Hel). 
+ 
+MAGIAS DO DOMÍNIO DA MORTE 
+Nível de Clérigo Magias 
+1° 
+vitalidade falsa, raio adoecente 
+3° 
+cegueira/surdez, raio do enfraquecimento 
+5° 
+animar mortos, toque vampírico 
+7° 
+malogro, proteção contra a morte 
+9° 
+cúpula antivida, névoa mortal 
+ 
+PROFICIÊNCIA ADICIONAL  
+Quando o clérigo escolhe esse domínio no 1° nível, ele 
+ganha proficiência com armas marciais. 
+ 
+CEIFADOR  
+No 1° nível, o clérigo aprende um truque de necromancia 
+de sua escolha de qualquer lista de magia. Quando o 
+clérigo conjura um truque de necromancia que 
+normalmente afete apenas uma criatura, a magia pode, 
+ao invés, afetar duas criaturas a até 1,5 metro uma da 
+outra. 
+ 
+CANALIZAR DIVINDADE: TOQUE DA MORTE 
+A partir do 2° nível, o clérigo pode usar seu Canalizar 
+Divindade para destruir a força vital de outra criatura 
+pelo toque. 
+
+ 
+97 
+ 
+Quando o clérigo atinge uma criatura com um ataque 
+corpo-a-corpo, ele pode usar Canalizar Divindade para 
+causar dano necrótico extra ao alvo. O dano é igual a 5 + 
+duas vezes o nível do clérigo. 
+ 
+DESTRUIÇÃO INEVITÁVEL  
+A partir do 6° nível, a habilidade de canalizar energia 
+negativa do clérigo fica mais potente. O dano necrótico 
+causado pelas magias do clérigo e pelas opções de 
+Canalizar Divindade ignoram resistência a dano 
+necrótico. 
+ 
+GOLPE DIVINO  
+No 8º nível, o clérigo ganha a habilidade de infundir os 
+golpes da sua arma com energia necrótica. Uma vez em 
+cada um de seus turnos, quando você acertar uma 
+criatura com um ataque com arma, você causa 1d8 de 
+dano necrótico adicional ao alvo. Quando alcançar o 14º 
+nível, o dano extra aumenta para 2d8. 
+ 
+CEIFADOR APRIMORADO  
+A partir do 17° nível, quando o clérigo conjurar uma 
+magia de necromancia de 1° a 5° nível que afete apenas 
+uma criatura, a magia pode, ao invés, afetar duas 
+criaturas no alcance e que estejam a até 1,5 metro entre 
+si. Se a magia consumir componentes materiais, o clérigo 
+deve fornece-los para cada alvo. 
+ 
+PALADINO: QUEBRADOR DE JURAMENTO 
+Um Quebrador de Juramento é um paladino que 
+descumpriu seus juramentos sagrados ao perseguir 
+alguma ambição sombria ou servir um poder maligno. 
+Toda a luz que ardia no coração do paladino foi extinta. 
+Apenas as trevas permaneceram. 
+Um paladino deve ser mau e pelo menos 3° nível para 
+se tornar um Quebrador de Juramento. O paladino 
+substitui as características específicas do seu Juramento 
+Sagrado pelas características de Quebrador de 
+Juramento. 
+ 
+MAGIAS DE QUEBRADOR DE JURAMENTO  
+Um paladino Quebrador de Juramento perde as magias 
+de juramento ganhas anteriormente e, no lugar, ganha as 
+magias de Quebrador de Juramento nos níveis de 
+paladino listados. 
+ 
+MAGIAS DE QUEBRADOR DE JURAMENTO 
+Nível de Paladino Magias 
+3° 
+infligir ferimentos, repreensão infernal 
+5° 
+coroa da loucura, escuridão 
+9° 
+animar mortos, rogar maldição 
+13° 
+confusão, malogro 
+17° 
+dominar pessoa, praga 
+ 
+CANALIZAR DIVINDADE  
+Um paladino Quebrador de Juramento de 3° nível ou 
+superior adquire as duas opções de Canalizar Divindade a 
+seguir. 
+Controlar Morto-vivo. Com uma ação, o paladino 
+pode afetar uma criatura morta-viva que ele possa ver, a 
+até 9 metros dele. O alvo deve realizar um teste de 
+resistência de Sabedoria. Se fracassar na resistência, o 
+alvo deve obedecer os comandos do paladino pelas 
+próximas 24 horas ou até o paladino usar essa opção de 
+Canalizar Divindade novamente. Um morto-vivo cujo 
+nível de desafio seja igual ou superior ao nível do 
+paladino é imune a esse efeito. 
+Aspecto Apavorante. Com uma ação, o paladino 
+canaliza as emoções mais sombrias e as foca em uma 
+explosão de ameaça mágica. Cada criatura, à escolha do 
+paladino, a até 9 metros dele, deve realizar um teste de 
+resistência de Sabedoria se puder ver o paladino. Se 
+fracassar na resistência, o alvo ficará amedrontado em 
+relação ao paladino por 1 minuto. Se uma criatura 
+amedrontada por esse efeito terminar o turno dela a mais 
+de 9 metros do paladino, ela pode tentar realizar outro 
+teste de resistência de Sabedoria para terminar o efeito 
+sobre si. 
+ 
+AURA DE ÓDIO  
+A partir do 7° nível, o paladino, assim como quaisquer 
+corruptores e mortos-vivos a até 3 metros dele, ganham 
+um bônus nas jogadas de dano com armas corpo-a-corpo 
+igual ao modificador de Carisma do paladino (mínimo de 
++1). Uma criatura pode receber os benefícios dessa 
+característica apenas de um paladino por vez. 
+No 18° nível, o alcance dessa aura aumenta para 9 
+metros. 
+ 
+RESISTÊNCIA SOBRENATURAL  
+No 15° nível, o paladino ganha resistência a dano de 
+concussão, cortante e perfurante de ataques não-mágicos. 
+ 
+SENHOR DO PAVOR  
+No 20° nível, o paladino pode, com uma ação, envolver a 
+si mesmo com uma aura de trevas que dura por 1 minuto. 
+A aura reduz qualquer luz plena num raio de 9 metros em 
+volta do paladino a penumbra. Sempre que um inimigo 
+que esteja amedrontado em relação ao paladino começar 
+seu turno na aura, ela sofre 4d10 de dano psíquico. Além 
+disso, o paladino e criaturas que ele escolher na aura, são 
+encobertas por sombras profundas. As criaturas que 
+dependem de visão tem desvantagem nas jogadas de 
+ataque contra as criaturas encobertas pelas sombras. 
+Enquanto a aura durar, o paladino pode usar uma 
+ação bônus, no seu turno, para fazer com que as sombras 
+na aura ataquem uma criatura. O paladino realiza um 
+ataque corpo-a-corpo com magia contra o alvo. Se o 
+ataque atingir, o alvo sofre dano necrótico igual a 3d10 + 
+o modificador de Carisma do paladino. 
+Após ativar a aura, o paladino não poderá fazê-lo 
+novamente até terminar um descanso longo. 
+ 
+PENITÊNCIA DO QUEBRADOR DE JURAMENTO 
+Se você permitir que um jogador escolha a opção de Quebrador 
+de Juramento, você pode posteriormente permitir que o paladino 
+faça uma penitência e volte a ser um paladino verdadeiro 
+novamente. 
+O paladino que deseje absolvição deve primeiro verter sua 
+tendência maligna e demonstrar sua mudança de tendência 
+através de palavras e ações. Tendo feito isso, o paladino perde 
+todas as características de Quebrador de Juramento e deve 
+escolher uma divindade e um juramento sagrado. (Com sua 
+permissão, o jogador pode escolher uma divindade ou juramento 
+sagrado diferente do que o personagem tinha anteriormente.) 
+Porém, o paladino não ganha habilidades de classe específicas ao 
+juramento sagrado até ter completado algum tipo de missão ou 
+teste perigoso, como determinado pelo Mestre. 
+Um paladino que quebre seu juramento sagrado uma segunda 
+vez pode se tornar um quebrador de juramento novamente, mas 
+não pode mais ser absolvido. 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+

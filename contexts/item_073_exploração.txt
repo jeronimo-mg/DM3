@@ -1,0 +1,281 @@
+Title: Exploração.................................................................
+Pages: 243-244
+
+243 
+ 
+RESOLUÇÃO E CONSEQUÊNCIAS 
+Você determina as consequências das jogadas de ataque, 
+testes de habilidade e testes de resistência. Na maioria 
+dos casos, fazer isso é simples. Quando um ataque atinge, 
+ele causa dano. Quando uma criatura fracassa num teste 
+de resistência, ela sofre um efeito nocivo. Quando um 
+teste de habilidade iguala ou supera a CD, ele é bem 
+sucedido. 
+Como Mestre, você tem uma variedade de floreios e 
+abordagem que você pode usar quando estiver 
+adjudicando sucesso e fracasso para deixar as coisas um 
+pouco menos preto e branco. 
+ 
+SUCESSO A TODO CUSTO 
+Fracassar pode ser duro, mas a agonia é agravada quando 
+um personagem fracassar por uma margem mínima. 
+Quando um personagem fracassa numa jogada por 
+apenas 1 ou 2, você pode permitir que o personagem 
+obtenha sucesso ao custo de uma complicação ou entrave. 
+Tais complicações podem ser expressa ao longo de 
+qualquer das seguintes linhas: 
+ Um personagem brande sua espada para passar pelas 
+defesas de um hobgoblin e transforma um erro em um 
+acerto, mas o hobgoblin gira seu escudo e desarma 
+você. 
+ Um personagem escapa por pouco da força total de 
+uma bola de fogo, mas acaba caído no chão. 
+ Um personagem falha em intimidar um prisioneiro 
+kobold, mas o kobold revela seus segredos mesmo 
+assim enquanto grita a todo força, alertando outros 
+monstros próximos. 
+ Um personagem tenta terminar uma árdua escalada 
+até o topo de um desfiladeiro, apesar de estar 
+escorregando, apenas para perceber que a corda em 
+que seus companheiros estão balançando abaixo dele 
+está prestes a se romper. 
+Quando você apresenta custos como esses, tente criar 
+obstáculos e empecilhos que mudem a natureza da 
+situação de aventura. Em troca do sucesso, os jogadores 
+devem considerar novas formas de encarar o desafio. 
+Você também pode usar essa técnica quando um 
+personagem tiver êxito em uma jogada ao alcança a CD 
+em cheio, complicando sucessos marginais de formas 
+interessantes. 
+ 
+GRAUS DE FRACASSO 
+Às vezes, um teste de habilidade mal sucedido tem 
+consequências diferentes a depender do grau de fracasso. 
+Por exemplo, um personagem que fracasse em desarmar o 
+baú com armadilha poderia acidentalmente ativar a 
+armadilha se o teste fracassar por 5 ou mais, porém, uma 
+falha menor significaria que a armadilha não se ativa 
+durante a tentativa de desarmar fracassada. Considere 
+adicionar distinções similares para outros testes. Talvez 
+um teste mal sucedido de Carisma (Persuasão) signifique 
+que a rainha não ajudará, enquanto que um fracasso por 
+5 ou mais signifique que ela jogou você no calabouço por 
+sua impudência. 
+ 
+SUCESSO OU FALHA CRÍTICA 
+Rolar um 20 ou um 1 em um teste de habilidade ou em 
+um teste de resistência geralmente não produz qualquer 
+efeito especial. Porém, você pode escolher fazer essas 
+rolagens excepcionais contarem quando adjudicar o 
+resultado. Cabe a você determinar como isso se manifesta 
+no jogo. Uma abordagem simples é aumentar o impacto 
+de um sucesso ou fracasso. Por exemplo, rolar um 1 em 
+uma tentativa fracassada de abrir uma fechadura poderia 
+quebrar suas ferramentas de ladrão durante o uso e rolar 
+um 20 em um teste bem sucedido de Inteligência 
+(Investigação) poderia revelar uma pista extra. 
+ 
+EXPLORAÇÃO 
+Esta seção concede orientações para narrar a exploração, 
+especialmente viagem, rastreamento e visibilidade. 
+ 
+USANDO UM MAPA 
+Qualquer que seja o ambiente que os aventureiros estão 
+explorando, você pode usar um mapa para seguir o 
+progresso deles conforme você relata os detalhes das 
+viagens. Em uma masmorra, monitorar o movimento num 
+mapa permite que você descreva as passagens 
+ramificadas, portas, câmaras e outras características que 
+os aventureiros encontrem aonde vão e dá aos jogadores a 
+oportunidade de escolher seu próprio caminho. De forma 
+similar, um mapa do ambiente selvagem pode mostrar 
+estradas, rios, terreno e outras características que podem 
+guiar os personagens em suas viagens – ou fazê-los se 
+perder. 
+A tabela Ritmo de Viagem no Mapa ajuda você a 
+monitorar a viagem nos mapas de diferentes escalas. A 
+tabela mostra quanta distância em um mapa os 
+aventureiros podem percorrer a pé em minutos, horas ou 
+dias. A tabela usa o ritmo de viagem – lento, normal e 
+rápido – descrito no Livro do Jogador. Os personagens se 
+movendo a um ritmo normal podem caminhar 
+aproximadamente 36 quilômetros em um dia. 
+ 
+RITMO DE VIAGEM NO MAPA 
+Escada do Mapa Ritmo Lento 
+Ritmo 
+Normal 
+Ritmo Rápido 
+Masmorra  
+(1 quad = 3 m) 
+20 quad/min. 
+30 quad/min. 
+40 quad/min. 
+Cidade  
+(1 quad = 30 m) 
+2 quad/min. 
+3 quad/min. 
+4 quad/min. 
+Província  
+(1 hex = 1,5 km) 
+2 hex/hr,  
+18 hex/dia 
+3 hex/hr, 
+24 hex/dia 
+4 hex/hr, 
+30 hex/dia 
+Reino  
+(1 hex = 9 km)  
+1 hex/3 hr, 
+3 hex/dia 
+1 hex/2 hr, 
+4 hex/dia 
+1 hex/1 ½ hr, 
+5 hex/dia 
+ 
+RITMO DE VIAGEM ESPECIAL 
+As regras de ritmo de viagem no Livro do Jogador 
+consideram que um grupo de viajantes adota um ritmo 
+que, com o tempo, não será afetado pelo deslocamento de 
+caminhada dos membros individualmente. A diferença 
+entre os deslocamento de caminhada pode ser significante 
+durante o combate, mas durante uma jornada terrestre a 
+diferença desaparece conforme os viajantes param para 
+tomar fôlego, os mais rápidos esperam pelos mais lentos e 
+a rapidez de um viajante é compensada pela resistência 
+do outro. 
+Um personagem cavalgando uma montaria 
+fantasmagórica, flutuando pelo ar em um tapete voador, 
+navegando em um veleiro ou em uma engenhoca gnômica 
+movida a vapor não viaja numa taxa normal, já que a 
+magia, motor ou vento não se cansa da mesma forma que 
+uma criatura, e o ar não contem os tipos de obstáculos 
+encontrados em terra. Quando uma criatura está viajando 
+com um deslocamento de voo ou com um deslocamento 
+concedido por magia, um motor ou uma força natural 
+(como o vento ou a água corrente), traduza esse 
+deslocamento em taxas de viagem usando as seguintes 
+regras: 
+
+244 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Em 1 minuto, você pode se mover um número de 
+metros igual a seu deslocamento vezes 10. 
+ Em 1 hora, você pode se mover uma quantidade de 
+quilômetros igual a seu deslocamento dividido por 2. 
+ Para um dia de viagem, multiplique sua taxa horária 
+de viagem pelo número de horas viajadas 
+(normalmente 8 horas). 
+ Para um ritmo rápido, aumente a taxa de viagem em 
+um terço. 
+ Para um ritmo lento, multiplique a taxa por dois 
+terços. 
+Por exemplo, um personagem sob efeito da magia 
+caminhar no vento ganha deslocamento de voo de 90 
+metros. Em 1 minuto, o personagem pode se mover 900 
+metros em um ritmo normal, ou 1.200 metros a um ritmo 
+rápido, ou 600 metros a um ritmo lento. O personagem 
+também pode percorrer 30, 45 ou 60 quilômetros em uma 
+hora. A magia dura por 8 horas, permitindo que o 
+personagem viaje 240, 320 ou 480 quilômetros em um dia. 
+De forma similar, a magia montaria fantasmagórica 
+cria uma montaria mágica, com um deslocamento de 30 
+metros, que não se cansa como um cavalo real. Um 
+personagem em uma montaria fantasmagórica pode 
+percorrer 300 metros em 1 minuto a um ritmo normal, 
+400 metros a um ritmo rápido e 200 metros a um ritmo 
+lento. Em 1 hora, o personagem consegue viajar 10,5, 15 
+ou 19,5 quilômetros. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+VISIBILIDADE AO AR LIVRE 
+Quando estão viajando ao ar livre, os personagens podem 
+ver aproximadamente 3 quilômetros em qualquer direção 
+em um dia claro ou até o ponto onde árvores, colinas ou 
+outros obstáculos bloqueiem sua visão. A chuva 
+normalmente reduz a visibilidade máxima para 1,5 
+quilômetro e neblina a reduz para 30 a 90 metros. 
+Em um dia claro, os personagens podem ver 64 
+quilômetros se estiverem no topo de uma montanha ou 
+colina alta, ou sejam de outra forma, capazes de olhar 
+para baixo na área a sua volta do alto. 
+ 
+PERCEBENDO OUTRAS CRIATURAS 
+Enquanto estiverem explorando, os personagens podem 
+encontrar outras criaturas. Uma pergunta importante em 
+tal situação é quem percebe quem. 
+Em ambientes fechados, se os lados consegue se 
+perceber geralmente depende da configuração das salas e 
+corredores. A visão também pode ser limitada pelas fontes 
+de luz. A visibilidade ao ar livre pode ser obstruída pelo 
+terreno, clima e hora do dia. Criaturas podem ter mais 
+possibilidade de se ouvirem antes de verem algo. 
+Se nenhum dos lados estiver sendo furtivo, as 
+criaturas automaticamente se percebem quando 
+estiverem dentro do campo de visão ou no alcance da 
+audição uma da outra. Caso contrário, compara os 
+resultados dos testes de Destreza (Furtividade) das 
+

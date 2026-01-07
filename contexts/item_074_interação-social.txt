@@ -1,0 +1,144 @@
+Title: Interação Social
+Pages: 245-245
+
+245 
+ 
+criaturas no grupo que está se escondendo com os valores 
+de Sabedoria (Percepção) passivos do outro grupo, como 
+explicado no Livro do Jogador. 
+ 
+RASTREANDO 
+Os aventureiros, às vezes, escolhem seu caminho ao 
+seguir rastros de outras criaturas – ou outras criaturas 
+podem rastrear os aventureiros! Para rastrear, uma ou 
+mais criaturas devem ser bem sucedidas em um teste de 
+Sabedoria (Percepção). Você pode exigir que os 
+rastreadores façam um novo teste em quaisquer das 
+circunstâncias a seguir: 
+ Eles param de rastrear e voltam após terminar um 
+descanso curto ou longo. 
+ A trilha cruza um obstáculo, como um rio, que não 
+mostra qualquer rastro. 
+ As condições climáticas ou terreno mudam de uma 
+forma que torna o rastreamento mais difícil. 
+A CD para o teste depende em quão bem o solo mostra 
+os sinais da passagem de uma criatura. Nenhuma jogada 
+é necessária em situações onde os rastros são óbvios. Por 
+exemplo, nenhum teste é necessário para rastrear um 
+exército avançando por uma estrada lamacenta. Perceber 
+rastros num chão de pedra nua é mais desafiador, a não 
+ser que a criatura sendo rastreada deixe uma trilha 
+distinta. Além disso, a passagem do tempo geralmente 
+torna os rastros mais difíceis de seguir. Em uma situação 
+onde não exista uma trilha a se seguir, você pode dizer 
+que o rastreamento é impossível. 
+A tabela CDs de Rastreamento oferece orientações 
+para definir a CD ou, se preferir, você pode escolher a CD 
+baseado na sua avaliação da dificuldade. Você também 
+pode conceder vantagem no teste se tiver mais de um 
+conjunto de rastros a se seguir, ou desvantagem se a 
+trilha sendo seguida passar por uma área de trafego 
+intenso. 
+Em um fracasso no teste, o personagem perde a trilha, 
+mas pode tentar encontra-la novamente realizando uma 
+busca cuidadosa na área. Leva 10 minutos para encontrar 
+uma trilha em uma área confinada, como uma masmorra, 
+ou 1 hora ao ar livre. 
+ 
+CDS DE RASTREAMENTO 
+Superfície do Solo 
+CD 
+Superfície macia como neve 
+10 
+Terra ou grama 
+15 
+Pedra nua 
+20 
+A cada dia após a criatura ter passado 
++5 
+Criatura deixa uma trilha como sangue 
+–5 
+ 
+INTERAÇÃO SOCIAL 
+Durante uma interação social, os aventureiros 
+geralmente tem um objetivo. Eles querem extrair 
+informação, garantir auxílio, ganhar a confiança de 
+alguém, escapar de uma punição, evitar um combate, 
+negociar um tratado ou alcançar qualquer outro objetivo 
+que tenha levado a interação em primeiro lugar. As 
+criaturas com quem interagem também tem seu roteiro. 
+Alguns Mestres preferem conduzir uma interação 
+social como um exercício de interpretação livre, onde os 
+dados raramente entram em cena. Outros Mestres 
+preferem resolver o resultado de uma interação pedindo 
+que os personagens façam testes de Carisma. Ambas as 
+abordagens funcionam, e a maioria dos jogos cai em 
+algum lugar entre elas, equilibrando a perícia do jogador 
+(interpretação e persuasão) com a perícia do personagem 
+(refletida pelos testes de habilidade). 
+ 
+RESOLVENDO INTERAÇÕES 
+O Livro do Jogador fornece orientações para equilibrar 
+interpretação e testes de habilidade em uma interação 
+social (veja o capítulo 8, “Aventurando-se”, nesse livro). 
+Esta seção é adicionada aquele material ao conferir um 
+caminho estruturado para resolver uma interação social. 
+Muito dessa estrutura será invisível para seus jogadores 
+em jogo e não se destina a ser uma substituta para a 
+interpretação. 
+ 
+1. ATITUDE INICIAL 
+Escolha a atitude inicial de uma criatura com quem os 
+aventureiros estão interagindo: amigável, indiferente ou 
+hostil. 
+Uma criatura amigável quer ajudar os aventureiros e 
+deseja que eles tenha êxito. Para tarefas ou ações que não 
+envolva risco, esforço ou custo em particular, criaturas 
+amigáveis geralmente ajudarão sem questionar. Se um 
+elemento de risco pessoal estiver envolvido, um teste de 
+Carisma bem sucedido pode ser necessário para 
+convencer uma criatura amigável a assumir esse risco. 
+Uma criatura indiferente pode ajudar ou atrapalhar 
+o grupo, dependendo do que a criatura acha que é mais 
+benéfico. A indiferença de uma criatura não a torna 
+necessariamente alheia ou desinteressada. Criaturas 
+indiferentes podem ser educadas e cordiais, grosseira e 
+irritantes, ou algo entre. Um teste de Carisma bem 
+sucedido é necessário quando os aventureiros tentam 
+persuadir uma criatura indiferente a fazer algo. 
+Uma criatura hostil se opõe aos aventureiros e seus 
+objetivos, mas não necessariamente os ataca quando os 
+vê. Por exemplo, um nobre condescendente poderia 
+desejar que um grupo de aventureiros iniciantes falhasse, 
+tornando-os assim, rivais da atenção do rei, frustrando-os 
+com difamação e intrigas ao invés de ameaças diretas e 
+violência. Os aventureiros precisam obter êxito em um ou 
+mais testes de Carisma desafiadores para convencer uma 
+criatura hostil a fazer algo em prol deles. Dito isso, uma 
+criatura hostil poderia estar tão indisposta em relação ao 
+grupo que nenhum teste de Carisma poderia melhorar 
+sua atitude, nesse caso, qualquer tentativa de dissuadi-la 
+através de diplomacia falha automaticamente. 
+ 
+2. CONVERSA 
+Deixe a conversa rolar. Permita que os aventureiros 
+exponham seus pontos, tentando mostrar que suas 
+intenções são significantes para a criatura com quem 
+estão interagindo. 
+Mudando de Atitude. A atitude de uma criatura 
+pode mudar ao longo de uma conversa. Se os aventureiros 
+disserem ou fizerem as coisas certas durante a interação 
+(talvez falando no ideal, vínculo ou defeito de uma 
+criatura), eles podem tornar uma criatura hostil 
+temporariamente indiferente, ou fazer uma criatura 
+indiferente se tornar temporariamente amigável. Da 
+mesma forma, uma gafe, insulto ou ato prejudicial 
+poderia fazer uma criatura amigável ficar 
+temporariamente indiferente, ou tornar uma criatura 
+indiferente em uma criatura hostil. 
+Como os aventureiros conseguem mudar a atitude de 
+uma criatura cabe a você. Você decide se os aventureiros 
+obtém êxito expressando suas intenções em termos que 
+importem para uma criatura. Geralmente, a atitude de 
+uma criatura não pode mudar mais de um passo durante 
+

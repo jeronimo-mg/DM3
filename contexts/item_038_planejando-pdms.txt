@@ -1,0 +1,551 @@
+Title: Planejando PdMs.........................................................
+Pages: 89-91
+
+ 
+89 
+ 
+CAPÍTULO 4: CRIANDO PERSONAGENS DO MESTRE
+M PERSONAGEM DO MESTRE É UM PERSONAGEM   
+controlado pelo Mestre. Os PdMs podem ser 
+inimigos ou aliados, pessoas comuns ou 
+monstros com nome. Eles incluem o taverneiro 
+local, o velho mago que vive na torre na 
+periferia da cidade, o cavaleiro da morte  
+destruindo o reino e o dragão contando ouro em seu covil 
+cavernoso. 
+Este capítulo mostra a você como concretizar 
+personagens do mestre para o seu jogo. Para orientações 
+sobre geração de blocos de estatísticas de monstros para 
+um PdM, veja o capítulo 9, “Oficina do Mestre”. 
+ 
+PLANEJANDO PDMS 
+Nada dá mais vida às suas aventuras e campanhas que 
+um elenco de PdMs bem desenvolvido. Dito isso, os PdMs 
+no seu jogo raramente precisam de mais complexidade 
+que um personagem bem construído em um romance ou 
+filme. A maioria dos PdMs são um pouco como jogadores 
+na campanha, no entanto, os aventureiros são as estrelas. 
+ 
+PDMS RESUMIDOS 
+Um PdM não precisa de estatísticas de combate, a não ser 
+que ele represente uma ameaça. Além disso, a maioria 
+dos PdMs precisam apenas de uma ou duas qualidade 
+para torna-los memoráveis. Por exemplo, seus jogadores 
+não terão problema em lembrar de um ferreiro sem noção 
+com uma tatuagem de uma rosa negra em seu ombro 
+direito ou do bardo mal vestido com o nariz quebrado. 
+ 
+PDMS DETALHADOS 
+Para PdMs que tenha um papel importante em suas 
+aventuras, gaste mais tempo aprofundando suas histórias 
+e personalidades. Como você verá, dez frases podem 
+resumir os elementos principais de um PdM memorável, 
+uma frase para cada uma das características a seguir: 
+ Ocupação e História 
+ Aparência 
+ Habilidades 
+ Dom 
+ Maneirismo 
+ Interações com os outros 
+ Conhecimento útil 
+ Ideal 
+ Vínculo 
+ Defeito ou segredo 
+Apesar do material aqui se focar em PdMs 
+humanoides, você pode ajustar os detalhes para criar 
+PdMs monstruosos também. 
+ 
+OCUPAÇÃO E HISTÓRIA  
+Em uma frase, descreva a ocupação do PdM e forneça 
+uma breve anotação histórica que dá dicas do passado do 
+personagem. Por exemplo, o PdM poderia ter servido um 
+exército, ter sido preso por um crime ou se aventurado 
+anos atrás. 
+ 
+ 
+APARÊNCIA  
+Em uma frase, descreva as características físicas mais 
+distintas do PdM. Você pode rolar na tabela Aparência do 
+PdM ou pode escolher uma característica que melhor se 
+adeque ao personagem. 
+ 
+APARÊNCIA DO PDM 
+d20 Característica 
+1 
+Joia chamativa: brincos, colar, pulseira, braceletes 
+2 
+Piercings 
+3 
+Roupas extravagantes ou estrangeiras 
+4 
+Roupas formais e limpas 
+5 
+Roupas rasgadas e sujas 
+6 
+Cicatriz notória 
+7 
+Dente faltando 
+8 
+Dedos faltando 
+9 
+Cor de olho incomum (ou duas cores diferentes) 
+10 
+Tatuagens 
+11 
+Marca de nascença 
+12 
+Cor de pele incomum 
+13 
+Careca 
+14 
+Barba ou cabelo trançado 
+15 
+Cor de cabelo incomum 
+16 
+Movimento de olhos nervoso 
+17 
+Nariz distinto 
+18 
+Postura distinta (torta ou rígida) 
+19 
+Excepcionalmente belo 
+20 
+Excepcionalmente feio 
+ 
+HABILIDADES  
+Você não precisa rolar os valores de habilidade para um 
+PdM, mas anote as habilidades que estão acima ou abaixo 
+da média – grande força ou estupidez monumental, por 
+exemplo – e use-as para informar as qualidades do PdM. 
+ 
+HABILIDADES DO PDM 
+d6 
+Habilidade Alta 
+1 
+Força – poderoso, musculoso, forte como um touro 
+2 
+Destreza – esbelto, ágil, gracioso 
+3 
+Constituição – resistente, robusto, sadio 
+4 
+Inteligência – estudioso, escolado, curioso 
+5 
+Sabedoria – perceptivo, espiritualizado, intuitivo 
+6 
+Carisma – persuasivo, convincente, líder natural 
+d6 
+Habilidade Baixa 
+1 
+Força – fraco, magrelo 
+2 
+Destreza – desajeitado, desastrado 
+3 
+Constituição – doentio, pálido 
+4 
+Inteligência – estúpido, lento 
+5 
+Sabedoria – esquecido, distraído 
+6 
+Carisma – enfadonho, chato 
+ 
+DOM  
+Em uma frase, descreve algo que seu PdM pode fazer que 
+é especial, se tiver algo. Role na tabela Dons do PdM ou 
+use-a para estimular suas próprias ideias. 
+ 
+ 
+
+90 
+ 
+DONS DO PDM 
+d20 Dom 
+1 
+Toca um instrumento musical 
+2 
+Fala diversos idiomas fluentemente 
+3 
+Inacreditavelmente sortudo 
+4 
+Memória perfeita 
+5 
+Bom com animais 
+6 
+Bom com crianças 
+7 
+Bom em resolver enigmas 
+8 
+Bom em um jogo 
+9 
+Bom em imitação 
+10 
+Desenha lindamente 
+11 
+Pinta lindamente 
+12 
+Canta lindamente 
+13 
+Bebe tudo sobre a mesa 
+14 
+Carpinteiro especialista 
+15 
+Cozinheiro especialista 
+16 
+Especialista em arremessar dardos e fazer pedras saltarem 
+17 
+Malabarista especialista 
+18 
+Ator e mestre dos disfarces perito 
+19 
+Dançarino experiente 
+20 
+Conhece gírias de ladrão 
+ 
+MANEIRISMO  
+Em uma frase, descreve um maneirismo que irá ajudar os 
+jogadores a se lembrar do PdM. Role na tabela 
+Maneirismos do PdM ou use-a para criar suas próprias 
+ideias. 
+ 
+MANEIRISMOS DO PDM 
+d20 Maneirismo 
+1 
+Inclinado a cantar, assobiar ou resmungar rapidamente 
+2 
+Fala em rimas ou de alguma outra forma peculiar 
+3 
+Voz particularmente baixa ou alta 
+4 
+Palavra incompreensíveis, balbucia ou gagueja 
+5 
+Fala excessivamente clara 
+6 
+Fala gritando 
+7 
+Sussurros 
+8 
+Fala de forma rebuscada ou com palavras longas 
+9 
+Usa palavras erradas com frequência 
+10 
+Usa injúrias e exclamações 
+11 
+Faz piadas e trocadilhos constantemente 
+12 
+Inclinado à previsões dramáticas 
+13 
+Impaciente 
+14 
+Vesgo 
+15 
+Olhar distante 
+16 
+Masca alguma coisa 
+17 
+Paciente 
+18 
+Estrala os dedos 
+19 
+Rói as unhas  
+20 
+Enrola os cabelos ou puxa a barba 
+ 
+INTERAÇÕES COM OS OUTROS  
+Em uma frase, descreva como o PdM interage com outras 
+pessoas, usando a tabela Traços de Interação do PdM, se 
+necessário. O comportamento de um PdM pode mudar, a 
+depender de como interagem com ele. Por exemplo, um 
+taverneiro poderia ser amigável com seus fregueses e 
+rude com seu pessoal. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+TRAÇOS DE INTERAÇÃO DO PDM 
+d12 Traço 
+ 
+d12 
+Traço 
+1 
+Argumentativo 
+ 
+7 
+Honesto 
+2 
+Arrogante 
+ 
+8 
+Esquentado 
+3 
+Barulhento 
+ 
+9 
+Irritadiço 
+4 
+Rude 
+ 
+10 
+Ponderado 
+5 
+Curioso 
+ 
+11 
+Quieto 
+6 
+Amigável 
+ 
+12 
+Desconfiado 
+ 
+CONHECIMENTO ÚTIL  
+Em uma frase, descreva um pouco do conhecimento que o 
+PdM possui que poderia ser útil para os personagens dos 
+jogadores. O PdM poderia saber algo tão banal quanto 
+qual a melhor estalagem na cidade ou tão importante 
+quanto pistas necessárias para resolver um homicídio. 
+ 
+IDEAL  
+Em uma frase, descreva um ideal que o PdM tem de mais 
+precioso e que governa suas maiores ações. Os 
+personagens dos jogadores que descobrirem o ideal de um 
+PdM podem usar o que descobriram para influenciar o 
+PdM durante uma interação social (como discutido no 
+capítulo 8, “Conduzindo o Jogo”). 
+Os ideais pode se relacionar à tendência, como 
+mostrado na tabela Ideais do PdM. As conexões de 
+tendência aqui, são apenas sugestões; um personagem 
+mal poderia ter um ideal de beleza, por exemplo. 
+ 
+IDEAIS DO PDM 
+d6 
+Ideal Bom 
+Ideal Mau 
+1 
+Beleza 
+Dominação 
+2 
+Caridade 
+Ganância 
+3 
+Bem maior 
+Força 
+4 
+Vida 
+Dor 
+5 
+Respeito 
+Retribuição 
+6 
+Auto sacrifício 
+Matança 
+d6 
+Ideal Leal 
+Ideal Caótico 
+1 
+Comunidade 
+Mudança 
+2 
+Justiça 
+Criatividade 
+3 
+Honra 
+Liberdade 
+4 
+Lógica 
+Independência 
+5 
+Responsabilidade 
+Sem limites 
+6 
+Tradição 
+Extravagância 
+d6 
+Ideal Neutro 
+Outros Ideais 
+1 
+Equilíbrio 
+Aspiração 
+2 
+Conhecimento 
+Descoberta 
+3 
+Viva e deixe viver 
+Glória 
+4 
+Moderação 
+Nação 
+5 
+Neutralidade 
+Redenção 
+6 
+Povo 
+Auto conhecimento 
+ 
+VÍNCULO  
+Em uma frase, resuma as pessoas, lugares ou coisas que 
+são especialmente importantes para o PdM. A tabela 
+Vínculos do PdM oferece sugestões em amplas categorias. 
+Os antecedentes de personagem no Livro do Jogador 
+exploram vínculos mais detalhadamente e os personagens 
+dos jogadores que descubram o vínculo de um PdM podem 
+usar o que descobriram para influenciar o PdM durante 
+uma interação social (como discutido no capítulo 8). 
+ 
+ 
+ 
+
+ 
+91 
+ 
+VÍNCULOS DO PDM 
+d10 Vínculo 
+1 
+Dedicado a completar um objetivo de vida pessoal 
+2 
+Protege membros próximos da família 
+3 
+Protege colegas ou compatriotas 
+4 
+Leal a um benfeitor, patrono ou empregador 
+5 
+Cativado por um interesse romântico 
+6 
+Atraído por um local especial 
+7 
+Protege uma lembrança especial 
+8 
+Protege um bem valioso 
+9 
+Em busca de vingança 
+10 
+Role duas vezes, ignorando resultados iguais a 10 
+ 
+DEFEITO OU SEGREDO  
+Em uma frase, descreva a defeito do PdM – algum 
+elemento da personalidade ou história do personagem que 
+poderia potencialmente comprometer o personagem – ou 
+um segredo que o PdM esteja tentando esconder. 
+A tabela Defeitos e Segredos do PdM fornece diversas 
+ideias. Os antecedentes no Livro do Jogador podem ser 
+usados para criar defeitos mais detalhadas. Personagens 
+de jogadores que descubram a defeito ou segredo de um 
+PdM podem usar o que descobriram para influenciar o 
+PdM durante uma interação social (como discutido no 
+capítulo 8). 
+ 
+DEFEITOS E SEGREDOS DO PDM 
+d12 Defeito ou Segredo 
+1 
+Amor perdido ou suscetível a se apaixonar 
+2 
+Gosta de prazeres escusos 
+3 
+Arrogante 
+4 
+Inveja as posses ou posto de outra criatura 
+5 
+Ganância desenfreada 
+6 
+Inclinado a se enfurecer 
+7 
+Tem um inimigo poderoso 
+8 
+Fobia específica 
+9 
+História vergonhosa ou escandalosa 
+10 
+Crime ou delito secreto 
+11 
+Possui conhecimento proibido 
+12 
+Bravura imprudente 
+ 
+MONSTROS COMO PDMS 
+Monstros batizados que tenham um papel significante em 
+uma aventura merecem a mesma atenção que você daria 
+para um PdM humanoide, com maneirismos assim como 
+ideias, vínculos, defeitos e segredos. Se um observador 
+dominador estiver por trás de atividades criminosas em 
+uma cidade, não se prenda apenas as descrições do 
+Manual dos Monstros para descrever a aparência e 
+personalidade da criatura. Passe um tempo dando um 
+pouco de histórico, uma peculiaridade distinta na 
+aparência e especialmente um ideal, um vínculo e um 
+defeito. 
+Como exemplo, considere o Xanathar, um observador 
+que comanda extensivas operações criminosas na cidade 
+de Águas Profundas. O corpo esférico de Xanathar é 
+coberto por um couro com uma textura similar a 
+paralelepípedos. Suas hastes oculares estão ligadas como 
+as penas de um inseto e algumas das hastes tem anéis 
+mágicos nelas. A fala de Xanathar é lenta e deliberada e 
+ele prefere desviar seu olho central de criaturas com 
+quem esteja falando. Como todos os observadores, ele 
+considera as outras criaturas inferiores, apesar de 
+compreender a utilidade de seus lacaios humanoides.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
