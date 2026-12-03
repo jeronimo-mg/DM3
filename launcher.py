@@ -88,6 +88,7 @@ def main():
         width=1280,
         height=840,
         min_size=(960, 640),
+        text_select=True,
     )
     webview.start()
 

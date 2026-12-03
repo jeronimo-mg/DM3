@@ -79,6 +79,8 @@ h1 {
     font-size: 1rem;
     line-height: 1.4;
     animation: fadeIn 0.3s ease;
+    user-select: text;
+    -webkit-user-select: text;
 }
 
 .message.user {

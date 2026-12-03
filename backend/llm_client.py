@@ -1,6 +1,7 @@
 import json
 import os
 import threading
+import time
 from pathlib import Path
 from typing import Dict, List, Optional
 
@@ -12,6 +13,7 @@ from pydantic import BaseModel, Field
 from .paths import get_env_path, get_pdf_cache_path, get_pdf_path
 
 DM_MODEL = os.environ.get("DM_MODEL", "gemini-4-hydrogen")
+DM_FALLBACK_MODELS = ["gemini-2.5-flash", "gemini-2.5-pro"]
 DECISION_MODEL = os.environ.get("DECISION_MODEL", "gemini-decision-1")
 
 RULEBOOK_PDFS = [
@@ -162,6 +164,68 @@ class LLMClient:
             self._uploaded_pdfs = files
             return files
 
+    def _generate_with_fallback(
+        self, contents: list, config: Optional[types.GenerateContentConfig] = None
+    ):
+        """
+        Tenta o modelo principal (gemini-4-hydrogen) com retry em caso de 503/UNAVAILABLE,
+        e faz fallback automatico para modelos estaveis se a indisponibilidade persistir.
+        Se um modelo de fallback tiver limite de 1M tokens e os 2 PDFs passarem de 1M,
+        tenta novamente mantendo apenas o Guia do Mestre (ou sem PDFs).
+        """
+        client = self._get_client()
+        candidates = [DM_MODEL] + [m for m in DM_FALLBACK_MODELS if m != DM_MODEL]
+        last_error: Optional[Exception] = None
+
+        for idx, model_name in enumerate(candidates):
+            attempts = 2 if idx == 0 else 1
+            for attempt in range(attempts):
+                try:
+                    kwargs = {"model": model_name, "contents": contents}
+                    if config is not None:
+                        kwargs["config"] = config
+                    return client.models.generate_content(**kwargs)
+                except Exception as e:
+                    last_error = e
+                    err_str = str(e)
+                    if (
+                        idx > 0
+                        and "exceeds the maximum number of tokens" in err_str
+                    ):
+                        # Reduz para no maximo 1 PDF (Guia do Mestre) e tenta de novo
+                        non_file = [c for c in contents if not isinstance(c, types.File)]
+                        file_items = [c for c in contents if isinstance(c, types.File)]
+                        reduced_variants = []
+                        if len(file_items) > 1:
+                            reduced_variants.append([file_items[0]] + non_file)
+                        if file_items:
+                            reduced_variants.append(non_file)
+                        for reduced in reduced_variants:
+                            try:
+                                kwargs = {"model": model_name, "contents": reduced}
+                                if config is not None:
+                                    kwargs["config"] = config
+                                return client.models.generate_content(**kwargs)
+                            except Exception as re_e:
+                                last_error = re_e
+                                if "exceeds the maximum number of tokens" not in str(re_e):
+                                    break
+                        break
+
+                    is_transient = any(
+                        code in err_str
+                        for code in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED", "high demand")
+                    )
+                    print(f"[LLM] Modelo {model_name} falhou (tentativa {attempt + 1}): {err_str[:180]}")
+                    if not is_transient:
+                        raise
+                    if attempt < attempts - 1:
+                        time.sleep(1.5)
+
+        if last_error:
+            raise last_error
+        raise RuntimeError("Nenhum modelo disponivel para gerar resposta.")
+
     def generate_dm_response(
         self,
         user_message: str,
@@ -171,10 +235,9 @@ class LLMClient:
         image_data: Optional[bytes] = None,
     ) -> str:
         """
-        Usa gemini-4-hydrogen como Mestre de D&D 5e com os PDFs via Files API
-        e suporte multimodal para mapas.
+        Usa gemini-4-hydrogen (com fallback automatico em 503/429) como Mestre de D&D 5e
+        com os PDFs via Files API e suporte multimodal para mapas.
         """
-        client = self._get_client()
         chat_history = chat_history or []
 
         history_text = ""
@@ -230,15 +293,11 @@ Mestre:"""
                 "\n(Um mapa visual da região foi anexado. Use-o para descrever nomes de cidades e geografia com precisão.)"
             )
 
-        response = client.models.generate_content(
-            model=DM_MODEL,
-            contents=contents,
-        )
+        response = self._generate_with_fallback(contents)
         return response.text or ""
 
     def analyze_character_sheet(self, image_data: bytes, mime_type: str) -> str:
         """Extrai resumo da ficha de personagem a partir de imagem ou PDF."""
-        client = self._get_client()
         prompt = (
             "Analise esta ficha de personagem de D&D 5e. "
             "Extraia: Nome, Raça, Classe, Nível, PV (HP), CA (AC), "
@@ -246,12 +305,11 @@ Mestre:"""
             "Retorne um resumo claro em Português."
         )
         try:
-            response = client.models.generate_content(
-                model=DM_MODEL,
-                contents=[
+            response = self._generate_with_fallback(
+                [
                     prompt,
                     types.Part.from_bytes(data=image_data, mime_type=mime_type),
-                ],
+                ]
             )
             return response.text or ""
         except Exception as e:
@@ -285,8 +343,17 @@ Se precisar de mapa, retorne APENAS um JSON válido (sem markdown):
             text = (response.text or "").replace("```json", "").replace("```", "").strip()
             return text
         except Exception as e:
-            print(f"[LLM] Erro no Arquiteto ({DECISION_MODEL}): {e}")
-            return "NO_VISUAL"
+            print(f"[LLM] Erro no Arquiteto ({DECISION_MODEL}), usando fallback: {e}")
+            try:
+                fb_client = self._get_client()
+                response = fb_client.models.generate_content(
+                    model="gemini-2.5-flash",
+                    contents=prompt,
+                )
+                return (response.text or "").replace("```json", "").replace("```", "").strip()
+            except Exception as fb_e:
+                print(f"[LLM] Fallback do Arquiteto falhou: {fb_e}")
+                return "NO_VISUAL"
 
     def extract_combat_setup(
         self, narrative_context: str, character_sheet: str = ""
@@ -294,7 +361,6 @@ Se precisar de mapa, retorne APENAS um JSON válido (sem markdown):
         """
         Extrai dinamicamente os dados do jogador e inimigos usando Structured Outputs.
         """
-        client = self._get_client()
         prompt = f"""Com base na narração de combate e na ficha do personagem abaixo,
 extraia os estatutos de D&D 5e para iniciar o combate por turnos.
 Se algum valor do jogador não estiver explícito na ficha, estime de forma justa para um aventureiro nível 1-3.
@@ -306,9 +372,8 @@ Narração da Cena:
 {narrative_context}
 """
         try:
-            response = client.models.generate_content(
-                model=DM_MODEL,
-                contents=prompt,
+            response = self._generate_with_fallback(
+                [prompt],
                 config=types.GenerateContentConfig(
                     response_mime_type="application/json",
                     response_schema=CombatSetupSchema,

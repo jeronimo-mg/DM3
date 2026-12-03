@@ -14,7 +14,7 @@ export async function startNewSession(): Promise<Session> {
 
 export async function sendMessage(sessionId: string, message: string): Promise<ChatResponse> {
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 90000);
+    const timeoutId = setTimeout(() => controller.abort(), 180000);
     try {
         const res = await fetch(`${API_BASE}/chat`, {
             method: 'POST',
