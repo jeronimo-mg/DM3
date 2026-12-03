@@ -1,0 +1,48 @@
+name: Build DM3.exe
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build-windows-exe:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Build frontend
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run build
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Build DM3.exe with PyInstaller
+        run: pyinstaller --noconfirm DM3.spec
+
+      - name: Upload DM3.exe artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: DM3-windows-exe
+          path: dist/DM3.exe
+          if-no-files-found: error

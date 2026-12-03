@@ -1,6 +1,9 @@
 import type { ChatResponse, Session } from './types';
 
-const API_BASE = 'http://localhost:8000';
+export const API_BASE =
+    typeof window !== 'undefined' && window.location.port === '5173'
+        ? 'http://localhost:8000'
+        : '';
 
 export async function startNewSession(): Promise<Session> {
     const res = await fetch(`${API_BASE}/session/new`, {

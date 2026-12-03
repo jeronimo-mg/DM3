@@ -33,3 +33,8 @@ Thumbs.db
 # Project specific
 automation_error.log
 generated_maps/
+.env
+.pdf_cache.json
+build/
+dist/
+frontend/dist/

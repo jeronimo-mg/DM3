@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from 'react';
-import { sendMessage, uploadFile } from '../api';
+import { API_BASE, sendMessage, uploadFile } from '../api';
 import type { Message } from '../types';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
@@ -37,7 +37,10 @@ export function ChatInterface({ sessionId }: ChatInterfaceProps) {
             const res = await sendMessage(sessionId, input);
             setHistory(prev => [...prev, { role: 'assistant', content: res.response }]);
             if (res.map_url) {
-                setMapUrl(res.map_url);
+                const resolvedUrl = res.map_url.startsWith('/')
+                    ? `${API_BASE}${res.map_url}`
+                    : res.map_url;
+                setMapUrl(resolvedUrl);
             }
         } catch (_e) {
             setHistory(prev => [...prev, { role: 'assistant', content: "Erro ao comunicar com o Mestre." }]);

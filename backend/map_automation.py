@@ -89,11 +89,16 @@ class MapAutomator:
         
         except Exception as e:
             print(f"❌ [Automator] Error generating {map_type}: {e}")
-            with open("automation_error.log", "w") as f:
-                f.write(f"Error: {repr(e)}\n")
-                import traceback
-                traceback.print_exc(file=f)
-            raise e
+            try:
+                from .paths import get_data_dir
+                log_path = get_data_dir() / "automation_error.log"
+                with open(log_path, "w", encoding="utf-8") as f:
+                    f.write(f"Error: {repr(e)}\n")
+                    import traceback
+                    traceback.print_exc(file=f)
+            except Exception:
+                pass
+            return None
 
 if __name__ == "__main__":
     automator = MapAutomator(headless=True)
