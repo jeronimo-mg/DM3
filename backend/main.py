@@ -59,6 +59,12 @@ try:
 except FileNotFoundError:
     INTRO_CONTEXT = ""
 
+CONTEXT_ITEMS_METADATA = []
+if CONTEXT_DIR.exists():
+    CONTEXT_ITEMS_METADATA = sorted(
+        f.name for f in CONTEXT_DIR.iterdir() if f.is_file() and f.name.startswith("item_")
+    )
+
 
 class ChatRequest(BaseModel):
     session_id: str
@@ -146,8 +152,33 @@ async def chat(req: ChatRequest, background_tasks: BackgroundTasks):
             except Exception as e:
                 print(f"Error loading cached map: {e}")
 
+    # --- CONTEXT SELECTION (BIBLIOTECARIO) & ARCHITECT CONCURRENTLY ---
+    selected_files, architect_output = await asyncio.gather(
+        asyncio.to_thread(
+            llm_client.select_context, req.message, INTRO_CONTEXT, CONTEXT_ITEMS_METADATA
+        ),
+        asyncio.to_thread(llm_client.generate_map_json, req.message),
+    )
+
+    selected_content = ""
+    MAX_CHARS = 45000
+    current_chars = len(INTRO_CONTEXT)
+    for filename in selected_files:
+        if current_chars >= MAX_CHARS:
+            break
+        file_path = CONTEXT_DIR / filename
+        if file_path.is_file():
+            try:
+                content = file_path.read_text(encoding="utf-8")
+                if current_chars + len(content) <= MAX_CHARS:
+                    selected_content += f"--- {filename} ---\n{content}\n\n"
+                    current_chars += len(content)
+            except Exception as e:
+                print(f"Erro ao ler contexto {filename}: {e}")
+
+    print(f"📚 [Bibliotecário] Arquivos selecionados: {selected_files}")
+
     try:
-        architect_output = await asyncio.to_thread(llm_client.generate_map_json, req.message)
         if architect_output and "NO_VISUAL" not in architect_output and "{" in architect_output:
             data = json.loads(architect_output)
             map_type = data.get("type", "")
@@ -189,13 +220,14 @@ async def chat(req: ChatRequest, background_tasks: BackgroundTasks):
         print(f"Architect Error: {e}")
 
     # --- GENERATE DM RESPONSE ---
+    full_dm_context = f"{INTRO_CONTEXT}\n\n{selected_content}".strip()
     try:
         char_sheet = getattr(session, "character_sheet", "") or ""
         t0 = time.time()
         response_text = await asyncio.to_thread(
             llm_client.generate_dm_response,
             req.message,
-            INTRO_CONTEXT,
+            full_dm_context,
             char_sheet,
             list(session.history),
             map_bytes_for_dm,
@@ -204,7 +236,7 @@ async def chat(req: ChatRequest, background_tasks: BackgroundTasks):
         print(f"⏱️ [DM] Tempo de Resposta do Mestre: {t1 - t0:.2f}s")
     except Exception as e:
         print(f"LLM DM Error: {e}")
-        return {"response": f"[Erro] {str(e)}", "selected_context_files": []}
+        return {"response": f"[Erro] {str(e)}", "selected_context_files": selected_files}
 
     session.add_message("assistant", response_text)
 
@@ -257,7 +289,7 @@ async def chat(req: ChatRequest, background_tasks: BackgroundTasks):
 
     return {
         "response": response_text,
-        "selected_context_files": [],
+        "selected_context_files": selected_files,
         "map_url": final_map_url,
     }
 

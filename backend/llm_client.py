@@ -1,26 +1,19 @@
 import json
 import os
-import threading
 import time
-from pathlib import Path
-from typing import Dict, List, Optional
+from typing import List, Optional
 
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 from pydantic import BaseModel, Field
 
-from .paths import get_env_path, get_pdf_cache_path, get_pdf_path
+from .paths import get_env_path
 
 DM_MODEL = os.environ.get("DM_MODEL", "gemini-4-hydrogen")
 DM_FALLBACK_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
 DECISION_MODEL = os.environ.get("DECISION_MODEL", "gemini-decision-1")
 DECISION_FALLBACK_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
-
-RULEBOOK_PDFS = [
-    "dd-5e-guia-do-mestre.pdf",
-    "dd-5e-livro-do-jogador.pdf",
-]
 
 
 class AttackSchema(BaseModel):
@@ -46,8 +39,6 @@ class LLMClient:
     def __init__(self):
         self._client: Optional[genai.Client] = None
         self._decision_client: Optional[genai.Client] = None
-        self._uploaded_pdfs: Optional[List[types.File]] = None
-        self._pdf_lock = threading.Lock()
 
     def _ensure_env_loaded(self):
         env_path = get_env_path()
@@ -81,98 +72,12 @@ class LLMClient:
             )
         return self._decision_client
 
-    def warmup_rulebooks(self):
-        """Pre-carrega os PDFs em segundo plano na inicializacao do app."""
-        try:
-            self._get_rulebook_files()
-        except Exception as e:
-            print(f"[LLM] Warmup dos PDFs ignorado: {e}")
-
-    def _load_pdf_cache(self) -> Dict[str, str]:
-        cache_path = get_pdf_cache_path()
-        if cache_path.exists():
-            try:
-                return json.loads(cache_path.read_text(encoding="utf-8"))
-            except Exception:
-                return {}
-        return {}
-
-    def _save_pdf_cache(self, cache: Dict[str, str]):
-        cache_path = get_pdf_cache_path()
-        try:
-            cache_path.write_text(
-                json.dumps(cache, indent=2, ensure_ascii=False), encoding="utf-8"
-            )
-        except Exception as e:
-            print(f"[LLM] Aviso: falha ao salvar cache de PDFs: {e}")
-
-    def _get_rulebook_files(self) -> List[types.File]:
-        """
-        Garante que os PDFs de D&D 5e estejam carregados na Gemini Files API,
-        reutilizando o cache em .pdf_cache.json quando ainda valido.
-        """
-        if self._uploaded_pdfs is not None:
-            return self._uploaded_pdfs
-
-        with self._pdf_lock:
-            if self._uploaded_pdfs is not None:
-                return self._uploaded_pdfs
-
-            client = self._get_client()
-            cache = self._load_pdf_cache()
-            files: List[types.File] = []
-            cache_updated = False
-
-            for pdf_name in RULEBOOK_PDFS:
-                pdf_path: Path = get_pdf_path(pdf_name)
-                if not pdf_path.exists():
-                    print(f"[LLM] Aviso: PDF nao encontrado: {pdf_path}")
-                    continue
-
-                cached_file_name = cache.get(pdf_name)
-                file_obj: Optional[types.File] = None
-
-                if cached_file_name:
-                    try:
-                        candidate = client.files.get(name=cached_file_name)
-                        state = getattr(candidate, "state", None)
-                        state_name = getattr(state, "name", str(state)) if state else ""
-                        if "FAILED" not in state_name:
-                            file_obj = candidate
-                            print(f"[LLM] PDF em cache reutilizado: {pdf_name} ({cached_file_name})")
-                    except Exception:
-                        file_obj = None
-
-                if file_obj is None:
-                    print(f"[LLM] Enviando {pdf_name} para a Gemini Files API...")
-                    file_obj = client.files.upload(
-                        file=str(pdf_path),
-                        config=types.UploadFileConfig(
-                            display_name=pdf_name,
-                            mime_type="application/pdf",
-                        ),
-                    )
-                    cache[pdf_name] = file_obj.name
-                    cache_updated = True
-                    print(f"[LLM] Upload concluido: {pdf_name} -> {file_obj.name}")
-
-                if file_obj is not None:
-                    files.append(file_obj)
-
-            if cache_updated:
-                self._save_pdf_cache(cache)
-
-            self._uploaded_pdfs = files
-            return files
-
     def _generate_with_fallback(
         self, contents: list, config: Optional[types.GenerateContentConfig] = None
     ):
         """
-        Tenta o modelo principal (gemini-4-hydrogen) com retry em caso de 503/UNAVAILABLE,
-        e faz fallback automatico para modelos estaveis se a indisponibilidade persistir.
-        Se um modelo de fallback tiver limite de 1M tokens e os 2 PDFs passarem de 1M,
-        tenta novamente mantendo apenas o Guia do Mestre (ou sem PDFs).
+        Tenta o modelo principal (gemini-4-hydrogen) com retry em caso de 503/504/429,
+        e faz fallback automatico para gemini-3.8-flash / gemini-3.5-flash-lite.
         """
         client = self._get_client()
         candidates = [DM_MODEL] + [m for m in DM_FALLBACK_MODELS if m != DM_MODEL]
@@ -189,30 +94,6 @@ class LLMClient:
                 except Exception as e:
                     last_error = e
                     err_str = str(e)
-                    if (
-                        idx > 0
-                        and "exceeds the maximum number of tokens" in err_str
-                    ):
-                        # Reduz para no maximo 1 PDF (Guia do Mestre) e tenta de novo
-                        non_file = [c for c in contents if not isinstance(c, types.File)]
-                        file_items = [c for c in contents if isinstance(c, types.File)]
-                        reduced_variants = []
-                        if len(file_items) > 1:
-                            reduced_variants.append([file_items[0]] + non_file)
-                        if file_items:
-                            reduced_variants.append(non_file)
-                        for reduced in reduced_variants:
-                            try:
-                                kwargs = {"model": model_name, "contents": reduced}
-                                if config is not None:
-                                    kwargs["config"] = config
-                                return client.models.generate_content(**kwargs)
-                            except Exception as re_e:
-                                last_error = re_e
-                                if "exceeds the maximum number of tokens" not in str(re_e):
-                                    break
-                        break
-
                     is_transient = any(
                         code in err_str
                         for code in (
@@ -235,6 +116,73 @@ class LLMClient:
             raise last_error
         raise RuntimeError("Nenhum modelo disponivel para gerar resposta.")
 
+    def _generate_decision_with_fallback(self, prompt: str) -> str:
+        """
+        Tenta gemini-decision-1 (v1beta) e faz fallback para gemini-3.8-flash / gemini-3.5-flash-lite.
+        """
+        decision_client = self._get_decision_client()
+        try:
+            response = decision_client.models.generate_content(
+                model=DECISION_MODEL,
+                contents=prompt,
+            )
+            return (response.text or "").strip()
+        except Exception as e:
+            print(f"[LLM] {DECISION_MODEL} falhou, usando fallback: {e}")
+
+        fb_client = self._get_client()
+        for fb_model in DECISION_FALLBACK_MODELS:
+            try:
+                response = fb_client.models.generate_content(
+                    model=fb_model,
+                    contents=prompt,
+                )
+                return (response.text or "").strip()
+            except Exception as fb_e:
+                print(f"[LLM] Fallback Decision ({fb_model}) falhou: {fb_e}")
+        return ""
+
+    def select_context(
+        self,
+        user_message: str,
+        intro_context: str,
+        all_context_metadata: List[str],
+    ) -> List[str]:
+        """
+        Papel do Bibliotecario: usa Gemini Decisions (com fallback para 3.8 Flash / 3.5 Flash Lite)
+        para selecionar apenas os arquivos relevantes de contexts/item_*.txt.
+        """
+        if not all_context_metadata:
+            return []
+
+        prompt = f"""Você é o Bibliotecário de um Mestre de RPG (D&D 5e).
+Temos uma biblioteca de seções do Guia do Mestre em arquivos separados.
+Selecione APENAS os nomes de arquivos mais relevantes para ajudar a responder a mensagem do jogador (máximo 6 arquivos).
+Se a mensagem for apenas conversa/roleplay simples sem necessidade de regras específicas, retorne [].
+
+Mensagem do Jogador: "{user_message}"
+
+Introdução:
+{intro_context[:1200]}
+
+Arquivos Disponíveis:
+{chr(10).join(all_context_metadata)}
+
+Retorne ESTRITAMENTE uma lista JSON de strings (ex: ["item_045_combate.txt"]). Sem markdown ou texto extra."""
+
+        raw = self._generate_decision_with_fallback(prompt)
+        if not raw:
+            return []
+
+        clean = raw.replace("```json", "").replace("```", "").strip()
+        try:
+            parsed = json.loads(clean)
+            if isinstance(parsed, list):
+                return [str(x) for x in parsed[:6]]
+        except Exception as e:
+            print(f"[LLM] Falha ao parsear JSON do Bibliotecario: {e} | raw={clean[:120]}")
+        return []
+
     def generate_dm_response(
         self,
         user_message: str,
@@ -244,8 +192,8 @@ class LLMClient:
         image_data: Optional[bytes] = None,
     ) -> str:
         """
-        Usa gemini-4-hydrogen (com fallback automatico em 503/429) como Mestre de D&D 5e
-        com os PDFs via Files API e suporte multimodal para mapas.
+        Usa gemini-4-hydrogen (com fallback para gemini-3.8-flash / gemini-3.5-flash-lite)
+        como Mestre de D&D 5e com contexto selecionado pelo Bibliotecario e suporte multimodal.
         """
         chat_history = chat_history or []
 
@@ -262,7 +210,7 @@ class LLMClient:
             history_text += f"{role}: {content}\n\n"
 
         prompt = f"""Você é o Mestre (Dungeon Master) de um jogo de D&D 5ª Edição.
-Use os livros oficiais anexados (Guia do Mestre e Livro do Jogador) e o contexto adicional para informar suas regras e narração.
+Use o contexto selecionado do Guia do Mestre abaixo para informar suas regras e narração.
 Responda sempre em Português do Brasil. Mantenha um tom imersivo e útil.
 
 INSTRUÇÕES CRÍTICAS DE MAPA E NARRATIVA:
@@ -275,7 +223,7 @@ INSTRUÇÕES CRÍTICAS DE MAPA E NARRATIVA:
 Ficha do Personagem (se houver):
 {character_sheet_content or "Nenhuma ficha enviada."}
 
-Contexto Adicional:
+Contexto (Regras/Lore):
 {selected_context_content}
 
 Histórico da Conversa:
@@ -285,13 +233,7 @@ Jogador: {user_message}
 
 Mestre:"""
 
-        contents: list = []
-        try:
-            contents.extend(self._get_rulebook_files())
-        except Exception as e:
-            print(f"[LLM] Aviso: falha ao anexar PDFs via Files API: {e}")
-
-        contents.append(prompt)
+        contents: list = [prompt]
 
         if image_data:
             print("🗺️ [LLM] Anexando imagem do mapa ao prompt do Mestre...")
@@ -326,10 +268,9 @@ Mestre:"""
 
     def generate_map_json(self, narrative_context: str) -> str:
         """
-        Usa Gemini Decisions API (gemini-decision-1 em v1beta) como Arquiteto de Mapas.
+        Usa Gemini Decisions (com fallback para 3.8 Flash / 3.5 Flash Lite) como Arquiteto de Mapas.
         Retorna JSON ou 'NO_VISUAL'.
         """
-        client = self._get_decision_client()
         prompt = f"""Você é um Arquiteto de Masmorras D&D.
 Analise a mensagem/narração abaixo e decida se um mapa deve ser gerado.
 
@@ -344,26 +285,10 @@ Se precisar de mapa, retorne APENAS um JSON válido (sem markdown):
 - Masmorra, caverna ou interior: {{"type": "watabou_dungeon"}}
 - Floresta, deserto ou área selvagem: {{"type": "mapgen4_wild"}}
 """
-        try:
-            response = client.models.generate_content(
-                model=DECISION_MODEL,
-                contents=prompt,
-            )
-            text = (response.text or "").replace("```json", "").replace("```", "").strip()
-            return text
-        except Exception as e:
-            print(f"[LLM] Erro no Arquiteto ({DECISION_MODEL}), usando fallback: {e}")
-            fb_client = self._get_client()
-            for fb_model in DECISION_FALLBACK_MODELS:
-                try:
-                    response = fb_client.models.generate_content(
-                        model=fb_model,
-                        contents=prompt,
-                    )
-                    return (response.text or "").replace("```json", "").replace("```", "").strip()
-                except Exception as fb_e:
-                    print(f"[LLM] Fallback do Arquiteto ({fb_model}) falhou: {fb_e}")
+        raw = self._generate_decision_with_fallback(prompt)
+        if not raw:
             return "NO_VISUAL"
+        return raw.replace("```json", "").replace("```", "").strip()
 
     def extract_combat_setup(
         self, narrative_context: str, character_sheet: str = ""

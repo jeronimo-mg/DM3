@@ -9,8 +9,6 @@ a = Analysis(
     datas=[
         ('frontend/dist', 'frontend/dist'),
         ('contexts', 'contexts'),
-        ('dd-5e-guia-do-mestre.pdf', '.'),
-        ('dd-5e-livro-do-jogador.pdf', '.'),
     ],
     hiddenimports=[
         'uvicorn.logging',

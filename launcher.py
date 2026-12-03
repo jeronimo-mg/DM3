@@ -8,7 +8,7 @@ import urllib.request
 import uvicorn
 import webview
 
-from backend.main import app, llm_client
+from backend.main import app
 from backend.paths import get_data_dir, get_env_path
 
 
@@ -76,9 +76,6 @@ def main():
 
     server_thread = threading.Thread(target=server.run, daemon=True)
     server_thread.start()
-
-    # Pre-upload dos PDFs em segundo plano para nao travar a primeira mensagem
-    threading.Thread(target=llm_client.warmup_rulebooks, daemon=True).start()
 
     _wait_for_server(base_url, timeout=20.0)
 
