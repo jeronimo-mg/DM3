@@ -82,7 +82,7 @@ async def background_map_generation(session_id: str):
         from .map_automation import MapAutomator
 
         automator = MapAutomator()
-        data_url = await automator.generate_map("region")
+        data_url = await asyncio.wait_for(automator.generate_map("region"), timeout=45.0)
 
         if data_url:
             _, encoded = data_url.split(",", 1)
@@ -147,7 +147,7 @@ async def chat(req: ChatRequest, background_tasks: BackgroundTasks):
                 print(f"Error loading cached map: {e}")
 
     try:
-        architect_output = llm_client.generate_map_json(req.message)
+        architect_output = await asyncio.to_thread(llm_client.generate_map_json, req.message)
         if architect_output and "NO_VISUAL" not in architect_output and "{" in architect_output:
             data = json.loads(architect_output)
             map_type = data.get("type", "")
@@ -168,7 +168,9 @@ async def chat(req: ChatRequest, background_tasks: BackgroundTasks):
                     from .map_automation import MapAutomator
 
                     automator = MapAutomator()
-                    data_url = await automator.generate_map(internal_type)
+                    data_url = await asyncio.wait_for(
+                        automator.generate_map(internal_type), timeout=45.0
+                    )
                     if data_url:
                         _, encoded = data_url.split(",", 1)
                         img_data = base64.b64decode(encoded)
@@ -190,12 +192,13 @@ async def chat(req: ChatRequest, background_tasks: BackgroundTasks):
     try:
         char_sheet = getattr(session, "character_sheet", "") or ""
         t0 = time.time()
-        response_text = llm_client.generate_dm_response(
+        response_text = await asyncio.to_thread(
+            llm_client.generate_dm_response,
             req.message,
             INTRO_CONTEXT,
-            character_sheet_content=char_sheet,
-            chat_history=session.history,
-            image_data=map_bytes_for_dm,
+            char_sheet,
+            list(session.history),
+            map_bytes_for_dm,
         )
         t1 = time.time()
         print(f"⏱️ [DM] Tempo de Resposta do Mestre: {t1 - t0:.2f}s")
@@ -210,7 +213,9 @@ async def chat(req: ChatRequest, background_tasks: BackgroundTasks):
         if not session.combat_engine.active:
             print("⚔️ [Main] Iniciando mecânica de combate!")
             char_sheet = getattr(session, "character_sheet", "") or ""
-            setup = llm_client.extract_combat_setup(response_text, char_sheet)
+            setup = await asyncio.to_thread(
+                llm_client.extract_combat_setup, response_text, char_sheet
+            )
 
             if setup and setup.get("player") and setup.get("enemies"):
                 player_data = setup["player"]

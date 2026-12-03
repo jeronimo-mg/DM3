@@ -1,5 +1,6 @@
 import json
 import os
+import threading
 from pathlib import Path
 from typing import Dict, List, Optional
 
@@ -43,6 +44,7 @@ class LLMClient:
         self._client: Optional[genai.Client] = None
         self._decision_client: Optional[genai.Client] = None
         self._uploaded_pdfs: Optional[List[types.File]] = None
+        self._pdf_lock = threading.Lock()
 
     def _ensure_env_loaded(self):
         env_path = get_env_path()
@@ -61,7 +63,10 @@ class LLMClient:
     def _get_client(self) -> genai.Client:
         api_key = self._get_api_key()
         if self._client is None:
-            self._client = genai.Client(api_key=api_key)
+            self._client = genai.Client(
+                api_key=api_key,
+                http_options=types.HttpOptions(timeout=60000),
+            )
         return self._client
 
     def _get_decision_client(self) -> genai.Client:
@@ -69,9 +74,16 @@ class LLMClient:
         if self._decision_client is None:
             self._decision_client = genai.Client(
                 api_key=api_key,
-                http_options=types.HttpOptions(api_version="v1beta"),
+                http_options=types.HttpOptions(api_version="v1beta", timeout=30000),
             )
         return self._decision_client
+
+    def warmup_rulebooks(self):
+        """Pre-carrega os PDFs em segundo plano na inicializacao do app."""
+        try:
+            self._get_rulebook_files()
+        except Exception as e:
+            print(f"[LLM] Warmup dos PDFs ignorado: {e}")
 
     def _load_pdf_cache(self) -> Dict[str, str]:
         cache_path = get_pdf_cache_path()
@@ -99,52 +111,56 @@ class LLMClient:
         if self._uploaded_pdfs is not None:
             return self._uploaded_pdfs
 
-        client = self._get_client()
-        cache = self._load_pdf_cache()
-        files: List[types.File] = []
-        cache_updated = False
+        with self._pdf_lock:
+            if self._uploaded_pdfs is not None:
+                return self._uploaded_pdfs
 
-        for pdf_name in RULEBOOK_PDFS:
-            pdf_path: Path = get_pdf_path(pdf_name)
-            if not pdf_path.exists():
-                print(f"[LLM] Aviso: PDF nao encontrado: {pdf_path}")
-                continue
+            client = self._get_client()
+            cache = self._load_pdf_cache()
+            files: List[types.File] = []
+            cache_updated = False
 
-            cached_file_name = cache.get(pdf_name)
-            file_obj: Optional[types.File] = None
+            for pdf_name in RULEBOOK_PDFS:
+                pdf_path: Path = get_pdf_path(pdf_name)
+                if not pdf_path.exists():
+                    print(f"[LLM] Aviso: PDF nao encontrado: {pdf_path}")
+                    continue
 
-            if cached_file_name:
-                try:
-                    candidate = client.files.get(name=cached_file_name)
-                    state = getattr(candidate, "state", None)
-                    state_name = getattr(state, "name", str(state)) if state else ""
-                    if "FAILED" not in state_name:
-                        file_obj = candidate
-                        print(f"[LLM] PDF em cache reutilizado: {pdf_name} ({cached_file_name})")
-                except Exception:
-                    file_obj = None
+                cached_file_name = cache.get(pdf_name)
+                file_obj: Optional[types.File] = None
 
-            if file_obj is None:
-                print(f"[LLM] Enviando {pdf_name} para a Gemini Files API...")
-                file_obj = client.files.upload(
-                    file=str(pdf_path),
-                    config=types.UploadFileConfig(
-                        display_name=pdf_name,
-                        mime_type="application/pdf",
-                    ),
-                )
-                cache[pdf_name] = file_obj.name
-                cache_updated = True
-                print(f"[LLM] Upload concluido: {pdf_name} -> {file_obj.name}")
+                if cached_file_name:
+                    try:
+                        candidate = client.files.get(name=cached_file_name)
+                        state = getattr(candidate, "state", None)
+                        state_name = getattr(state, "name", str(state)) if state else ""
+                        if "FAILED" not in state_name:
+                            file_obj = candidate
+                            print(f"[LLM] PDF em cache reutilizado: {pdf_name} ({cached_file_name})")
+                    except Exception:
+                        file_obj = None
 
-            if file_obj is not None:
-                files.append(file_obj)
+                if file_obj is None:
+                    print(f"[LLM] Enviando {pdf_name} para a Gemini Files API...")
+                    file_obj = client.files.upload(
+                        file=str(pdf_path),
+                        config=types.UploadFileConfig(
+                            display_name=pdf_name,
+                            mime_type="application/pdf",
+                        ),
+                    )
+                    cache[pdf_name] = file_obj.name
+                    cache_updated = True
+                    print(f"[LLM] Upload concluido: {pdf_name} -> {file_obj.name}")
 
-        if cache_updated:
-            self._save_pdf_cache(cache)
+                if file_obj is not None:
+                    files.append(file_obj)
 
-        self._uploaded_pdfs = files
-        return files
+            if cache_updated:
+                self._save_pdf_cache(cache)
+
+            self._uploaded_pdfs = files
+            return files
 
     def generate_dm_response(
         self,

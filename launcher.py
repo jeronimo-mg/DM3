@@ -8,8 +8,16 @@ import urllib.request
 import uvicorn
 import webview
 
-from backend.main import app
-from backend.paths import get_env_path
+from backend.main import app, llm_client
+from backend.paths import get_data_dir, get_env_path
+
+
+def _setup_logging():
+    if getattr(sys, "frozen", False) or sys.stdout is None or sys.stderr is None:
+        log_path = get_data_dir() / "dm3.log"
+        log_file = open(log_path, "a", encoding="utf-8", buffering=1)
+        sys.stdout = log_file
+        sys.stderr = log_file
 
 
 def _ensure_env_file():
@@ -44,6 +52,8 @@ def _wait_for_server(url: str, timeout: float = 20.0) -> bool:
 
 
 def main():
+    _setup_logging()
+
     if sys.platform == "win32":
         try:
             asyncio.set_event_loop_policy(asyncio.WindowsProactorEventLoopPolicy())
@@ -58,12 +68,17 @@ def main():
         app,
         host="127.0.0.1",
         port=port,
-        log_level="warning",
+        log_level="info",
+        loop="asyncio",
+        log_config=None,
     )
     server = uvicorn.Server(config)
 
     server_thread = threading.Thread(target=server.run, daemon=True)
     server_thread.start()
+
+    # Pre-upload dos PDFs em segundo plano para nao travar a primeira mensagem
+    threading.Thread(target=llm_client.warmup_rulebooks, daemon=True).start()
 
     _wait_for_server(base_url, timeout=20.0)
 

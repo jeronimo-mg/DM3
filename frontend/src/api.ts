@@ -13,13 +13,20 @@ export async function startNewSession(): Promise<Session> {
 }
 
 export async function sendMessage(sessionId: string, message: string): Promise<ChatResponse> {
-    const res = await fetch(`${API_BASE}/chat`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ session_id: sessionId, message })
-    });
-    if (!res.ok) throw new Error('Failed to send message');
-    return res.json();
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 90000);
+    try {
+        const res = await fetch(`${API_BASE}/chat`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ session_id: sessionId, message }),
+            signal: controller.signal
+        });
+        if (!res.ok) throw new Error('Failed to send message');
+        return res.json();
+    } finally {
+        clearTimeout(timeoutId);
+    }
 }
 
 export async function uploadFile(sessionId: string, file: File, type: 'character' | 'adventure'): Promise<any> {
