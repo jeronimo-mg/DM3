@@ -13,8 +13,9 @@ from pydantic import BaseModel, Field
 from .paths import get_env_path, get_pdf_cache_path, get_pdf_path
 
 DM_MODEL = os.environ.get("DM_MODEL", "gemini-4-hydrogen")
-DM_FALLBACK_MODELS = ["gemini-2.5-flash", "gemini-2.5-pro"]
+DM_FALLBACK_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
 DECISION_MODEL = os.environ.get("DECISION_MODEL", "gemini-decision-1")
+DECISION_FALLBACK_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
 
 RULEBOOK_PDFS = [
     "dd-5e-guia-do-mestre.pdf",
@@ -214,7 +215,15 @@ class LLMClient:
 
                     is_transient = any(
                         code in err_str
-                        for code in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED", "high demand")
+                        for code in (
+                            "503",
+                            "UNAVAILABLE",
+                            "504",
+                            "DEADLINE_EXCEEDED",
+                            "429",
+                            "RESOURCE_EXHAUSTED",
+                            "high demand",
+                        )
                     )
                     print(f"[LLM] Modelo {model_name} falhou (tentativa {attempt + 1}): {err_str[:180]}")
                     if not is_transient:
@@ -344,16 +353,17 @@ Se precisar de mapa, retorne APENAS um JSON válido (sem markdown):
             return text
         except Exception as e:
             print(f"[LLM] Erro no Arquiteto ({DECISION_MODEL}), usando fallback: {e}")
-            try:
-                fb_client = self._get_client()
-                response = fb_client.models.generate_content(
-                    model="gemini-2.5-flash",
-                    contents=prompt,
-                )
-                return (response.text or "").replace("```json", "").replace("```", "").strip()
-            except Exception as fb_e:
-                print(f"[LLM] Fallback do Arquiteto falhou: {fb_e}")
-                return "NO_VISUAL"
+            fb_client = self._get_client()
+            for fb_model in DECISION_FALLBACK_MODELS:
+                try:
+                    response = fb_client.models.generate_content(
+                        model=fb_model,
+                        contents=prompt,
+                    )
+                    return (response.text or "").replace("```json", "").replace("```", "").strip()
+                except Exception as fb_e:
+                    print(f"[LLM] Fallback do Arquiteto ({fb_model}) falhou: {fb_e}")
+            return "NO_VISUAL"
 
     def extract_combat_setup(
         self, narrative_context: str, character_sheet: str = ""
