@@ -1,8 +1,9 @@
 import { useState, useRef, useEffect } from 'react';
-import { API_BASE, sendMessage, uploadFile } from '../api';
-import type { Message } from '../types';
+import { API_BASE, movePlayer, sendMessage, uploadFile } from '../api';
+import type { ArenaState, Message } from '../types';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+import { TacticalArena } from './TacticalArena';
 
 interface ChatInterfaceProps {
     sessionId: string;
@@ -18,6 +19,7 @@ export function ChatInterface({ sessionId }: ChatInterfaceProps) {
 
     const [mapUrl, setMapUrl] = useState<string | null>(null);
     const [showMap, setShowMap] = useState(false);
+    const [arena, setArena] = useState<ArenaState | null>(null);
 
     const scrollToBottom = () => {
         messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
@@ -25,16 +27,15 @@ export function ChatInterface({ sessionId }: ChatInterfaceProps) {
 
     useEffect(scrollToBottom, [history]);
 
-    const handleSend = async () => {
-        if (!input.trim()) return;
+    const handleSendText = async (textToSend: string) => {
+        if (!textToSend.trim() || loading) return;
 
-        const userMsg = { role: 'user' as const, content: input };
+        const userMsg = { role: 'user' as const, content: textToSend };
         setHistory(prev => [...prev, userMsg]);
-        setInput('');
         setLoading(true);
 
         try {
-            const res = await sendMessage(sessionId, input);
+            const res = await sendMessage(sessionId, textToSend);
             setHistory(prev => [...prev, { role: 'assistant', content: res.response }]);
             if (res.map_url) {
                 const resolvedUrl = res.map_url.startsWith('/')
@@ -42,10 +43,32 @@ export function ChatInterface({ sessionId }: ChatInterfaceProps) {
                     : res.map_url;
                 setMapUrl(resolvedUrl);
             }
+            if (res.arena !== undefined) {
+                setArena(res.arena);
+            }
         } catch (_e) {
             setHistory(prev => [...prev, { role: 'assistant', content: "Erro ao comunicar com o Mestre." }]);
         } finally {
             setLoading(false);
+        }
+    };
+
+    const handleSend = async () => {
+        if (!input.trim()) return;
+        const currentInput = input;
+        setInput('');
+        await handleSendText(currentInput);
+    };
+
+    const handleMoveTile = async (x: number, y: number) => {
+        try {
+            const res = await movePlayer(sessionId, x, y);
+            setArena(res.arena);
+            if (!res.ok) {
+                setHistory(prev => [...prev, { role: 'assistant', content: res.message }]);
+            }
+        } catch (_e) {
+            setHistory(prev => [...prev, { role: 'assistant', content: "Erro ao mover token na arena." }]);
         }
     };
 
@@ -88,6 +111,15 @@ export function ChatInterface({ sessionId }: ChatInterfaceProps) {
                         <img src={mapUrl} alt="Mapa da Região" />
                     </div>
                 </div>
+            )}
+
+            {arena && (
+                <TacticalArena
+                    arena={arena}
+                    onMoveTile={handleMoveTile}
+                    onQuickCommand={handleSendText}
+                    disabled={loading}
+                />
             )}
 
             <div className="messages">

@@ -71,6 +71,12 @@ class ChatRequest(BaseModel):
     message: str
 
 
+class MoveRequest(BaseModel):
+    session_id: str
+    x: int
+    y: int
+
+
 @app.get("/health")
 async def health():
     return {"status": "ok"}
@@ -136,6 +142,7 @@ async def chat(req: ChatRequest, background_tasks: BackgroundTasks):
                 "response": combat_res,
                 "selected_context_files": [],
                 "map_url": session.cached_map_url,
+                "arena": session.combat_engine.get_arena_state(),
             }
 
     # --- ARCHITECT & MAP HANDLING ---
@@ -277,7 +284,12 @@ async def chat(req: ChatRequest, background_tasks: BackgroundTasks):
                     },
                 ]
 
+            terrain_theme = (setup or {}).get("terrain_theme", "dungeon")
             session.combat_engine.start_combat(player_data, enemies_data)
+            session.combat_engine.setup_arena(
+                terrain_theme=terrain_theme,
+                background_url=new_visual_url or session.cached_map_url,
+            )
             combat_banner = (
                 "\n\n⚔️ **COMBATE INICIADO!**\n"
                 "(Iniciativa Rolada! Digite 'atacar [alvo]', 'esquiva', ou 'correr'.)"
@@ -286,11 +298,31 @@ async def chat(req: ChatRequest, background_tasks: BackgroundTasks):
             session.add_message("assistant", "\n\n⚔️ **COMBATE INICIADO!**")
 
     final_map_url = new_visual_url or session.cached_map_url
+    arena_state = (
+        session.combat_engine.get_arena_state()
+        if (session.combat_engine.active or session.combat_engine.participants)
+        else None
+    )
 
     return {
         "response": response_text,
         "selected_context_files": selected_files,
         "map_url": final_map_url,
+        "arena": arena_state,
+    }
+
+
+@app.post("/combat/move")
+async def combat_move(req: MoveRequest):
+    session = state_manager.get_session(req.session_id)
+    if not session:
+        raise HTTPException(status_code=404, detail="Session not found")
+
+    ok, msg = session.combat_engine.move_player(req.x, req.y)
+    return {
+        "ok": ok,
+        "message": msg,
+        "arena": session.combat_engine.get_arena_state(),
     }
 
 

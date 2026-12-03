@@ -45,3 +45,17 @@ export async function uploadFile(sessionId: string, file: File, type: 'character
     });
     return res.json();
 }
+
+export async function movePlayer(
+    sessionId: string,
+    x: number,
+    y: number
+): Promise<{ ok: boolean; message: string; arena: import('./types').ArenaState }> {
+    const res = await fetch(`${API_BASE}/combat/move`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ session_id: sessionId, x, y })
+    });
+    if (!res.ok) throw new Error('Failed to move');
+    return res.json();
+}

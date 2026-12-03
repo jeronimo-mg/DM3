@@ -292,3 +292,208 @@ button:disabled {
     display: block;
     border: 1px solid #444;
 }
+
+/* Tactical Arena (Nível 2) */
+.tactical-arena {
+    background: rgba(15, 23, 42, 0.92);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 10px;
+    margin: 10px 16px 0 16px;
+    padding: 10px 12px;
+    color: #e2e8f0;
+}
+
+.arena-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.arena-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    font-size: 0.92rem;
+}
+
+.arena-badge {
+    background: #334155;
+    color: #f8fafc;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+}
+
+.arena-badge.ended {
+    background: #166534;
+}
+
+.arena-turn {
+    color: #fbbf24;
+    font-size: 0.85rem;
+}
+
+.arena-controls {
+    display: flex;
+    gap: 6px;
+}
+
+.arena-btn {
+    background: #1e293b;
+    color: #e2e8f0;
+    border: 1px solid rgba(148, 163, 184, 0.3);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.arena-btn:hover:not(:disabled) {
+    background: #334155;
+}
+
+.arena-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.arena-grid-wrapper {
+    border-radius: 8px;
+    overflow-x: auto;
+    padding: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: #1e293b;
+}
+
+.tactical-arena.theme-tavern .arena-grid-wrapper {
+    background: linear-gradient(135deg, #3b2618, #2a1a10);
+}
+
+.tactical-arena.theme-dungeon .arena-grid-wrapper {
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+
+.tactical-arena.theme-forest .arena-grid-wrapper {
+    background: linear-gradient(135deg, #14331d, #0c2113);
+}
+
+.tactical-arena.theme-urban .arena-grid-wrapper {
+    background: linear-gradient(135deg, #2b2d38, #1c1e26);
+}
+
+.arena-grid {
+    display: grid;
+    gap: 2px;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.arena-tile {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    min-height: 34px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.03);
+    user-select: none;
+}
+
+.arena-tile.reachable {
+    cursor: pointer;
+    background: rgba(34, 197, 94, 0.12);
+    border-color: rgba(34, 197, 94, 0.3);
+}
+
+.arena-tile.reachable:hover {
+    background: rgba(34, 197, 94, 0.28);
+}
+
+.arena-tile.has-obstacle {
+    background: rgba(0, 0, 0, 0.35);
+}
+
+.tile-coord {
+    position: absolute;
+    top: 1px;
+    left: 3px;
+    font-size: 0.55rem;
+    color: rgba(255, 255, 255, 0.35);
+    pointer-events: none;
+}
+
+.tile-obstacle {
+    font-size: 1.05rem;
+    pointer-events: none;
+}
+
+.arena-token {
+    width: 82%;
+    height: 82%;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.7rem;
+    color: white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+    position: relative;
+    z-index: 2;
+}
+
+.arena-token.player {
+    background: #2563eb;
+    border: 2px solid #93c5fd;
+}
+
+.arena-token.enemy {
+    background: #dc2626;
+    border: 2px solid #fca5a5;
+    cursor: pointer;
+}
+
+.arena-token.enemy:hover {
+    transform: scale(1.08);
+}
+
+.arena-token.dead {
+    opacity: 0.45;
+    filter: grayscale(1);
+    cursor: default;
+}
+
+.arena-token.active-turn {
+    box-shadow: 0 0 0 2px #fbbf24, 0 0 10px #fbbf24;
+}
+
+.token-hp-bar {
+    width: 75%;
+    height: 3px;
+    background: rgba(0, 0, 0, 0.55);
+    border-radius: 2px;
+    margin-top: 1px;
+    overflow: hidden;
+}
+
+.token-hp-fill {
+    height: 100%;
+    background: #22c55e;
+}
+
+.arena-legend {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.75rem;
+    color: #94a3b8;
+    margin-top: 6px;
+}

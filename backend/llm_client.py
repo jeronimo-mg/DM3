@@ -33,6 +33,10 @@ class CombatantSchema(BaseModel):
 class CombatSetupSchema(BaseModel):
     player: CombatantSchema
     enemies: List[CombatantSchema]
+    terrain_theme: str = Field(
+        default="dungeon",
+        description="Tema do local de combate: 'tavern', 'dungeon', 'forest' ou 'urban'",
+    )
 
 
 class LLMClient:

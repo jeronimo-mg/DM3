@@ -16,6 +16,8 @@ class CombatParticipant:
         self.initiative = 0
         self.conditions = [] # "prone", "dodging", "unconscious"
         self.death_saves = {"success": 0, "fail": 0}
+        self.x: int = 0
+        self.y: int = 0
         
     def is_alive(self):
         return self.current_hp > 0
@@ -28,6 +30,11 @@ class CombatEngine:
         self.active: bool = False
         self.pending_manual_roll: Optional[Dict] = None # When we need user input for Dice parsing
         self.log_history: List[str] = []
+        self.grid_width: int = 12
+        self.grid_height: int = 8
+        self.terrain_theme: str = "dungeon"
+        self.obstacles: List[Dict[str, Any]] = []
+        self.background_url: Optional[str] = None
 
     def log(self, text: str):
         self.log_history.append(text)
@@ -326,5 +333,120 @@ class CombatEngine:
             num, d_val = map(int, d_part.split('d'))
             total = sum(random.randint(1, d_val) for _ in range(num)) + modifier
             return total
-        except:
+        except Exception:
             return 4 # Check fail fallback
+
+    def setup_arena(
+        self,
+        terrain_theme: str = "dungeon",
+        background_url: Optional[str] = None,
+    ):
+        """Posiciona obstáculos temáticos e tokens iniciais na arena 12x8."""
+        valid_themes = {"tavern", "dungeon", "forest", "urban"}
+        self.terrain_theme = terrain_theme if terrain_theme in valid_themes else "dungeon"
+        self.background_url = background_url
+
+        theme_obstacles = {
+            "tavern": [
+                {"x": 4, "y": 2, "kind": "table", "label": "Mesa"},
+                {"x": 4, "y": 5, "kind": "table", "label": "Mesa"},
+                {"x": 7, "y": 3, "kind": "barrel", "label": "Barris"},
+                {"x": 6, "y": 6, "kind": "table", "label": "Mesa"},
+            ],
+            "dungeon": [
+                {"x": 4, "y": 2, "kind": "pillar", "label": "Pilar"},
+                {"x": 4, "y": 5, "kind": "pillar", "label": "Pilar"},
+                {"x": 7, "y": 2, "kind": "pillar", "label": "Pilar"},
+                {"x": 7, "y": 5, "kind": "pillar", "label": "Pilar"},
+            ],
+            "forest": [
+                {"x": 3, "y": 1, "kind": "tree", "label": "Árvore"},
+                {"x": 5, "y": 4, "kind": "rock", "label": "Rocha"},
+                {"x": 7, "y": 2, "kind": "tree", "label": "Árvore"},
+                {"x": 6, "y": 6, "kind": "tree", "label": "Árvore"},
+            ],
+            "urban": [
+                {"x": 4, "y": 3, "kind": "barrel", "label": "Carroça"},
+                {"x": 6, "y": 1, "kind": "pillar", "label": "Fonte"},
+                {"x": 7, "y": 5, "kind": "barrel", "label": "Caixotes"},
+            ],
+        }
+        self.obstacles = list(theme_obstacles[self.terrain_theme])
+        blocked = {(o["x"], o["y"]) for o in self.obstacles}
+
+        players = [p for p in self.participants if p.is_player]
+        enemies = [p for p in self.participants if not p.is_player]
+
+        for idx, p in enumerate(players):
+            p.x = 1
+            p.y = min(self.grid_height - 1, max(0, (self.grid_height // 2) + idx))
+
+        enemy_slots = [
+            (self.grid_width - 2, 2),
+            (self.grid_width - 2, 5),
+            (self.grid_width - 3, 3),
+            (self.grid_width - 3, 4),
+            (self.grid_width - 2, 1),
+            (self.grid_width - 2, 6),
+        ]
+        for idx, e in enumerate(enemies):
+            ex, ey = enemy_slots[idx % len(enemy_slots)]
+            while (ex, ey) in blocked and ex > 2:
+                ex -= 1
+            e.x = ex
+            e.y = ey
+
+    def _is_tile_blocked(self, x: int, y: int, ignore_actor: Optional[CombatParticipant] = None) -> bool:
+        if x < 0 or x >= self.grid_width or y < 0 or y >= self.grid_height:
+            return True
+        if any(o["x"] == x and o["y"] == y for o in self.obstacles):
+            return True
+        for p in self.participants:
+            if p is not ignore_actor and p.is_alive() and p.x == x and p.y == y:
+                return True
+        return False
+
+    def move_player(self, x: int, y: int) -> Tuple[bool, str]:
+        if not self.active:
+            return False, "Nenhum combate ativo."
+        player = next((p for p in self.participants if p.is_player), None)
+        if not player or not player.is_alive():
+            return False, "Jogador indisponível para mover."
+        if self._is_tile_blocked(x, y, ignore_actor=player):
+            return False, "Casa bloqueada por obstáculo ou outro combatente."
+        dist = abs(player.x - x) + abs(player.y - y)
+        if dist == 0:
+            return True, "Você permanece na mesma posição."
+        if dist > 6:
+            return False, f"Muito longe ({dist * 1.5:.1f}m). Máximo de 9m (6 casas) por movimento."
+        player.x = x
+        player.y = y
+        col_letter = chr(ord("A") + x)
+        return True, f"🏃 {player.name} moveu-se para **{col_letter}{y + 1}**."
+
+    def get_arena_state(self) -> Dict[str, Any]:
+        current = self.get_current_actor().name if self.participants else None
+        return {
+            "active": self.active,
+            "round": self.round,
+            "grid_width": self.grid_width,
+            "grid_height": self.grid_height,
+            "terrain_theme": self.terrain_theme,
+            "background_url": self.background_url,
+            "current_actor": current,
+            "obstacles": self.obstacles,
+            "tokens": [
+                {
+                    "name": p.name,
+                    "is_player": p.is_player,
+                    "hp": p.current_hp,
+                    "max_hp": p.max_hp,
+                    "ac": p.ac,
+                    "x": p.x,
+                    "y": p.y,
+                    "alive": p.is_alive(),
+                    "conditions": list(p.conditions),
+                }
+                for p in self.participants
+            ],
+        }
